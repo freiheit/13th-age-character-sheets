@@ -1,5 +1,7 @@
 # 13th Age 2E Character Sheets
 
+**To use the sheet, start in the [13th Age 2E Character Sheets folder on Google Drive](https://drive.google.com/drive/folders/1DZTmuf8IzaTWofYfK-axAHYpbRKMoGW4)**: open the template and choose **File > Make a copy**. The [GitHub repository](https://github.com/freiheit/13th-age-character-sheets) tracks how it's made. The sheets themselves are only links there (the `.url` files).
+
 Google Sheets character sheets for **13th Age 2nd Edition**. The sheet does the arithmetic and keeps track of what you've used. It shows what to roll, and you roll however your group does.
 
 ## What's here
@@ -60,4 +62,4 @@ The permission in that policy is personal to freiheit and doesn't pass on with t
 
 ---
 
-The sheet design, formulas, scripts and these notes are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). 13th Age content, including the pregenerated builds, belongs to Pelgrane Press. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
+The sheet design, formulas, scripts and these notes are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (full text in `LICENSE`). 13th Age content, including the pregenerated builds, belongs to Pelgrane Press. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
