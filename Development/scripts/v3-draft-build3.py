@@ -1,7 +1,7 @@
 # build3.py: the generator for the first draft of template v3 (2026-12-21).
 # Kept for history: it cannot run as it is. Missing: Code.gs v4, items.yaml (item index from the book), v2.xlsx (export of template v2) and fill3.py. The live template v3 is the master.
 # "(rules text left out)" marks where wording taken or summarized from the rulebooks was removed. Fill it in from your own copy.
-# License: CC BY-NC-SA 4.0. 13th Age content belongs to Pelgrane Press. Unofficial fan project; see ../!README.md for the full notice.
+# License: CC BY-NC-SA 4.0. 13th Age content belongs to Pelgrane Press. Unofficial fan project; see ../README.md for the full notice.
 """Build the v3 character sheet workbook. Usage: build3.py OUT.xlsx [character.json]"""
 
 from __future__ import annotations

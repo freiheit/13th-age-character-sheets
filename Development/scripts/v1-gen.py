@@ -1,7 +1,7 @@
 # gen.py: the generator that made template v1 (2026-12-16).
 # Kept for history: template v3 is the current sheet and was not made with this. Run `python3 gen.py`; it writes Google Sheets API requests to ./out.
 # "(rules text left out)" marks where wording taken or summarized from the rulebooks was removed. Fill it in from your own copy.
-# License: CC BY-NC-SA 4.0. 13th Age content belongs to Pelgrane Press. Unofficial fan project; see ../!README.md for the full notice.
+# License: CC BY-NC-SA 4.0. 13th Age content belongs to Pelgrane Press. Unofficial fan project; see ../README.md for the full notice.
 """Generate the 13th Age 2E template: cell contents per tab + batchUpdate requests."""
 import json, re, os
 

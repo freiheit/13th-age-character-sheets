@@ -1,6 +1,6 @@
 Template v4 as text, made on 2026-12-25 with: python3 scripts/dump_sheet.py template.xlsx --public
 Left out: the Data tab's contents and texts over 60 characters. Both are in the template itself.
-License: CC BY-NC-SA 4.0. 13th Age content belongs to Pelgrane Press. Unofficial fan project; see !README.md for the full notice.
+License: CC BY-NC-SA 4.0. 13th Age content belongs to Pelgrane Press. Unofficial fan project; see README.md for the full notice.
 
 # Named ranges
 ABIL_BASE	Character!E13:E18

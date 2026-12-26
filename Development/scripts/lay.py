@@ -1,7 +1,7 @@
 # lay.py: layout helpers used by v3-draft-build3.py (2026-12-21). Works on its own with openpyxl.
 # Kept for history. Two things to fix before you reuse it: COL_PX gives columns the wrong width (Google uses about 11 px
 # per width unit when the workbook's default font is Arial 10), and the colors are older than ../design-tokens.json.
-# License: CC BY-NC-SA 4.0. Unofficial fan project; see ../!README.md for the full notice.
+# License: CC BY-NC-SA 4.0. Unofficial fan project; see ../README.md for the full notice.
 """Small layout helpers on top of openpyxl: a 26px unit grid, named styles, Google-formula wrapping, contrast check."""
 
 from __future__ import annotations

@@ -1,7 +1,7 @@
 // test_script.js: tests for Code.gs v4 (2026-12-21), a version with no surviving copy.
 // Kept for history: it fails against every script in this folder, because cell names changed in v5. Its stand-in
 // spreadsheet is a good start for new tests. ../simulator/ runs against v8.
-// License: CC BY-NC-SA 4.0. Unofficial fan project; see ../!README.md for the full notice.
+// License: CC BY-NC-SA 4.0. Unofficial fan project; see ../README.md for the full notice.
 // Runs Code.gs against a small stand-in for a spreadsheet. The first battle follows the book's example of play (HH 14-20).
 const fs = require('fs');
 const vm = require('vm');

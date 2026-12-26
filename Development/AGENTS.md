@@ -38,7 +38,7 @@ The tests run the script against a stand-in for Google Sheets that recalculates 
 - **Build for any class.** Ki is one example of a counter, not a special case.
 - **2E rules win.** Check numbers in the 2E books or the 2E SRD; 13thagesrd.com covers 1E.
 - **Keep book text out of this folder**: no rules text, item descriptions or book extracts. Give a name and a page number. `(rules text left out)` in the old scripts marks where some was removed on purpose.
-- **Keep the license and credits** (CC BY-NC-SA 4.0). The 13th Age Community Use permission is personal to freiheit, so your own version needs its own notice. See `!README.md`.
+- **Keep the license and credits** (CC BY-NC-SA 4.0). The 13th Age Community Use permission is personal to freiheit, so your own version needs its own notice. See `README.md`.
 
 ## Traps
 
@@ -55,7 +55,7 @@ The tests run the script against a stand-in for Google Sheets that recalculates 
 1. The checks under "Checking a change" in `Spec-v4.md` pass.
 2. A `dump_sheet.py` diff of before and after shows only what you meant to change.
 3. A changed script has a new version in its header, in `SCRIPT_VERSION` and in `SCRIPT_NEEDED` on Start here, a new date in its header, and is saved as `Code-vN.gs`.
-4. `CHANGELOG.md` has an entry for what changed, a fixed bug is gone from `BUGS.md` and a new one is in it, and `Spec-v4.md` and `!README.md` match the new state.
+4. `CHANGELOG.md` has an entry for what changed, a fixed bug is gone from `BUGS.md` and a new one is in it, and `Spec-v4.md` and `README.md` match the new state.
 5. If you couldn't click the tick boxes in Google yourself, say so and list what a person should try.
 
 ---

@@ -9,7 +9,7 @@ Lists named ranges, then for each tab: sizes, merged cells, dropdowns, condition
 A formula filled down a column is listed once, as "E4:E30", written as it stands in the first cell.
 Not included: colors, fonts, borders and protected ranges. For colors and fonts see ../Design-system.md.
 
-License: CC BY-NC-SA 4.0. Unofficial 13th Age fan project; see ../!README.md for the full notice.
+License: CC BY-NC-SA 4.0. Unofficial 13th Age fan project; see ../README.md for the full notice.
 """
 
 import re
