@@ -1,6 +1,6 @@
 # Requirements
 
-What the 13th Age 2E character sheet has to do, as of template v4 (2026-12-25). Collected from the design discussions and from using the sheet in play.
+What the 13th Age 2E character sheet has to do, as of template v5 (2026-12-26). Collected from the design discussions and from using the sheet in play.
 
 ## Goal
 

@@ -140,7 +140,150 @@ test('a recovery heals the average, or a roll once', () => {
   assert.match(s.get('HEAL_ROLL'), /REC_AVG/);
 });
 
+test('Damage and Heal take a sum: damage rounds down, healing rounds up', () => {
+  const typed = [
+    ['HP_DAMAGE', '15/2', 7], ['HP_DAMAGE', '=15/2', 7], ['HP_DAMAGE', '7.9', 7], ['HP_DAMAGE', '7,9', 7], ['HP_DAMAGE', '3 + 4', 7], ['HP_DAMAGE', '=3+9/2', 7],
+    ['HP_DAMAGE', '+7', 7], ['HP_DAMAGE', '-7', 7], ['HP_DAMAGE', '=12.5+0', 12], ['HP_HEAL', '15/2', 2], ['HP_HEAL', '=15/2', 2], ['HP_HEAL', '7.1', 2],
+  ];
+  for (const formatLost of [false, true]) {
+    for (const [cell, text, dmg] of typed) {
+      const s = sheet().set('HP_DMG', cell === 'HP_HEAL' ? 10 : 0);
+      s.formatLost = formatLost;
+      s.edit(cell, text);
+      assert.deepEqual([s.get('HP_DMG'), s.get(cell)], [dmg, ''], `${cell} ${text}`);
+    }
+  }
+});
+
+test('=12 sets HP, in either cell', () => {
+  for (const cell of ['HP_DAMAGE', 'HP_HEAL']) {
+    for (const formatLost of [false, true]) {
+      const s = sheet();
+      s.formatLost = formatLost;
+      s.edit(cell, '=12');
+      assert.equal(s.get('HP_DMG'), s.get('HP_MAX') - 12);
+      assert.match(s.message(), /^HP set to 12/);
+    }
+  }
+});
+
+test('something that is not an amount changes nothing and says so', () => {
+  for (const text of ['12-4', 'lots', '15/0', '9999', '/2']) {
+    const s = sheet().edit('HP_DAMAGE', text);
+    assert.equal(s.get('HP_DMG'), '', text);
+    assert.match(s.message(), /^Type how much damage you take/, text);
+  }
+});
+
+test('halved healing rounds up, and halved ongoing damage rounds down', () => {
+  const s = sheet().set('HP_DMG', 20).set('REC_LEFT', 0).set('HEAL_ROLL', 7).edit('ACT_RECOVERY', true);
+  assert.equal(s.get('HP_DMG'), 16);
+  s.set('ONGOING', 2.5).set('TURN', true).edit('TURN', false);
+  assert.equal(s.get('HP_DMG'), 18);
+});
+
+// ---------- death and dying ----------
+
+const down = (s) => s.set('HP_DMG', s.get('HP_MAX') + 2).set('SKULLS', 1);
+const killed = (s) => s.set('HP_DMG', s.get('HP_MAX') - s.get('HP_DEAD'));
+
+test('a death save made gets you up from 0 with a recovery', () => {
+  const s = down(sheet()).set('REC_LEFT', 8).edit('ACT_SAVE_MADE', true);
+  assert.deepEqual([s.get('HP_DMG'), s.get('REC_LEFT'), s.get('SKULLS')], [s.get('HP_MAX') - s.get('REC_AVG'), 7, 1]);
+  assert.match(s.message(), /^You're up at/);
+});
+
+test('failed death saves add Skulls until the last one kills you', () => {
+  const s = down(sheet()).power(0, 'Last gasp', 'Arc/desperate').set('POW_USES', true, 0);
+  s.edit('ACT_SAVE_FAILED', true);
+  assert.equal(s.get('SKULLS'), 2);
+  assert.match(s.message(), /Skull 2 of .*regains Last gasp: untick it/);
+  s.set('SKULLS', s.get('SKULL_MAX') - 1).edit('ACT_SAVE_FAILED', true);
+  assert.match(s.message(), /That kills you/);
+});
+
+test('the last recovery regains Arc/desperate powers', () => {
+  const s = sheet().power(0, 'Last gasp', 'Arc/desperate').set('POW_USES', true, 0).set('REC_LEFT', 1).edit('ACT_RECOVERY', true);
+  assert.match(s.message(), /last recovery.*regains Last gasp/);
+});
+
+test('damage kills you at half your max HP below 0, not before', () => {
+  const s = sheet();
+  s.edit('HP_DAMAGE', s.get('HP_MAX') - s.get('HP_DEAD') - 1);
+  assert.match(s.message(), /You're down/);
+  s.edit('HP_DAMAGE', 1);
+  assert.match(s.message(), /That kills you: half your max HP below 0/);
+});
+
+test('someone dead gets no death save, recovery, rally or potion', () => {
+  const potion = (s) => s.set('ONEUSE_NAME', 'Healing potion').set('ONEUSE_TIER', 'Adventurer').set('ONEUSE_COUNT', 2);
+  for (const box of ['ACT_SAVE_MADE', 'ACT_SAVE_FAILED', 'ACT_RECOVERY', 'ACT_RALLY', 'ONEUSE_USE']) {
+    const s = killed(potion(sheet())).set('REC_LEFT', 8);
+    const before = ['HP_DMG', 'SKULLS', 'REC_LEFT', 'RALLIED', 'ONEUSE_COUNT'].map((n) => s.get(n));
+    s.edit(box, true);
+    assert.deepEqual(['HP_DMG', 'SKULLS', 'REC_LEFT', 'RALLIED', 'ONEUSE_COUNT'].map((n) => s.get(n)), before, box);
+    assert.match(s.message(), /^You're dead/, box);
+  }
+});
+
+test('End battle gets you up if you are down, and leaves one Skull', () => {
+  const s = down(sheet()).set('SKULLS', 3).set('REC_LEFT', 8).edit('ACT_END', true);
+  assert.deepEqual([s.get('HP_DMG'), s.get('REC_LEFT'), s.get('SKULLS')], [s.get('HP_MAX') - s.get('REC_AVG'), 7, 1]);
+  assert.match(s.message(), /You were down, so you get up/);
+});
+
+test('End battle leaves someone dead as they are', () => {
+  const s = killed(sheet()).set('SKULLS', 2).edit('ACT_END', true);
+  assert.deepEqual([s.get('HP_DMG'), s.get('SKULLS')], [s.get('HP_MAX') - s.get('HP_DEAD'), 2]);
+  assert.match(s.message(), /You're dead/);
+});
+
+test('End battle gets you up after a bonus to max HP has ended', () => {
+  for (const [hurt, says] of [[20, /ended and put you down/], [45, /You were down/]]) { // 21 max HP, 41 with the bonus
+    const s = sheet().bonus(0, 'Stone', 20, 'Max HP', 'End of battle', true).set('HP_DMG', hurt + 5).set('REC_LEFT', 8).edit('ACT_END', true);
+    assert.equal(s.get('HP_MAX') - s.get('HP_DMG'), s.get('REC_AVG'), `${hurt} damage`);
+    assert.match(s.message(), says);
+  }
+});
+
 // ---------- bonuses ----------
+
+test('using a power again restarts its "End of my next turn" bonus', () => {
+  const s = sheet().power(0, 'Guard', 'At-will').bonus(0, 'Guard', 2, 'AC', 'End of my next turn').edit('TURN', true);
+  s.edit('LIST_USES', true, s.row('T1')).edit('TURN', false).edit('TURN', true);
+  s.edit('LIST_USES', true, s.row('T1'));
+  assert.match(s.message(), /On again: Guard \(\+2 AC\), until the end of your next turn/);
+  s.edit('LIST_USES', true, s.row('T1'));
+  assert.match(s.message(), /already on/);
+  s.edit('TURN', false);
+  assert.equal(s.get('MOD_ON'), true);
+  s.edit('TURN', true).edit('TURN', false);
+  assert.equal(s.get('MOD_ON'), false);
+});
+
+test('Delete on a use box that was not ticked gives nothing back', () => {
+  for (const tab of ['Powers', 'Battle']) {
+    const s = ki(sheet(), 1).power(3, 'Zap', '1/arc + 1 Ki').bonus(0, 'Zap', 2, 'AC', 'End of battle', true).edit('POW_SHOW', 'Everything');
+    const del = () => (tab === 'Powers' ? s.edit('POW_USES', undefined, 3) : s.edit('LIST_USES', undefined, s.row('P4')));
+    del();
+    assert.deepEqual([s.get('TRACK_1'), s.get('MOD_ON'), s.get('POW_USES', 3)], [1, true, false], tab);
+    s.set('POW_USES', true, 3).set('LIST_USES', true, s.row('P4'));
+    del();
+    assert.deepEqual([s.get('TRACK_1'), s.get('MOD_ON'), s.get('POW_USES', 3)], [2, false, false], `${tab}: it was ticked`);
+  }
+});
+
+test('changing what an active condition is moves its tick', () => {
+  const s = sheet().set('BONUS_TO', 'Dazed').edit('ACT_ADD', true);
+  const ticked = () => s.list('COND_NAME').filter((name, i) => s.uses('COND_STRIP', Math.floor(i / perStrip(s)))[(i % perStrip(s)) * 5] === true);
+  s.edit('MOD_TARGET', 'Weakened');
+  assert.deepEqual(ticked(), ['Weakened']);
+  s.edit('MOD_TARGET', 'AC');
+  assert.deepEqual(ticked(), []);
+  s.bonus(1, 'Later', '', 'Dazed', 'End of battle').edit('MOD_TARGET', 'Stunned', 1);
+  assert.deepEqual(ticked(), [], 'a row that is off');
+});
+const perStrip = (s) => Math.floor(s.place('COND_STRIP')[4] / 5);
 
 test('Add it files the bonus, switches it on, and clears the form', () => {
   const s = sheet().set('BONUS_FROM', 'Shield').set('BONUS_VALUE', 2).set('BONUS_TO', 'AC').set('BONUS_UNTIL', 'End of this turn');
@@ -188,9 +331,9 @@ test('a bonus box on either tab changes both', () => {
   assert.equal(s.get('MOD_ON', 2), false);
 });
 
-test('a bonus with no Lasts gets a whole message', { todo: 'known bug, see BUGS.md' }, () => {
+test('a bonus with no Lasts gets a whole message', () => {
   const s = sheet().power(3, 'Zap', '1/battle').bonus(0, 'Zap', 2, 'AC', '').edit('POW_USES', true, 3);
-  assert.doesNotMatch(s.message(), /the \./);
+  assert.match(s.message(), /until you untick it\./);
 });
 
 // ---------- the rest ----------
@@ -266,6 +409,11 @@ test('the script still works without the table of names, only slower', () => {
 test('the table of names has the right places', () => {
   const s = sheet();
   s.list('NAME_MAP').forEach((name, i) => assert.deepEqual(s.uses('NAME_MAP', i).slice(1), s.place(name), name));
+});
+
+test('a quick second click waits for the first, but not past the 30 seconds Google allows', () => {
+  const { waited } = sheet().edit('TURN', true).count;
+  assert.ok(waited >= 15000 && waited <= 22000, `${waited} ms`);
 });
 
 test('Start battle shows its message after two reads', () => {

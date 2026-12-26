@@ -1,6 +1,6 @@
 # How it was built
 
-What you need to know to make a sheet like this from scratch, or to change this one a lot. For small changes, copy the template and read `Spec-v4.md` instead.
+What you need to know to make a sheet like this from scratch, or to change this one a lot. For small changes, copy the template and read `Spec-v5.md` instead.
 
 ## The short version
 
@@ -17,8 +17,8 @@ Copying the template is far easier than rebuilding it, and the copy brings the s
 1. **Decide what the sheet is for.** `Requirements.md` has the result, `Spec-v1-original.md` the first plan. The most useful early choices: never roll dice, never track the escalation die, keep a whole fight on one tab.
 2. **Collect the numbers from the books.** Two separate passes pulled out the class tables, and the differences were checked against the page. The printed tables have a few misprints, so compare them with the class text too.
 3. **Fill in the Data tab** (layout below).
-4. **Build the layout and formulas.** Name every cell that a formula or the script uses. `Template-v4-dump.txt` lists all the formulas, names, dropdowns and conditional formats.
-5. **Add the script.** Paste `Code-v9.3.gs` under Extensions > Apps Script. It finds cells only by name.
+4. **Build the layout and formulas.** Name every cell that a formula or the script uses. `Template-v5-dump.txt` lists all the formulas, names, dropdowns and conditional formats.
+5. **Add the script.** Paste `Code-v10.gs` under Extensions > Apps Script. It finds cells only by name.
 6. **Check against known characters.** Pelgrane's free [pregenerated 2E builds](https://pelgranepress.com/?s=%2213th%20Age%202e%20Pregenerated%20Character%20Builds%22) come with filled-in sheets at several levels. Differences are usually yours, but not always: a few printed numbers don't match the 2E formulas.
 7. **Play with it.** The Battle tab was redesigned after three trial layouts went through the same ten tasks. `Battle-tab-brief.md` has the tasks.
 
@@ -60,7 +60,7 @@ Things that went wrong with the .xlsx way:
 
 Apps Script can't easily be tested inside Google, so the tests ran in Node.js against a stand-in for the spreadsheet. `simulator/test.js` has the tests for the current script. `scripts/v3-draft-test_script.js` is an older set. The final set of 81 tests for v8 was not kept.
 
-The stand-in recalculates only the two formulas the script depends on within a click, and can't show how fast Google is. Always finish with a real fight in a copy, following "Checking a change" in `Spec-v4.md`.
+The stand-in recalculates only the few formulas the script depends on within a click, and can't show how fast Google is. Always finish with a real fight in a copy, following "Checking a change" in `Spec-v5.md`.
 
 ---
 
