@@ -6,14 +6,14 @@ A Google Sheets character sheet for 13th Age 2nd Edition: formulas, plus one App
 
 | Before you | Read |
 |---|---|
-| change a formula, a named range or the script | `Spec-v4.md` |
+| change a formula, a named range or the script | `Spec-v5.md` |
 | change colors, fonts, layout or wording | `Design-system.md`, `design-tokens.json` |
 | fix or report a bug, or look for something to improve | `BUGS.md`, `TODO.md` |
 | add or drop a feature | `Requirements.md`, including "Decided against" |
-| look for one formula, dropdown or conditional format | `Template-v4-dump.txt` (search it, it's long) |
+| look for one formula, dropdown or conditional format | `Template-v5-dump.txt` (search it, it's long) |
 | build tabs from a file, or replace tabs in a live sheet | `How-it-was-built.md` |
 
-`Code-v9.3.gs` is the current script. The other `Code-v*.gs`, `Spec-v1-original.md` and most of `scripts/` are history; only `scripts/dump_sheet.py` is for daily use.
+`Code-v10.gs` is the current script. The other `Code-v*.gs`, `Spec-v1-original.md` and most of `scripts/` are history; only `scripts/dump_sheet.py` is for daily use.
 
 ## Commands
 
@@ -26,12 +26,12 @@ python3 scripts/dump_sheet.py sheet.xlsx > a.txt # text version of a download, f
 python3 scripts/dump_sheet.py --self-check
 ```
 
-The tests run the script against a stand-in for Google Sheets that recalculates only two formulas, so they can't catch a mistake in the sheet's own formulas.
+The tests run the script against a stand-in for Google Sheets that recalculates only a few formulas, so they can't catch a mistake in the sheet's own formulas.
 
 ## Rules
 
 - **Every script change adds or updates its tests** in `simulator/test.js`. For a bug, write the test first and see it fail. All tests must pass before a release.
-- **Work in a copy.** File > Make a copy brings the script along. Released versions stay as they are: small changes make v4.1, new features or any script change make v5.
+- **Work in a copy.** File > Make a copy brings the script along. Released versions stay as they are: small changes make v5.1, new features or any script change make v6.
 - **Look for hand edits** before you write to a sheet someone uses.
 - **Named ranges are the interface** between the sheet and the script. Address cells by name in both. When you move a cell, move its name. A name the script uses also needs a row in `NAME_MAP` (Calculations).
 - **The sheet shows what to roll and the average.** Rolling and the escalation die belong to the table.
@@ -46,16 +46,17 @@ The tests run the script against a stand-in for Google Sheets that recalculates 
 - A read after a write makes Google recalculate the whole sheet. Read first, then write. The tests set a limit for each click.
 - Usage is counted in `POW_GREEN`, `POW_BOXES`, `ITEM_GREEN` and `ITEM_BOXES`. Use those names instead of reading the Usage text again.
 - Current HP is calculated from damage taken (`HP_DMG`). Write to `HP_DMG`.
+- Damage and Heal are plain text cells, so `12/2` isn't read as a date. The script reads them with `total`, and the `HP_SHOWN` formula has to follow the same rules.
 - A message from the script must not start with `+` or `-`: Sheets would read it as a formula.
 - `onEdit` is a simple trigger. It can't open dialogs or use services that need permission, and it runs only for edits made by a person, not through the API.
 - Conditions sit in strips of 5 columns and bonuses in strips of 9 (`COND_STEP`, `MOD_STEP`).
 
 ## Done means
 
-1. The checks under "Checking a change" in `Spec-v4.md` pass.
+1. The checks under "Checking a change" in `Spec-v5.md` pass.
 2. A `dump_sheet.py` diff of before and after shows only what you meant to change.
 3. A changed script has a new version in its header, in `SCRIPT_VERSION` and in `SCRIPT_NEEDED` on Start here, a new date in its header, and is saved as `Code-vN.gs`.
-4. `CHANGELOG.md` has an entry for what changed, a fixed bug is gone from `BUGS.md` and a new one is in it, and `Spec-v4.md` and `README.md` match the new state.
+4. `CHANGELOG.md` has an entry for what changed, a fixed bug is gone from `BUGS.md` and a new one is in it, and `Spec-v5.md` and `README.md` match the new state.
 5. If you couldn't click the tick boxes in Google yourself, say so and list what a person should try.
 
 ---

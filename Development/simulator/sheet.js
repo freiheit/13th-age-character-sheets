@@ -1,10 +1,12 @@
 // Stand-in for Google Sheets, for running Code.gs in Node.js. Cells start from fixture.json.
-// Formulas are not recalculated, except the two that the script depends on within one click: which bonuses are on
-// (MOD_ACTIVE) and which rows are in the Battle list. As in Google, those update only on a flush, or a read after a write.
+// Formulas are not recalculated, except the ones that the script depends on within one click: which bonuses are on
+// (MOD_ACTIVE), bonuses to max HP, and which rows are in the Battle list. As in Google, those update only on a flush, or a read after a write.
 const fs = require('fs');
 const path = require('path');
 const fixture = fs.readFileSync(path.join(__dirname, 'fixture.json'), 'utf8');
 
+const TEXT_CELLS = ['HP_DAMAGE', 'HP_HEAL']; // formatted as plain text. formatLost = true: =60 becomes a formula anyway
+const sameCell = (a, b) => a.tab === b.tab && a.row === b.row && a.col === b.col;
 const plain = (s) => String(s).trim().toLowerCase().replace(/([^us])s$/, '$1');
 
 /** A sheet with the script loaded. script is the path to a Code.gs. */
@@ -44,7 +46,7 @@ function open(script) {
     }
     getValues() { count.reads += 1; recalc(); return this.peek(); }
     getValue() { return this.getValues()[0][0]; }
-    getFormula() { count.reads += 1; recalc(); const v = this.peek()[0][0]; return String(v).startsWith('=') ? v : ''; }
+    getFormula() { count.reads += 1; recalc(); const v = this.peek()[0][0]; return String(v).startsWith('=') && (api.formatLost || !TEXT_CELLS.some((n) => sameCell(area(n), this))) ? v : ''; }
     setValues(values) { count.writes += 1; this.poke(values); pending = true; return this; }
     setValue(v) { return this.setValues(Array.from({ length: this.rows }, () => Array(this.cols).fill(v))); }
     setFormula(v) { return this.setValue(v); }
@@ -56,10 +58,14 @@ function open(script) {
   /** Sets a cell without counting it. col is counted from 0. */
   const set = (name, value, i = 0, col = 0) => { area(name).getCell(i + 1, col + 1).poke([[value]]); return api; };
 
+  const maxHp = get('HP_MAX');
+
   /** The Battle list's rules, as the formulas on Calculations have them. */
   function update() {
     const strip = area('MOD_STRIP').peek();
     for (let i = 0; i < 10; i++) set('MOD_ACTIVE', strip[Math.floor(i / 5)][(i % 5) * 9] === true, i);
+    const max = maxHp + list('MOD_TARGET').reduce((sum, to, i) => sum + (to === 'Max HP' && get('MOD_ACTIVE', i) === true ? get('MOD_VALUE', i) : 0), 0);
+    set('HP_MAX', max).set('STAGGERED_AT', Math.floor(max / 2)).set('HP_DEAD', -Math.floor(max / 2));
     const rows = [];
     const uses = (u) => {
       const battle = /^(Recharge|Cyclic)/i.test(u) ? 1 : Number((u.match(/(\d+)\/battle/i) || [])[1]) || 0;
@@ -75,11 +81,12 @@ function open(script) {
       const track = cost ? list('TRACK_NAME').findIndex((n) => n !== '' && plain(n) === plain(cost[2])) : -1;
       return track < 0 ? null : { short: Number(cost[1]) > Number(get(`TRACK_${track + 1}`)) };
     };
+    const linked = (name, i) => get('POW_ATK', i) === '' && list('MOD_NAME').some((n, k) => plain(n) === plain(name) && get('MOD_ENDS', k) !== 'Permanent');
     const all = get('POW_SHOW') !== 'Available';
     list('POW_NAME').forEach((name, i) => {
       const usage = String(get('POW_USAGE', i));
       if (name === '' || get('POW_TYPE', i) === 'Heading' || get('POW_BATTLE', i) !== true) return;
-      if (all || !usedUp('POW', i, usage)) rows.push([`${uses(usage) === 0 && (priced(usage) || /^(Opening|Flow|Finishing)$/.test(get('POW_TYPE', i))) ? 'T' : 'P'}${i + 1}`]);
+      if (all || !usedUp('POW', i, usage)) rows.push([`${uses(usage) === 0 && (priced(usage) || /^(Opening|Flow|Finishing)$/.test(get('POW_TYPE', i)) || linked(name, i)) ? 'T' : 'P'}${i + 1}`]);
     });
     list('ITEM_NAME').forEach((name, i) => {
       const usage = String(get('ITEM_USAGE', i));
@@ -92,7 +99,7 @@ function open(script) {
 
   const env = {
     SpreadsheetApp: { flush: recalc },
-    LockService: { getDocumentLock: () => ({ waitLock() {}, releaseLock() {} }) },
+    LockService: { getDocumentLock: () => ({ waitLock(ms) { count.waited = ms; }, releaseLock() {} }) },
     Utilities: { formatDate: () => 'Jan 1 00:00' },
   };
   const { onEdit, onOpen, POOLS } = new Function(...Object.keys(env), `${fs.readFileSync(script, 'utf8')}\n;return { onEdit, onOpen: typeof onOpen === 'function' ? onOpen : null, POOLS: pools };`)(...Object.values(env));
@@ -104,12 +111,14 @@ function open(script) {
 
   /** A person's edit: puts the value in the cell and runs onEdit. i and col are counted from 0. Pass undefined for the Delete key. */
   const edit = (name, value, i = 0, col = 0) => {
+    const text = TEXT_CELLS.includes(name) && value !== undefined && !api.formatLost;
+    if (text) value = String(value);
     const range = area(name).getCell(i + 1, col + 1);
     const oldValue = range.peek()[0][0];
     range.poke([[value === undefined ? '' : value]]);
     update(); // Google has recalculated by the time the script starts
     Object.assign(count, { lookups: 0, reads: 0, writes: 0, recalcs: 0, readsBefore: null });
-    onEdit({ range, source, oldValue: String(oldValue), value: value === undefined || String(value).startsWith('=') ? undefined : typeof value === 'boolean' ? String(value).toUpperCase() : String(value) });
+    onEdit({ range, source, oldValue: String(oldValue), value: value === undefined || (!text && String(value).startsWith('=')) ? undefined : typeof value === 'boolean' ? String(value).toUpperCase() : String(value) });
     recalc.call(null);
     return api;
   };
@@ -119,7 +128,7 @@ function open(script) {
 
   /** Fills one power's row and clears its boxes. */
   const power = (i, name, usage, type = 'Std') => {
-    set('POW_NAME', name, i).set('POW_USAGE', usage, i).set('POW_TYPE', type, i).set('POW_BATTLE', true, i);
+    set('POW_NAME', name, i).set('POW_USAGE', usage, i).set('POW_TYPE', type, i).set('POW_BATTLE', true, i).set('POW_ATK', '', i);
     for (let c = 0; c < 5; c++) set('POW_USES', false, i, c);
     return api;
   };

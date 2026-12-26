@@ -8,6 +8,34 @@ The template has versions such as v3. `Code.gs` has its own number, such as scri
 
 Nothing yet.
 
+## Template v5, 2026-12-26
+
+With script v10, for the template and all 30 pregens. The layout is the same as v4, so you can copy what you typed from a v4 sheet cell by cell.
+
+**Added**
+
+- Damage and Heal take a sum: `15/2` for half, or `12+5`.
+
+**Changed**
+
+- Fractions are rounded right away: damage down, healing up. Healing without recoveries left used to round down.
+- `=12+5` under Damage or Heal now counts as an amount. Only a plain number, such as `=60`, sets your HP.
+
+**Fixed**
+
+- Using a power again while its "End of my next turn" bonus is on starts that bonus's time over. It used to end a turn early.
+- Delete on a use box that wasn't ticked no longer gives the cost back or switches off a bonus.
+- End battle no longer leaves you down when a bonus to max HP ends with the battle.
+- Changing what an active condition is, on the Character tab, moves its tick on Battle.
+- Recovery, Rally and healing potions are refused when you're dead.
+- A quick second click waits up to 20 seconds for the first one. It used to give up after 8.
+- A bonus with nothing under Lasts no longer gives a broken message.
+
+**For people who change the sheet**
+
+- The Damage and Heal cells are formatted as plain text, so `12/2` doesn't become a date. `HP_SHOWN` and `HEAL_NEXT` on Calculations changed.
+- 16 more tests, for death saves, dying, End battle and each fix above.
+
 ## Template v4, 2026-12-25
 
 With script v9.3, for the template and all 30 pregens. The layout is the same as v3, so you can copy what you typed from a v3 sheet cell by cell.
@@ -31,7 +59,7 @@ With script v9.3, for the template and all 30 pregens. The layout is the same as
 
 - Current HP is worked out in one cell, `HP_SHOWN` on Calculations. The script no longer holds a copy of the formula.
 - The Usage rule is in one place for powers and one for items, instead of 12 copies. New names: `POW_GREEN`, `POW_BOXES`, `ITEM_GREEN`, `ITEM_BOXES`.
-- The script finds cells through a table on Calculations, `NAME_MAP`. If you add a name that the script uses, add a row for it there. "Speed" in `Spec-v4.md` says why.
+- The script finds cells through a table on Calculations, `NAME_MAP`. If you add a name that the script uses, add a row for it there. "Speed" in the spec says why.
 - The script has real tests: `node --test simulator/test.js`. Every script change adds or updates them.
 - `TODO.md` lists improvements that aren't bugs.
 - `scripts/dump_sheet.py` no longer lists the results of a formula that fills a column as separate numbers.

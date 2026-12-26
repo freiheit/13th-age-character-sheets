@@ -28,7 +28,7 @@ A test marked `todo` shows a known bug from `BUGS.md`, and doesn't count as a fa
 
 ## Limits
 
-- Only two formulas are recalculated: which bonuses are on, and which rows are in the Battle list. Other cells keep the values they had when the template was downloaded.
+- Only a few formulas are recalculated: which bonuses are on, max HP with its bonuses, and which rows are in the Battle list. Other cells keep the values they had when the template was downloaded.
 - The tests count recalculations. Nothing here measures time.
 - Always finish with a real fight in a copy of the sheet.
 

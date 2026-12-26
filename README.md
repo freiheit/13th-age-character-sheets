@@ -8,9 +8,9 @@ Google Sheets character sheets for **13th Age 2nd Edition**. The sheet does the 
 
 | Item | What it is |
 |---|---|
-| **13th Age 2E Character Sheet (template v4)** | The blank template. **File > Make a copy** to start a character, then read its *Start here* tab. |
+| **13th Age 2E Character Sheet (template v5)** | The blank template. **File > Make a copy** to start a character, then read its *Start here* tab. |
 | **Pregens/** | Ready-to-play characters: Pelgrane's 2E pregenerated builds at level 1, three of them at level 10 with full magic item loadouts, and a Jedi-inspired monk at every level from 1 to 10. See the README in that folder. |
-| **Archive/** | Older versions kept for reference: the 1E sheet that inspired this one, templates v1, v2 and v3, and the pregens on templates v2 and v3. Use the v4 template for new characters. |
+| **Archive/** | Older versions kept for reference: the 1E sheet that inspired this one, templates v1 to v4, and the pregens on templates v2 to v4. Use the v5 template for new characters. |
 | **Development/** | How the sheet was made: changelog, requirements, specs, design rules, build scripts and every surviving version of the sheet's script. For anyone who wants to build their own version. See the README in that folder. |
 | **Testing/** | Unfinished drafts. Don't build a character on these. |
 
@@ -28,7 +28,7 @@ Google Sheets character sheets for **13th Age 2nd Edition**. The sheet does the 
 ## Features
 
 - **2E rules**: defenses, HP, recoveries, attack and damage come from class, level and ability scores, at every tier.
-- **Damage and healing**: type a number under Damage or Heal, or `=60` to set your HP. Temp HP goes first. Recoveries heal the average, or the total you rolled.
+- **Damage and healing**: type a number under Damage or Heal, `15/2` for half, or `=60` to set your HP. Damage rounds down and healing rounds up. Temp HP goes first. Recoveries heal the average, or the total you rolled.
 - **One Battle list**: attacks, powers and magic item powers in one place, each with its roll and its use boxes. End battle and Full heal-up bring the right uses back.
 - **Bonuses and conditions that end on time**: at the end of the battle, the start or end of your turn, your next hit, or the end of an attack cycle. Conditions apply their own penalties.
 - **Class resources**: Ki, Bravado, Momentum and so on. A power whose usage says `1 Ki` spends one when you tick it.

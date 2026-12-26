@@ -13,7 +13,7 @@ for n,d in wf.defined_names.items():
 here=pathlib.Path(__file__).parent
 newest=max(here.parent.glob('Code-v*.gs'),key=lambda p:float(p.stem[6:]))
 script=newest.read_text()
-used={n for n in out['names'] if re.search(r'\b'+n+r'\b',script) or re.match(r'(POW|ITEM|ONEUSE)_(NAME|USAGE|USES|TYPE)$|TRACK_\d$|SCRIPT_\w+$',n)}
+used={n for n in out['names'] if re.search(r'\b'+n+r'\b',script) or re.match(r'(POW|ITEM|ONEUSE)_(NAME|USAGE|USES|TYPE)$|TRACK_\d$|SCRIPT_\w+$|POW_ATK$',n)}
 keep={}
 for n in used:
   s,a,b,c,e=out['names'][n]

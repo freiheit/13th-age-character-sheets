@@ -1,6 +1,6 @@
 # Pregens
 
-Example characters on template v4 of the 13th Age 2E character sheet (one folder up). Use them as ready-to-play characters, or open one to see how a feature is used. **File > Make a copy** before you play one, so the original stays clean. The versions on templates v2 and v3 are in *Archive*.
+Example characters on template v5 of the 13th Age 2E character sheet (one folder up). Use them as ready-to-play characters, or open one to see how a feature is used. **File > Make a copy** before you play one, so the original stays clean. The versions on templates v2 to v4 are in *Archive*.
 
 ## Pelgrane's 2E pregenerated builds
 
