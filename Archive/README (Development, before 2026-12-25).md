@@ -1,0 +1,50 @@
+# Development files
+
+How the 13th Age 2E character sheet was designed and scripted, for anyone who wants to clone it and take it their own way. To just play, you don't need any of this: copy the template in the folder above.
+
+## What's here
+
+| File | What it is |
+|---|---|
+| `Requirements.md` | What the sheet has to do, and the design decisions behind it |
+| `Spec-v3.md` | How the current template works: tabs, calculations, named ranges, script |
+| `Design-system.md`, `design-tokens.json` | Colors, text sizes, grid and wording rules |
+| `Battle-tab-brief.md` | The brief used to redesign the top of the Battle tab |
+| `Spec-v1-original.md` | The first spec, for history. Much of it has changed since |
+| `Code-v8.gs` | **The current script**, the one in template v3 |
+| `Code-v1.gs` to `Code-v6.gs` | Earlier scripts, for history |
+
+## Script versions
+
+| Version | Date | For | What changed |
+|---|---|---|---|
+| 1 | 2026-12-16 | Template v1 | First script: action boxes and the ±HP cell |
+| 2 | 2026-12-17 | Template v2 | Current HP became a formula. *No copy kept* |
+| 3 | 2026-12-17 | Template v2 | Fixed a flash of #N/A while HP updated. The file has no version line |
+| 4 | 2026-12-21 | Template v3, first draft | Rewritten for the Battle tab. *No copy kept* |
+| 5 | 2026-12-22 | Template v3, draft | Separate Powers tab, bonuses linked to powers |
+| 6 | 2026-12-22 | Template v3, draft | Separate Damage and Heal cells, rolled healing, timed conditions |
+| 7 | 2026-12-22 | Template v3, draft | Ki and similar counters, on-hit rows, attack cycles. *No copy kept* |
+| 8 | 2026-12-22 | **Template v3** | A result row no longer counts its attack twice |
+
+A script only works with the template it was written for, because it finds cells by their named ranges.
+
+## Make your own version
+
+1. Open template v3 and choose **File > Make a copy**. The script comes along.
+2. Read `Spec-v3.md`, then open **Extensions > Apps Script** in your copy to change the script.
+3. Bump the version and date in the comment at the top of the script each time you change it, so you can tell which one a sheet has.
+4. Share what you make under the same license, credit this sheet, and keep the Pelgrane Press notice.
+5. This sheet uses 13th Age names under the 13th Age Community Use Policy (linked below). That permission is personal to freiheit and doesn't pass on with the CC license. If you publish your own version, follow the policy yourself: keep it free, include the notice with your project's name in it, and tell Pelgrane Press or Fire Opal Media about it.
+
+## What's left out
+
+- **Rulebook material.** No Pelgrane PDFs, pregen sheets or text extracted from the books. You need your own copies: [13th Age 2E](https://pelgranepress.com/13th-age-second-edition/) and [13 True Ways](https://pelgranepress.com/product/13-true-ways/). The rules of the nine core classes are also in the free [13th Age 2E SRD](https://pelgranepress.com/files/13th_Age/13th_Age_2e_System_Reference_Document_V2_0_Letter.pdf), which comes under the Open Game License.
+- **The Python generator** that built early drafts. The surviving copy is older than the released template, needs files that no longer exist, and contains rules text. The live template is the master.
+- **The script tests.** The surviving copy was written for a script version before 5 and doesn't run against any script here.
+
+---
+
+This character sheet project uses trademarks and/or copyrights owned by Fire Opal Media Inc., which are used under the Fire Opal Media Inc., [13th Age Community Use Policy](https://pelgranepress.com/2020/11/09/13th-age-community-use-policy/). We are expressly prohibited from charging you to use or access this content. This character sheet project is not published, endorsed, or specifically approved by Fire Opal Media.
+
+The sheet design, formulas, scripts and these notes are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). 13th Age content belongs to Pelgrane Press. This is an unofficial fan project, not affiliated with or endorsed by Pelgrane Press.

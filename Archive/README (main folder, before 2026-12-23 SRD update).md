@@ -1,0 +1,57 @@
+# 13th Age 2E Character Sheets
+
+Google Sheets character sheets for **13th Age 2nd Edition**. The sheet does the arithmetic and keeps track of what you've used. It shows what to roll, and you roll however your group does.
+
+## What's here
+
+| Item | What it is |
+|---|---|
+| **13th Age 2E Character Sheet (template v3)** | The blank template. **File > Make a copy** to start a character, then read its *Start here* tab. |
+| **Pregens/** | Ready-to-play characters: Pelgrane's 2E pregenerated builds at level 1, three of them at level 10 with full magic item loadouts, and a monk at levels 1 and 5. See the README in that folder. |
+| **Archive/** | Older versions kept for reference: the 1E sheet that inspired this one, templates v1 and v2, and the pregens on template v2. Use the v3 template for new characters. |
+| **Development/** | How the sheet was made: requirements, specs, design rules and every surviving version of the script. For anyone who wants to build their own version. See the README in that folder. |
+| **Testing/** | Unfinished drafts. Don't build a character on these. |
+
+## The tabs
+
+| Tab | What it's for |
+|---|---|
+| **Start here** | What to do for each common task, what the colors mean, links |
+| **Character** | Abilities, class, attack types, class resources, bonuses, notes |
+| **Items** | Magic items and attunement, one-use items, gear and gold |
+| **Powers** | Everything you can use: powers, spells, talents, feats |
+| **Battle** | The one tab you need in a fight |
+| **Arc and level** | Full heal-up, incremental advances, level up, and a log of what the sheet did |
+
+## Features
+
+- **2E rules**: defenses, HP, recoveries, attack and damage come from class, level and ability scores, at every tier.
+- **Damage and healing**: type a number under Damage or Heal, or `=60` to set your HP. Temp HP goes first. Recoveries heal the average, or the total you rolled.
+- **One Battle list**: attacks, powers and magic item powers in one place, each with its roll and its use boxes. End battle and Full heal-up bring the right uses back.
+- **Bonuses and conditions that end on time**: at the end of the battle, the start or end of your turn, your next hit, or the end of an attack cycle. Conditions apply their own penalties.
+- **Class resources**: Ki, Bravado, Momentum and so on. A power whose usage says `1 Ki` spends one when you tick it.
+- **Follow-ups**: rows under a power for what happens on a hit, a miss, an odd roll or an even hit.
+- **Magic items**: tier bonuses, the attunement limit, and a finder for items in the *Gamemaster's Guide*.
+- **Your own formulas**: a bonus can be a formula, such as "+2 while staggered", and everything important has a name (`STR_MOD`, `LEVEL`, `HP_CUR`).
+
+The tick boxes use a small Apps Script that copies with the sheet. Google may ask you to allow it the first time. If the boxes do nothing, see *Script setup* on the *Start here* tab.
+
+## Links
+
+- Pelgrane's 2E pregenerated character builds (blog series): https://pelgranepress.com/?s=%2213th%20Age%202e%20Pregenerated%20Character%20Builds%22
+- 13th Age 2E (Pelgrane Press): https://pelgranepress.com/13th-age-second-edition/
+- 13 True Ways (monk and other extra classes): https://pelgranepress.com/product/13-true-ways/
+- 13th Age SRD: https://www.13thagesrd.com/
+- Dice roller bot for Discord: https://github.com/freiheit/MvKDiceBot (13th Age rolls and escalation die tracking)
+
+## Credits
+
+- **13th Age** was designed by Rob Heinsoo and Jonathan Tweet and is published by **Pelgrane Press**. Rules text referenced on these sheets (page numbers like HH68 point to the *Heroes' Handbook*, GMG to the *Gamemaster's Guide*) belongs to Pelgrane. Buy the books; these sheets don't replace them.
+- The pregenerated builds are by **Jay Godden**, from Pelgrane's *13th Age 2E Pregenerated Character Builds* blog series. Each pregen sheet links its original post.
+- Sheet design and scripting: freiheit, built with help from Claude (Anthropic).
+
+This is an unofficial fan project and is not affiliated with or endorsed by Pelgrane Press.
+
+---
+
+The sheet design, formulas, scripts and these notes are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). 13th Age content, including the pregenerated builds, belongs to Pelgrane Press. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
