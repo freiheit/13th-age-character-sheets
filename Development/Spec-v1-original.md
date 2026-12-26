@@ -6,7 +6,7 @@ Dec 16, 2026 · freiheit, with help from Claude
 
 ## Summary
 
-One Google Sheets template that works for any 13th Age 2E character: stats are looked up from a visible `Data` tab, every value a formula might need has a named range, temporary and magic bonuses go in one Modifiers table, and checkbox-driven Apps Script handles HP changes and rests. 
+One Google Sheets template that works for any 13th Age 2E character: stats are looked up from a visible `Data` tab, every value a formula might need has a named range, temporary and magic bonuses go in one Modifiers table, and checkbox-driven Apps Script handles HP changes and rests.
 
 **Decisions already made**
 
