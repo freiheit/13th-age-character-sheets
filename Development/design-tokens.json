@@ -1,0 +1,437 @@
+{
+ "name": "13th Age",
+ "version": 1,
+ "color": {
+  "themes": [
+   {
+    "id": "sheet",
+    "name": "Sheet"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "ink",
+    "value": {
+     "sheet": "#1f1f1f"
+    },
+    "usage": "All body text, on every light fill in the system. Also the fill of the tab title block."
+   },
+   {
+    "name": "muted",
+    "value": {
+     "sheet": "#50555a"
+    },
+    "usage": "Help text and page references on `white` and `stripe`; the outline of set-up tick boxes on `yellow`."
+   },
+   {
+    "name": "white",
+    "value": {
+     "sheet": "#ffffff"
+    },
+    "usage": "Worked-out cells: the sheet fills these in, nobody types here. Text on `ink`, `band`, `group` and `alarm`."
+   },
+   {
+    "name": "band",
+    "value": {
+     "sheet": "#434343"
+    },
+    "usage": "Section bands and the column heads of the lists on Powers and Battle. Text on it is `white`."
+   },
+   {
+    "name": "group",
+    "value": {
+     "sheet": "#5b6167"
+    },
+    "usage": "Heading rows inside a long list, and the headings of the cards and blocks on Battle, one step lighter than `band`. Name in `white`, source note in `label`."
+   },
+   {
+    "name": "label",
+    "value": {
+     "sheet": "#e1e4e8"
+    },
+    "usage": "Column heads and field labels, with `ink` text. Also the quiet text on `group`."
+   },
+   {
+    "name": "line",
+    "value": {
+     "sheet": "#c9cdd2"
+    },
+    "usage": "Thin border on every cell. Decorative (1.6:1 on `white`): never the only sign that a cell is editable."
+   },
+   {
+    "name": "stripe",
+    "value": {
+     "sheet": "#f1f3f5"
+    },
+    "usage": "Every other row of the Battle list, to help the eye follow a row. Means nothing by itself."
+   },
+   {
+    "name": "yellow",
+    "value": {
+     "sheet": "#fff1cc"
+    },
+    "usage": "You fill this in while building the character: build, gear, notes. Changes rarely. `ink` text."
+   },
+   {
+    "name": "green",
+    "value": {
+     "sheet": "#e6f4ea"
+    },
+    "usage": "You toggle or count this during a battle or arc, and it stays as you set it. `ink` text, `green-ink` tick boxes."
+   },
+   {
+    "name": "green-on",
+    "value": {
+     "sheet": "#cfe9d6"
+    },
+    "usage": "The same cell while it is on: a ticked bonus, temp HP above 0, an effect running now. Always with bold text."
+   },
+   {
+    "name": "green-ink",
+    "value": {
+     "sheet": "#2b5f1a"
+    },
+    "usage": "Tick box outline and tick on `green` and `purple`."
+   },
+   {
+    "name": "green-line",
+    "value": {
+     "sheet": "#7a9c80"
+    },
+    "usage": "Edge of green cells that hold a number or choice, on `white`. Just under 3:1 against `green`, so keep the fill too."
+   },
+   {
+    "name": "orange",
+    "value": {
+     "sheet": "#fce5cd"
+    },
+    "usage": "You tick or type this, the sheet works it out, and it clears itself: damage, action boxes, one-use items. `ink` text."
+   },
+   {
+    "name": "orange-ink",
+    "value": {
+     "sheet": "#8f4700"
+    },
+    "usage": "Tick box and 2px edge on `orange`; the words `Roll` and `1 left` when a row needs a roll now."
+   },
+   {
+    "name": "blue",
+    "value": {
+     "sheet": "#e8f0fe"
+    },
+    "usage": "The most important numbers to read, and the message line on Items. Read-only. `ink` text, bold."
+   },
+   {
+    "name": "purple",
+    "value": {
+     "sheet": "#ede7f6"
+    },
+    "usage": "Use boxes that come back only at a full heal-up. `green` ones come back after each battle."
+   },
+   {
+    "name": "red",
+    "value": {
+     "sheet": "#f9d2cf"
+    },
+    "usage": "Warning: staggered, a ticked condition, ongoing damage, Skulls above 0, no recoveries left. `red-ink` text, bold."
+   },
+   {
+    "name": "red-ink",
+    "value": {
+     "sheet": "#8c0d0d"
+    },
+    "usage": "Text and tick box on `red`."
+   },
+   {
+    "name": "alarm",
+    "value": {
+     "sheet": "{red-ink}"
+    },
+    "usage": "Fill for Down and Dead only, with bold `white` text. The one solid red in the system."
+   },
+   {
+    "name": "turn",
+    "value": {
+     "sheet": "#93c47d"
+    },
+    "usage": "It is your turn: the message line and the My turn box. `ink` text, bold. Nothing else uses it."
+   },
+   {
+    "name": "filter",
+    "value": {
+     "sheet": "#ffe08a"
+    },
+    "usage": "The Show in list picker while it hides rows, so a short list is never mistaken for the whole one. `ink` text, bold."
+   },
+   {
+    "name": "off",
+    "value": {
+     "sheet": "#f3f3f3"
+    },
+    "usage": "An action that does nothing right now, such as death saves above 0 HP. `off-ink` text."
+   },
+   {
+    "name": "off-ink",
+    "value": {
+     "sheet": "#666666"
+    },
+    "usage": "Text of anything used up or not available, on `off`, `white` and `stripe`, and the sample text in an empty `green` entry. Used-up names are also struck through."
+   },
+   {
+    "name": "tab-character",
+    "value": {
+     "sheet": "#fbc02d"
+    },
+    "usage": "Sheet tab color for Character, where you fill yourself in. The strong version of `yellow`."
+   },
+   {
+    "name": "tab-items",
+    "value": {
+     "sheet": "#1565c0"
+    },
+    "usage": "Sheet tab color for Items. It only tells the tab apart; it does not mean what `blue` means in a cell."
+   },
+   {
+    "name": "tab-powers",
+    "value": {
+     "sheet": "#00838f"
+    },
+    "usage": "Sheet tab color for Powers. Teal means nothing elsewhere in the system."
+   },
+   {
+    "name": "tab-battle",
+    "value": {
+     "sheet": "#c75300"
+    },
+    "usage": "Sheet tab color for Battle, where you act. The strong version of `orange`."
+   },
+   {
+    "name": "tab-arc",
+    "value": {
+     "sheet": "#6a1b9a"
+    },
+    "usage": "Sheet tab color for Arc and level, where you tick Full heal-up. The strong version of `purple`."
+   },
+   {
+    "name": "tab-system",
+    "value": {
+     "sheet": "#9e9e9e"
+    },
+    "usage": "Sheet tab color for Data and Calculations, which players leave alone."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [
+   {
+    "family": "Metamorphous",
+    "file": "fonts/Metamorphous-Regular.woff2",
+    "weight": "400",
+    "style": "normal"
+   }
+  ],
+  "families": {
+   "sans": "Arial, Helvetica, sans-serif",
+   "heading": "Metamorphous, Arial, sans-serif",
+   "number": "Verdana, 'DejaVu Sans', Arial, sans-serif"
+  },
+  "groups": [
+   {
+    "name": "Sheet",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "text-stat",
+      "family": "number",
+      "fontSize": "21.333px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "sample": "160",
+      "usage": "16pt Verdana bold. The big numbers in the Battle bar only."
+     },
+     {
+      "name": "text-title",
+      "family": "heading",
+      "fontSize": "18.667px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "sample": "Arc and level",
+      "usage": "14pt Metamorphous bold. Tab title, in `white` on `ink`."
+     },
+     {
+      "name": "text-name",
+      "family": "heading",
+      "fontSize": "16px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "sample": "Character name · Monk 5",
+      "usage": "12pt Metamorphous bold. The character's name and level, which title the Battle tab, in `white` on `ink`."
+     },
+     {
+      "name": "text-band",
+      "family": "heading",
+      "fontSize": "14.667px",
+      "lineHeight": 1.2,
+      "fontWeight": 400,
+      "sample": "Attack types",
+      "usage": "11pt Metamorphous regular. The name in a section band, in `white` on `band`. Never smaller: the strokes are thin."
+     },
+     {
+      "name": "text-entry",
+      "family": "number",
+      "fontSize": "18.667px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "sample": "12",
+      "usage": "14pt Verdana bold. The Damage, Heal and Temp HP entries."
+     },
+     {
+      "name": "text-number",
+      "family": "number",
+      "fontSize": "13.333px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "sample": "d20+18",
+      "usage": "10pt Verdana bold. Rolls, and key numbers and modifiers on `blue`."
+     },
+     {
+      "name": "text-number-plain",
+      "family": "number",
+      "fontSize": "13.333px",
+      "lineHeight": 1.2,
+      "fontWeight": 400,
+      "sample": "+31",
+      "usage": "10pt Verdana. Numbers you type while building, and numbers the sheet answers on `white`."
+     },
+     {
+      "name": "text-strong",
+      "fontSize": "13.333px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "sample": "Quarterstaff of Flurry",
+      "usage": "10pt bold. Names in a list, `group` headings, and words in a key cell, such as OK."
+     },
+     {
+      "name": "text-body",
+      "fontSize": "13.333px",
+      "lineHeight": 1.2,
+      "fontWeight": 400,
+      "sample": "Hit: you can pop free from the target.",
+      "usage": "10pt. The words you type and the words the sheet answers."
+     },
+     {
+      "name": "text-label",
+      "fontSize": "12px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "sample": "Recovery roll",
+      "usage": "9pt bold. Column heads, field labels, action box labels."
+     },
+     {
+      "name": "text-small",
+      "fontSize": "12px",
+      "lineHeight": 1.2,
+      "fontWeight": 400,
+      "sample": "Boots add another +3 for footwork.",
+      "usage": "9pt. Help text, usage, page references. The smallest size in the system."
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "note": "A 20px column grid with 6px gutters. 50 units and one gutter come to 1006px, which fits a small laptop screen without sideways scrolling.",
+  "tokens": [
+   {
+    "name": "unit",
+    "value": "20px",
+    "usage": "One grid column. Every tab but Powers is 50 of these; cells are merged across whole units."
+   },
+   {
+    "name": "gutter",
+    "value": "6px",
+    "usage": "The narrow empty column at the left of a tab."
+   },
+   {
+    "name": "spacer",
+    "value": "8px",
+    "usage": "The empty row between two sections."
+   },
+   {
+    "name": "cell-pad",
+    "value": "3px",
+    "usage": "Space between a cell's edge and its text (Google Sheets' own)."
+   },
+   {
+    "name": "row-label",
+    "value": "17px",
+    "usage": "A label row that sits on top of a value."
+   },
+   {
+    "name": "row-head",
+    "value": "20px",
+    "usage": "Column heads of a table, and the heading of a card on Battle."
+   },
+   {
+    "name": "row-list",
+    "value": "21px",
+    "usage": "A row in a long list: Powers, bonuses, the Battle list. Grows when the text wraps."
+   },
+   {
+    "name": "row",
+    "value": "24px",
+    "usage": "A normal table row, a section band, a tick box row. The smallest tick target in a table you use mid-fight is one `unit` wide."
+   },
+   {
+    "name": "row-value",
+    "value": "26px",
+    "usage": "Name, class and key numbers under their labels."
+   },
+   {
+    "name": "row-action",
+    "value": "28px",
+    "usage": "Action boxes whose label stays on one line, and the entries of a new bonus or condition."
+   },
+   {
+    "name": "row-stat",
+    "value": "30px",
+    "usage": "The big numbers in the Battle bar, and its action and bonus boxes, whose labels can take two lines."
+   },
+   {
+    "name": "row-title",
+    "value": "34px",
+    "usage": "The title row at the top of a tab."
+   }
+  ]
+ },
+ "radius": {
+  "note": "Spreadsheet cells have square corners.",
+  "tokens": [
+   {
+    "name": "radius-cell",
+    "value": "0px",
+    "usage": "Every cell, band and block."
+   },
+   {
+    "name": "radius-tick",
+    "value": "2px",
+    "usage": "Tick boxes, matching the ones Google Sheets draws."
+   }
+  ]
+ },
+ "edge": {
+  "note": "Border widths.",
+  "tokens": [
+   {
+    "name": "edge-thin",
+    "value": "1px",
+    "usage": "Every cell border, in `line`, or `green-line` on green entry cells."
+   },
+   {
+    "name": "edge-medium",
+    "value": "2px",
+    "usage": "Things that act when you touch them: orange cells in `orange-ink`, bonus tick boxes on Character in `green-line`."
+   }
+  ]
+ }
+}
