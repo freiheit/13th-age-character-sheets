@@ -40,6 +40,7 @@ The tick boxes use a small Apps Script that copies with the sheet. Google may as
 
 ## Links
 
+- Blog post about how and why I made these sheets: https://freiheit.wtf/2026/12/thing-i-did-gsheets-13th-age-2e-character-sheets/
 - Pelgrane's 2E pregenerated character builds (blog series): https://pelgranepress.com/?s=%2213th%20Age%202e%20Pregenerated%20Character%20Builds%22
 - 13th Age 2E (Pelgrane Press): https://pelgranepress.com/13th-age-second-edition/
 - 13th Age 2E SRD (free rules reference, the nine core classes): https://pelgranepress.com/files/13th_Age/13th_Age_2e_System_Reference_Document_V2_0_Letter.pdf
