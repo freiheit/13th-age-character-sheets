@@ -14,13 +14,13 @@ Copying the template is far easier than rebuilding it, and the copy brings the s
 
 ## The steps
 
-1. **Decide what the sheet is for.** `Requirements.md` has the result, `Spec-v1-original.md` the first plan. The most useful early choices: never roll dice, never track the escalation die, keep a whole fight on one tab.
+1. **Decide what the sheet is for.** `Requirements.md` has the result, `History/Spec-v1-original.md` the first plan. The most useful early choices: never roll dice, never track the escalation die, keep a whole fight on one tab.
 2. **Collect the numbers from the books.** Two separate passes pulled out the class tables, and the differences were checked against the page. The printed tables have a few misprints, so compare them with the class text too.
 3. **Fill in the Data tab** (layout below).
 4. **Build the layout and formulas.** Name every cell that a formula or the script uses. `Template-v5-dump.txt` lists all the formulas, names, dropdowns and conditional formats.
 5. **Add the script.** Paste `Code-v10.gs` under Extensions > Apps Script. It finds cells only by name.
 6. **Check against known characters.** Pelgrane's free [pregenerated 2E builds](https://pelgranepress.com/?s=%2213th%20Age%202e%20Pregenerated%20Character%20Builds%22) come with filled-in sheets at several levels. Differences are usually yours, but not always: a few printed numbers don't match the 2E formulas.
-7. **Play with it.** The Battle tab was redesigned after three trial layouts went through the same ten tasks. `Battle-tab-brief.md` has the tasks.
+7. **Play with it.** The Battle tab was redesigned after three trial layouts went through the same ten tasks. `History/Battle-tab-brief.md` has the tasks.
 
 ## The Data tab
 
@@ -37,14 +37,14 @@ Its contents come from the books, so they aren't in this folder. They are in the
 
 ## Building from a file
 
-`scripts/v1-gen.py` and `scripts/v3-draft-build3.py` show two ways:
+`History/v1-gen.py` and `History/v3-draft-build3.py` show two ways:
 
 - **Google Sheets API requests** (v1). Exact, but slow to change.
 - **An .xlsx made with openpyxl, uploaded to Drive as a Google Sheet** (v2 and the v3 draft). Faster to redo.
 
 Things that went wrong with the .xlsx way:
 
-- **Google-only functions** such as `REGEXMATCH` and `FILTER` must be wrapped the way Google exports them. See `G()` in `scripts/lay.py`.
+- **Google-only functions** such as `REGEXMATCH` and `FILTER` must be wrapped the way Google exports them. See `G()` in `History/lay.py`.
 - **Tick boxes** made in Excel are ignored. Add them after the upload, through the API or with Insert > Checkbox.
 - **Column widths** depend on the workbook's default font. With plain Arial 10, one width unit is about 11 px. With a wrong default font, untouched cells also hide what you type in them.
 - **Conditional formats** come out in a different order. Check which one wins where they overlap.
@@ -58,7 +58,7 @@ Things that went wrong with the .xlsx way:
 
 ## Testing the script
 
-Apps Script can't easily be tested inside Google, so the tests ran in Node.js against a stand-in for the spreadsheet. `simulator/test.js` has the tests for the current script. `scripts/v3-draft-test_script.js` is an older set. The final set of 81 tests for v8 was not kept.
+Apps Script can't easily be tested inside Google, so the tests ran in Node.js against a stand-in for the spreadsheet. `simulator/test.js` has the tests for the current script. `History/v3-draft-test_script.js` is an older set. The final set of 81 tests for v8 was not kept.
 
 The stand-in recalculates only the few formulas the script depends on within a click, and can't show how fast Google is. Always finish with a real fight in a copy, following "Checking a change" in `Spec-v5.md`.
 

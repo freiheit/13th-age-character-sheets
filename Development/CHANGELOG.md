@@ -6,7 +6,11 @@ The template has versions such as v3. `Code.gs` has its own number, such as scri
 
 ## Unreleased
 
-Nothing yet.
+The sheet itself hasn't changed.
+
+**Changed**
+
+- Pregens, Archive and Development are sorted into subfolders: pregens by set, Archive by template version, and old scripts and specs in `Development/History`.
 
 ## Template v5, 2026-12-26
 

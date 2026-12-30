@@ -1,6 +1,6 @@
 # Brief: rearranging the top of the Battle tab
 
-Written 2026-12-22 for the redesign that became template v3. Three layouts were tried and the best parts of two were combined. The result is described in `Spec-v3.md`.
+Written 2026-12-22 for the redesign that became template v3. Three layouts were tried and the best parts of two were combined. The result is described in `Spec-v3.md` (in *Archive/Template v3/Development*).
 
 During a fight the player looks at one tab, Battle. Its top part holds everything you change in a fight. Under it is a long list of what the character can do. This brief covers the top part only.
 

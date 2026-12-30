@@ -89,7 +89,7 @@ One Google Sheets template that anyone can copy and use for any 13th Age 2nd Edi
 - Plan big changes first, and draft them in the Testing folder.
 - Check for hand edits before changing a sheet. Afterwards check formulas, named ranges and key numbers.
 - Make new sheets by copying the template, so the script comes along.
-- Move old versions to Archive. Don't delete them.
+- Move old versions to Archive, in one folder per template version. Don't delete them.
 - Every release gets an entry in `CHANGELOG.md`.
 - Pregens credit and link their Pelgrane post.
 

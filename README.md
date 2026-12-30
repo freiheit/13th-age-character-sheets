@@ -10,9 +10,9 @@ Google Sheets character sheets for **13th Age 2nd Edition**. The sheet does the 
 |---|---|
 | **13th Age 2E Character Sheet (template v5)** | The blank template. **File > Make a copy** to start a character, then read its *Start here* tab. |
 | **Pregens/** | Ready-to-play characters. *Pelgrane* has the publisher's 2E pregenerated builds at levels 1 and 10 (level 10 with full magic item loadouts), *Freiheit Jedi Monk* has a Jedi-inspired monk at every level from 1 to 10, and *Rows to copy* has ready-made power and item rows for your own character. See the README in that folder. |
-| **Archive/** | Older versions kept for reference: the 1E sheet that inspired this one, templates v1 to v4, and the pregens on templates v2 to v4. Use the v5 template for new characters. |
+| **Archive/** | Older versions kept for reference: the 1E sheet that inspired this one, templates v1 to v4, and the pregens on templates v2 to v4, in one folder per template version. Use the v5 template for new characters. |
 | **Development/** | How the sheet was made: changelog, requirements, specs, design rules, build scripts and every surviving version of the sheet's script. For anyone who wants to build their own version. See the README in that folder. |
-| **Testing/** | Unfinished drafts. Don't build a character on these. |
+| **Testing/** | Unfinished drafts, when there are any. Don't build a character on these. |
 
 ## The tabs
 

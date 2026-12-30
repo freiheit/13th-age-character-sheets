@@ -14,22 +14,24 @@ How the 13th Age 2E character sheet was designed and scripted, for anyone who wa
 | `Requirements.md` | What the sheet has to do, and the design decisions behind it |
 | `Spec-v5.md` | How the current template works: tabs, calculations, named ranges, script |
 | `Design-system.md`, `design-tokens.json` | Colors, text sizes, grid and wording rules |
-| `Battle-tab-brief.md` | The brief used to redesign the top of the Battle tab |
-| `Spec-v1-original.md` | The first spec, for history. Much of it has changed since |
 | `Code-v10.gs` | **The current script**, the one in template v5 |
-| `Code-v1.gs` to `Code-v9.3.gs` | Earlier scripts, for history |
 | `Template-v5-dump.txt` | Template v5 as text: formulas, named ranges, dropdowns, conditional formats, sizes |
-| `scripts/` | The Python and JavaScript used to build and check the sheet (below) |
+| `scripts/` | `dump_sheet.py` turns a downloaded sheet into text, so you can compare two versions. It made `Template-v5-dump.txt` |
 | `simulator/` | Tests for the script. They run on your computer, without Google. See the README in it |
+| `History/` | Earlier scripts, the first spec and the old build scripts (below) |
 
-**In `scripts/`:**
+**In `History/`:**
 
 | File | What it is |
 |---|---|
-| `dump_sheet.py` | Turns a downloaded sheet into text, so you can compare two versions. It made `Template-v5-dump.txt` |
+| `Code-v1.gs` to `Code-v9.3.gs` | Earlier scripts |
+| `Spec-v1-original.md` | The first spec. Much of it has changed since |
+| `Battle-tab-brief.md` | The brief used to redesign the top of the Battle tab |
 | `v1-gen.py` | Built template v1. Runs, and writes Google Sheets API requests |
 | `v3-draft-build3.py`, `lay.py` | Built the first draft of v3. Doesn't run any more: four of its input files are missing |
 | `v3-draft-test_script.js` | Tests for script v4. They fail on the scripts here, but the approach is reusable |
+
+Specs and dumps of retired templates are in *Archive*, in the folder of their template version.
 
 ## Script versions
 
