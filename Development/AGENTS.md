@@ -13,7 +13,7 @@ A Google Sheets character sheet for 13th Age 2nd Edition: formulas, plus one App
 | look for one formula, dropdown or conditional format | `Template-v5-dump.txt` (search it, it's long) |
 | build tabs from a file, or replace tabs in a live sheet | `How-it-was-built.md` |
 
-`Code-v10.gs` is the current script. The other `Code-v*.gs`, `Spec-v1-original.md` and most of `scripts/` are history; only `scripts/dump_sheet.py` is for daily use.
+`Code-v10.gs` is the current script. Everything in `History/` is old: earlier scripts, the first spec and the old build scripts.
 
 ## Commands
 
@@ -55,7 +55,7 @@ The tests run the script against a stand-in for Google Sheets that recalculates 
 
 1. The checks under "Checking a change" in `Spec-v5.md` pass.
 2. A `dump_sheet.py` diff of before and after shows only what you meant to change.
-3. A changed script has a new version in its header, in `SCRIPT_VERSION` and in `SCRIPT_NEEDED` on Start here, a new date in its header, and is saved as `Code-vN.gs`.
+3. A changed script has a new version in its header, in `SCRIPT_VERSION` and in `SCRIPT_NEEDED` on Start here, a new date in its header, and is saved as `Code-vN.gs`. The script it replaces moves to `History/`.
 4. `CHANGELOG.md` has an entry for what changed, a fixed bug is gone from `BUGS.md` and a new one is in it, and `Spec-v5.md` and `README.md` match the new state.
 5. If you couldn't click the tick boxes in Google yourself, say so and list what a person should try.
 

@@ -1,6 +1,6 @@
 # Original spec (template v1), superseded
 
-This is the plan approved before anything was built, kept for history. Much of it changed by v3, including the tabs, the names and the script. For how the sheet works now, read `Spec-v3.md`.
+This is the plan approved before anything was built, kept for history. Much of it changed by v3, including the tabs, the names and the script. For how the sheet works now, read `Spec-v3.md` (in *Archive/Template v3/Development*).
 
 Dec 16, 2026 · freiheit, with help from Claude
 
