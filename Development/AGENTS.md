@@ -58,7 +58,7 @@ The tests run the script against a stand-in for Google Sheets that recalculates 
 3. A changed script has a new version in its header, in `SCRIPT_VERSION` and in `SCRIPT_NEEDED` on Start here, a new date in its header, and is saved as `Code-vN.gs`. The script it replaces moves to `History/`.
 4. `CHANGELOG.md` has an entry for what changed, a fixed bug is gone from `BUGS.md` and a new one is in it, and `Spec-v5.1.md` and `README.md` match the new state.
 5. If you couldn't click the tick boxes in Google yourself, say so and list what a person should try.
-6. A new template version has a GitHub release (last section of `CHANGELOG.md`).
+6. A new template version has a GitHub release. A workflow publishes it (last section of `CHANGELOG.md`).
 
 ---
 
