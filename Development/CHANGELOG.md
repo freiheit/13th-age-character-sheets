@@ -175,6 +175,7 @@ Script v1. The first version, planned from a 13th Age 1E Google sheet and the 2E
 3. When a release fixes a bug from `BUGS.md`, put it under Fixed and take it out of that file.
 4. Use the groups Added, Changed, Removed and Fixed. Say what a player notices.
 5. To check that nothing is missing, compare the old and new template with `scripts/dump_sheet.py`.
+6. For a new template version, a GitHub Actions workflow publishes a [GitHub release](https://github.com/freiheit/13th-age-character-sheets/releases) when the template's new `.url` file reaches the main folder on `main`. It takes the notes from the version's section here, so merge that section first and keep the heading in the same form.
 
 ---
 

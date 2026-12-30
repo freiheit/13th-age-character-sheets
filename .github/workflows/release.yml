@@ -1,0 +1,67 @@
+# Publishes a GitHub release for every template version that doesn't have one yet.
+# The tag goes on the commit that added that version's .url file to the main folder.
+# The notes come from Development/CHANGELOG.md.
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.url" # main folder only
+      - .github/workflows/release.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Publish missing releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo_url="https://github.com/$GITHUB_REPOSITORY"
+          prefix="13th Age 2E Character Sheet (template "
+
+          # "commit<TAB>file", oldest first
+          added=$(git log --reverse --no-renames --diff-filter=A --format=%H --name-only -- ":(glob)${prefix}v*).url" |
+            awk '/^[0-9a-f]+$/ {commit = $0; next} NF {print commit "\t" $0}')
+          newest=$(tail -n 1 <<<"$added" | cut -f 2)
+
+          while IFS=$'\t' read -r commit file; do
+            version=${file#"$prefix"}
+            version=${version%).url}
+            if gh release view "$version" >/dev/null 2>&1; then
+              echo "$version: already released"
+              continue
+            fi
+
+            heading=$(grep -F "## Template $version, " Development/CHANGELOG.md) ||
+              { echo "::error::CHANGELOG.md has no section for $version"; exit 1; }
+            changes=$(awk -v heading="$heading" '/^## / {show = ($0 == heading); next} show' Development/CHANGELOG.md)
+            script=$(grep -oE -m 1 'script v[0-9]+(\.[0-9]+)*' <<<"$changes" | head -n 1 || true)
+            sheet=$(git show "$commit:$file" | grep -oE 'https://docs\.google\.com/spreadsheets/d/[A-Za-z0-9_-]+')
+
+            latest=false
+            if [ "$file" = "$newest" ]; then latest=true; fi
+
+            gh release create "$version" --target "$commit" --latest="$latest" \
+              --title "Template $version${script:+ ($script)}" --notes-file - <<NOTES
+          Released ${heading##*, }. **[Open template $version in Google Sheets]($sheet/edit)**, then choose **File > Make a copy**. The zip below has the script, spec and notes, but the sheets in it are only links.
+
+          For a new character, use the [latest version]($repo_url/releases/latest).
+          $changes
+
+          ---
+
+          Unofficial fan project, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). 13th Age content belongs to Pelgrane Press. Credits and the Community Use notice are in the [README]($repo_url/blob/main/README.md).
+          NOTES
+          done <<<"$added"
