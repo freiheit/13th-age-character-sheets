@@ -9,6 +9,7 @@ Old versions, kept for reference. For a new character, use the current template 
 | **Template v2/** | The retired template and its pregens |
 | **Template v3/** | The retired template, its first draft, its pregens and development files, and superseded READMEs and design documents (*Old documents*) |
 | **Template v4/** | The retired template, its pregens and development files, and unreleased drafts marked "don't use" |
+| **Template v5/** | The retired template, its pregens and development files |
 
 The scripts of every version are in *Development/History*. `CHANGELOG.md` in *Development* says what changed in each version.
 

@@ -1,6 +1,6 @@
 # Pregens
 
-Example characters on template v5 of the 13th Age 2E character sheet (one folder up). Use them as ready-to-play characters, or open one to see how a feature is used. **File > Make a copy** before you play one, so the original stays clean. The versions on templates v2 to v4 are in *Archive*, in the folder of their template version.
+Example characters on template v5.1 of the 13th Age 2E character sheet (one folder up). Use them as ready-to-play characters, or open one to see how a feature is used. **File > Make a copy** before you play one, so the original stays clean. The versions on templates v2 to v5 are in *Archive*, in the folder of their template version.
 
 | Folder | What's in it |
 |---|---|
@@ -49,7 +49,7 @@ Their stats, powers and feats follow Pelgrane's level 10 builds. **The magic ite
 The *Rows to copy* folder has ten sheets that aren't characters to play. They hold the powers, talents, feats and magic items that no other sheet here has, so you don't have to work out how to enter them.
 
 - **Which one**: one for each of the nine core classes, plus **Impossible Adventurer** for kin powers, general feats and familiars. The magic items are spread over the class sheets.
-- **How to copy**: copy a row's cells from Powers, Items or Bonuses, and paste them into the same tab of your own sheet. Use a sheet on template v5.
+- **How to copy**: copy a row's cells from Powers, Items or Bonuses, and paste them into the same tab of your own sheet. Use a sheet on template v5 or v5.1.
 - **Then adjust**: pick your own attack in the Attack column, and delete the feats you don't have. Numbers follow your level.
 - **Source**: only the free 13th Age 2E SRD, so there are no *13 True Ways* classes. The text is our own short summary, and the Page column gives the SRD page.
 

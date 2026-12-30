@@ -1,0 +1,3232 @@
+Template v5.1 as text, made on 2026-12-29 with: python3 scripts/dump_sheet.py template.xlsx --public
+Left out: the Data tab's contents and texts over 60 characters. Both are in the template itself.
+License: CC BY-NC-SA 4.0. 13th Age content belongs to Pelgrane Press. Unofficial fan project; see README.md for the full notice.
+
+# Named ranges
+ABIL_BASE	Character!E13:E18
+ABIL_DMGS	Calculations!D29:D34
+ABIL_MODS	Calculations!C29:C34
+ABIL_NAMES	Calculations!B29:B34
+AC	Calculations!L32
+ACTION_LOG	'Arc and level'!B37:B46
+ACT_ADD	Battle!AL14
+ACT_END	Battle!AE1
+ACT_HEALUP	'Arc and level'!B4
+ACT_LEVELUP	'Arc and level'!B25
+ACT_RALLY	Battle!AD8
+ACT_RECOVERY	Battle!W8
+ACT_SAVE_FAILED	Battle!O8
+ACT_SAVE_MADE	Battle!G8
+ACT_SPEND	Battle!AF6
+ACT_START	Battle!W1
+ADV_ALL	'Arc and level'!B12:B22
+ADV_HP	'Arc and level'!B16
+ADV_ITEM	'Arc and level'!B17
+ADV_LABEL	'Arc and level'!D12:D22
+ADV_MD	'Arc and level'!B18
+ADV_MULT	'Arc and level'!B13
+ADV_PD	'Arc and level'!B19
+ADV_SKILLS	'Arc and level'!B21
+ARMOR	Character!AK3
+ARMOR_PENALTY	Calculations!L9
+ATK_AVG	Calculations!F38:F43
+ATK_BATTLE	Character!B23:B28
+ATK_DICE	Character!U23:U28
+ATK_DMG	Character!R23:R28
+ATK_DMG_TOTAL	Calculations!E38:E43
+ATK_HIT	Character!O23:O28
+ATK_HIT_TOTAL	Calculations!C38:C43
+ATK_KIND	Character!K23:K28
+ATK_MISS	Character!AC23:AC28
+ATK_MISS_OUT	Calculations!G38:G43
+ATK_NAME	Character!D23:D28
+ATK_PLUS_DMG	Character!Z23:Z28
+ATK_PLUS_HIT	Character!X23:X28
+ATK_ROLL	Calculations!D38:D43
+ATK_SHOW	Calculations!D46:D51
+ATK_SHOW_PLAIN	Calculations!E46:E51
+ATK_TEXT	Calculations!G46:G51
+ATTUNE_MAX	Calculations!L24
+ATTUNE_USED	Calculations!L25
+BELT	Calculations!L37
+BG_NAME	Character!X13:X18
+BG_POINTS	Character!AG13:AG18
+BONUS_FROM	Battle!G14
+BONUS_TO	Battle!V14
+BONUS_UNTIL	Battle!AD14
+BONUS_VALUE	Battle!P14
+CHA	Character!K18
+CHA_DMG	Character!T18
+CHA_MOD	Character!N18
+CLASS	Character!P3
+CLASS_ROW	Calculations!L5
+CLASS_TABLE	Data!A4:U23
+CON	Character!K14
+COND_ATK	Calculations!Q4:Q14
+COND_DEF	Calculations!R4:R14
+COND_EFFECT	Calculations!S4:S14
+COND_NAME	Calculations!O4:O14
+COND_ON	Calculations!P4:P14
+COND_STRIP	Battle!G10:AJ11
+CON_DMG	Character!T14
+CON_MOD	Character!N14
+CRIT_ON	Calculations!L36
+CV_ARMOR_AC	Calculations!L7
+CV_HP_BASE	Calculations!L6
+CV_HP_MULT	Calculations!L21
+CV_MD_BASE	Calculations!L11
+CV_MID_AC	Calculations!L12
+CV_MID_MD	Calculations!L14
+CV_MID_PD	Calculations!L13
+CV_MISS	Calculations!L17
+CV_PD_BASE	Calculations!L10
+CV_REC_DIE	Calculations!L16
+CV_SHIELD_AC	Calculations!L8
+CYCLE_AT	Calculations!L51
+DEX	Character!K15
+DEX_DMG	Character!T15
+DEX_MOD	Character!N15
+DISENGAGE	Calculations!I18
+EPIC_BONUS	Calculations!L23
+EV_NAME	Data!I27:I31
+EV_PAGE	Data!M27:M31
+EV_ROLL	Data!K27:K31
+EV_TEXT	Data!L27:L31
+EV_TYPE	Data!H27:H31
+EV_USAGE	Data!J27:J31
+FIND_SLOT	Items!E35
+FIND_TIER	Items!S35
+FOUND_COUNT	Calculations!V4
+GEAR	Items!AI23:AI32
+GEAR_COUNT	Items!AF23:AF32
+GMG_NAME	Data!Y4:Y151
+GMG_PAGE	Data!AB4:AB151
+GMG_SLOT	Data!X4:X151
+GMG_TIER	Data!Z4:Z151
+GMG_USAGE	Data!AA4:AA151
+HEAL_NEXT	Calculations!L50
+HEAL_ROLL	Battle!AB7
+HP_CUR	Battle!B7
+HP_DAMAGE	Battle!G7
+HP_DEAD	Calculations!L31
+HP_DMG	Calculations!L44
+HP_HEAL	Battle!J7
+HP_MAX	Calculations!L28
+HP_NEXT	Calculations!L29
+HP_SHOWN	Calculations!L52
+HP_TEMP	Battle!M7
+ICON_DICE	Character!AU13:AU18
+ICON_NAME	Character!AK13:AK18
+ICON_POINTS	Calculations!L26
+ICON_READY	Character!AW13:AW18
+ICON_REL	Character!AQ13:AQ18
+INIT	Calculations!L35
+INT	Character!K16
+INT_DMG	Character!T16
+INT_MOD	Character!N16
+IN_BATTLE	Calculations!L46
+ITEM_ATTUNED	Items!B6:B19
+ITEM_BONUS	Items!BD6:BD19
+ITEM_BOXES	Items!BC6:BC19
+ITEM_CLASH	Calculations!L42
+ITEM_COST	Items!BE6:BE19
+ITEM_GREEN	Items!BB6:BB19
+ITEM_NAME	Items!J6:J19
+ITEM_PAGE	Items!AX6:AX19
+ITEM_SLOT	Items!E6:E19
+ITEM_TEXT	Items!AI6:AI19
+ITEM_TIER	Items!R6:R19
+ITEM_USAGE	Items!AB6:AB19
+ITEM_USES	Items!AF6:AH19
+KIN	Character!B5
+KIN_POWER	Character!P5
+LASTS	Data!C59:C74
+LASTS_SHORT	Data!O59:O74
+LAST_ACTION	Battle!H2
+LEVEL	Character!AB3
+LEVEL_TABLE	Data!A27:F36
+LIST_MOVED	Calculations!L48
+LIST_POS	Calculations!AQ4:AQ103
+LIST_SRC	Battle!BC20:BC119
+LIST_USES	Battle!N20:R119
+MD	Calculations!L34
+MOD_ACTIVE	Calculations!R19:R37
+MOD_ALWAYS	Calculations!S19:S37
+MOD_ENDS	Character!Y33:Y51
+MOD_KIND	Character!AG33:AG51
+MOD_NAME	Character!D33:D51
+MOD_NOTES	Character!AM33:AM51
+MOD_ON	Character!B33:B42
+MOD_QUICK	Calculations!Q19:Q37
+MOD_SKIP	Calculations!P19:P37
+MOD_STRIP	Battle!G16:AY17
+MOD_TARGET	Character!S33:S51
+MOD_VALUE	Character!P33:P51
+NAME	Character!B3
+NAME_MAP	Calculations!AX4:BC92
+NOTES	Character!B55:B69
+ONEUSE_COUNT	Items!D23:D32
+ONEUSE_NAME	Items!G23:G32
+ONEUSE_TEXT	Items!R23:R32
+ONEUSE_TIER	Items!N23:N32
+ONEUSE_USE	Items!B23:B32
+ONGOING	Battle!AL11
+ONGOING_SAVE	Battle!AU11
+ONGOING_TYPE	Battle!AP11
+OUT	Character!B7
+PD	Calculations!L33
+POTION_QUOTA	Data!F27:F36
+POW_ATK	Powers!K3:K84
+POW_BATTLE	Powers!B3:B84
+POW_BOXES	Powers!P3:P84
+POW_GREEN	Powers!O3:O84
+POW_NAME	Powers!D3:D84
+POW_PAGE	Powers!M3:M84
+POW_SHOW	Battle!AP8
+POW_TEXT	Powers!L3:L84
+POW_TYPE	Powers!C3:C84
+POW_USAGE	Powers!E3:E84
+POW_USES	Powers!F3:J84
+RALLIED	Calculations!L47
+REC_AVG	Calculations!L41
+REC_BONUS	Calculations!L38
+REC_DICE	Calculations!L39
+REC_LEFT	Battle!W7
+REC_MAX	Calculations!L15
+REC_OVER	Calculations!L45
+REC_ROLL	Calculations!L40
+SAVE_BONUS	Calculations!I14
+SCRIPT_INSTALLED	Calculations!L53
+SCRIPT_NEEDED	'Start here'!C46
+SHIELD	Character!AQ3
+SKILL_BONUS	Calculations!I19
+SKULLS	Battle!E8
+SKULL_MAX	Calculations!L18
+SLOT_BONUS	Data!B40:D55
+SLOT_NAME	Data!A40:A55
+SLOT_TEXT	Data!E40:E55
+SRC_ACTION	Calculations!AT4:AT203
+SRC_BATTLE	Calculations!AH4:AH203
+SRC_GROUP	Calculations!AN4:AN203
+SRC_KEEP	Calculations!AP4:AP203
+SRC_KEY	Calculations!Z4:Z203
+SRC_KIND	Calculations!AG4:AG203
+SRC_LEFT	Calculations!AV4:AV203
+SRC_NAME	Calculations!AB4:AB203
+SRC_NOW	Calculations!AM4:AM203
+SRC_ON	Calculations!AL4:AL203
+SRC_PAGE	Calculations!AF4:AF203
+SRC_POS	Calculations!Y4:Y203
+SRC_PRICE	Calculations!AU4:AU203
+SRC_ROLL	Calculations!AD4:AD203
+SRC_SHOWN	Calculations!AO4:AO203
+SRC_STATE	Calculations!AK4:AK203
+SRC_TEXT	Calculations!AE4:AE203
+SRC_TOTAL	Calculations!AI4:AI203
+SRC_TRIGGER	Calculations!AS4:AS203
+SRC_TYPE	Calculations!AA4:AA203
+SRC_USAGE	Calculations!AC4:AC203
+SRC_USED	Calculations!AJ4:AJ203
+STAGGERED_AT	Calculations!L30
+STATUS	Battle!P7
+STR	Character!K13
+STR_DMG	Character!T13
+STR_MOD	Character!N13
+TAKEN_EARLY	Calculations!L49
+TIER	Calculations!L20
+TIER_MULT	Calculations!L22
+TIER_NAMES	Data!I59:I61
+TODO_DONE	'Arc and level'!Z27:Z31
+TOT_CHANGE	Calculations!J4:J25
+TOT_TARGET	Calculations!B4:B25
+TOT_TOTAL	Calculations!I4:I25
+TRACK_1	Battle!AQ7
+TRACK_2	Battle!AT7
+TRACK_3	Battle!AW7
+TRACK_FULL	Character!AT23:AT25
+TRACK_NAME	Character!AN23:AN25
+TRACK_RESETS	Character!AV23:AV25
+TURN	Battle!B2
+T_CHA	Calculations!I25
+T_CON	Calculations!I21
+T_DEX	Calculations!I22
+T_INT	Calculations!I23
+T_RECOVERY	Calculations!I16
+T_STR	Calculations!I20
+T_WIS	Calculations!I24
+WIS	Character!K17
+WIS_DMG	Character!T17
+WIS_MOD	Character!N17
+
+# Tab: Start here
+Frozen from: nothing
+Column widths: A=31.57, B=15.14, C=97.29
+Row heights: 1=25.5, 3=6.0, 4=18.0, 6=6.0, 7=18.0, 8=15.0, 22=6.0, 23=18.0, 24=15.0, 25=18.0, 26=18.0, 27=18.0, 28=18.0, 29=18.0, 30=18.0, 31=18.0, 32=18.0, 33=18.0, 34=18.0, 35=18.0, 36=18.0, 37=18.0, 38=18.0, 39=18.0, 40=18.0, 41=15.75, 42=15.75, 43=6.0, 44=18.0, 45=27.0, 46=15.75, 47=15.75, 48=6.0, 49=18.0, 50=15.0, 51=15.75, 52=15.75, 53=15.75, 54=15.75, 55=15.75, 56=15.75, 57=15.75, 58=15.75, 59=15.75, 60=15.75, 61=15.75, 62=15.75, 63=15.75, 64=6.0, 65=15.75, 66=15.75, 67=6.0, 68=15.75, 69=15.75, 70=15.75, 71=36.0
+
+## Merged cells
+A1:C1 A23:C23 A2:C2 A30:B30 A31:B31 A33:B33 A35:B35 A36:B36 A37:B37 A38:B38 A39:B39 A41:C41 A42:C42 A44:C44 A45:C45 A46:B46 A47:B47 A49:C49 A4:C4 A50:B50 A51:B51 A52:B52 A53:B53 A54:B54 A55:B55 A56:B56 A57:B57 A58:B58 A59:B59 A5:C5 A60:B60 A61:B61 A62:B62 A63:B63 A65:C65 A66:C66 A68:C68 A69:C69 A70:C70 A71:C71 A7:C7
+
+## Dropdowns and checks
+
+## Conditional formats, first match wins
+C47	expression	$C$47<>$C$46
+
+## Formulas
+C47	=IF(SCRIPT_INSTALLED="","None seen yet. Paste script "&SCRIPT_NEEDED&" as described above, then reload this page.",IF(SCRIPT_INSTALLED=SCRIPT_NEEDED,SCRIPT_INSTALLED,SCRIPT_INSTALLED&". Paste script "&SCRIPT_NEEDED&" as described above, then reload this page."))
+
+## Texts and numbers
+A1	13th Age 2E character sheet
+A2	(text of 120 characters)
+A4	Make your own copy
+A5	(text of 113 characters)
+A7	What do you want to do?
+A8	Task
+B8	Tab
+C8	How
+A9	Set up a character
+B9	Character
+C9	(text of 134 characters)
+A10	Set up gear & gold
+B10	Items
+C10	(text of 174 characters)
+A11	Get a magic item
+B11	Items
+C11	(text of 284 characters)
+A12	Fight a battle
+B12	Battle
+C12	(text of 256 characters)
+A13	Take damage or heal
+B13	Battle
+C13	(text of 170 characters)
+A14	Use a recovery
+B14	Battle
+C14	(text of 189 characters)
+A15	Use a power
+B15	Battle
+C15	(text of 352 characters)
+A16	Add a bonus, penalty or condition
+B16	Battle
+C16	(text of 254 characters)
+A17	Make a skill check
+B17	Character
+C17	(text of 90 characters)
+A18	Start or end an arc
+B18	Arc and level
+C18	Tick Full heal-up, then go down the steps under it.
+A19	Take an incremental advance
+B19	Arc and level
+C19	(text of 66 characters)
+A20	Level up
+B20	Arc and level
+C20	Tick Level up, then work through the to-do list next to it.
+A21	Fix a mistake
+B21	Arc and level
+C21	(text of 127 characters)
+A23	How the sheet works
+A24	Color
+B24	Its tick box
+C24	What it means
+A25	Yellow
+B25	False
+C25	(text of 65 characters)
+A26	Orange
+B26	False
+C26	(text of 115 characters)
+A27	Green
+B27	False
+C27	(text of 93 characters)
+A28	Darker green
+B28	True
+C28	(text of 63 characters)
+A29	Purple
+B29	False
+C29	A use that comes back only at a full heal-up.
+A30	Blue
+C30	(text of 64 characters)
+A31	White
+C31	The sheet works it out. Don't type here.
+A32	Red
+B32	True
+C32	(text of 63 characters)
+A33	Dark red
+C33	Down or dead.
+A34	Bright green
+B34	True
+C34	It's your turn.
+A35	Gold
+C35	Show in list is hiding part of the Battle list.
+A36	Black
+C36	The name of the tab you're on.
+A37	Dark gray
+C37	Headings.
+A38	Medium gray
+C38	Headings on Battle, and inside the Powers list.
+A39	Light gray
+C39	Sub-headings and labels.
+A40	Pale gray
+B40	False
+C40	Nothing to do with it right now, or used up.
+A41	(text of 226 characters)
+A42	(text of 151 characters)
+A44	(text of 82 characters)
+A45	(text of 219 characters)
+A46	Script this sheet needs
+C46	10.0
+A47	Script installed
+A49	Links
+A50	Label
+C50	Link
+A51	Latest version of this template
+C51	13th Age 2E character sheets
+A52	Pregen examples
+C52	Pregens (shows how to use various features)
+A53	    Original pregens from Pelgrane
+C53	(text of 86 characters)
+A54	13th Age 2E (Pelgrane Press)
+C54	https://pelgranepress.com/13th-age-second-edition/
+A55	    13th Age Second Edition Slipcase (both 2E books)
+C55	https://pelgranepress.com/product/13th-age-2e-slipcase-set/
+A56	    13th Age Heroes' Handbook (2E)
+C56	https://pelgranepress.com/product/13th-age-heroes-handbook/
+A57	    13th Age Gamemaster's Guide (2E)
+C57	(text of 61 characters)
+A58	    13th Age 2E SRD (free rules reference)
+C58	(text of 94 characters)
+A59	    13th Age 2E: Changes from 1E Worth Mentioning
+C59	(text of 71 characters)
+A60	13 True Ways
+C60	https://pelgranepress.com/product/13-true-ways/
+A61	    Converting 13 True Ways classes to 2E
+C61	(text of 84 characters)
+A62	13th Age 1E SRD (older rules)
+C62	https://www.13thagesrd.com/
+A63	Dice roller bot for Discord
+C63	(text of 75 characters)
+A65	Campaign notes
+A68	Sheet by freiheit with help from Claude
+A69	(text of 141 characters)
+A70	(text of 207 characters)
+A71	(text of 334 characters)
+
+## Notes
+
+# Tab: Character
+Frozen from: nothing
+Column widths: A=1.0, B-AY=3.0
+Row heights: 1=25.5, 2=12.75, 3=19.5, 4=12.75, 6=12.75, 8=12.75, 9=19.5, 10=6.0, 11=18.0, 12=22.5, 13=18.0, 14=18.0, 15=18.0, 16=18.0, 17=18.0, 18=18.0, 19=24.0, 20=6.0, 21=18.0, 22=15.0, 23=18.0, 24=18.0, 25=18.0, 26=18.0, 27=18.0, 28=18.0, 29=34.5, 30=6.0, 31=18.0, 32=15.0, 33=15.75, 34=15.75, 35=15.75, 36=15.75, 37=15.75, 38=15.75, 39=15.75, 40=15.75, 41=15.75, 42=15.75, 43=18.0, 44=15.75, 45=15.75, 46=15.75, 47=15.75, 48=15.75, 49=15.75, 50=15.75, 51=15.75, 52=24.0, 53=6.0, 54=18.0, 55=15.75, 56=15.75, 57=15.75, 58=15.75, 59=15.75, 60=15.75, 61=15.75, 62=15.75, 63=15.75, 64=15.75, 65=15.75, 66=15.75, 67=15.75, 68=15.75, 69=15.75
+
+## Merged cells
+AA31:AY31 AA43:AY43 AA54:AY54 AA8:AD8 AA9:AD9 AB2:AE2 AB3:AE3 AC22:AE22 AC23:AE23 AC24:AE24 AC25:AE25 AC26:AE26 AC27:AE27 AC28:AE28 AD11:AI11 AE8:AH8 AE9:AH9 AF22:AL22 AF23:AL23 AF24:AL24 AF25:AL25 AF26:AL26 AF27:AL27 AF28:AL28 AF2:AJ2 AF3:AJ3 AG12:AI12 AG13:AI13 AG14:AI14 AG15:AI15 AG16:AI16 AG17:AI17 AG18:AI18 AG32:AL32 AG33:AL33 AG34:AL34 AG35:AL35 AG36:AL36 AG37:AL37 AG38:AL38 AG39:AL39 AG40:AL40 AG41:AL41 AG42:AL42 AG44:AL44 AG45:AL45 AG46:AL46 AG47:AL47 AG48:AL48 AG49:AL49 AG50:AL50 AG51:AL51 AI8:AM8 AI9:AM9 AK11:AY11 AK12:AP12 AK13:AP13 AK14:AP14 AK15:AP15 AK16:AP16 AK17:AP17 AK18:AP18 AK19:AY19 AK2:AP2 AK3:AP3 AM32:AY32 AM33:AY33 AM34:AY34 AM35:AY35 AM36:AY36 AM37:AY37 AM38:AY38 AM39:AY39 AM40:AY40 AM41:AY41 AM42:AY42 AM44:AY44 AM45:AY45 AM46:AY46 AM47:AY47 AM48:AY48 AM49:AY49 AM50:AY50 AM51:AY51 AN21:AY21 AN22:AS22 AN23:AS23 AN24:AS24 AN25:AS25 AN26:AY28 AN8:AR8 AN9:AR9 AQ12:AT12 AQ13:AT13 AQ14:AT14 AQ15:AT15 AQ16:AT16 AQ17:AT17 AQ18:AT18 AQ2:AT2 AQ3:AT3 AS8:AY8 AS9:AY9 AT22:AU22 AT23:AU23 AT24:AU24 AT25:AU25 AU12:AV12 AU13:AV13 AU14:AV14 AU15:AV15 AU16:AV16 AU17:AV17 AU18:AV18 AU2:AY2 AU3:AY3 AV22:AY22 AV23:AY23 AV24:AY24 AV25:AY25 AW12:AY12 AW13:AY13 AW14:AY14 AW15:AY15 AW16:AY16 AW17:AY17 AW18:AY18 B11:V11 B12:D12 B13:D13 B14:D14 B15:D15 B16:D16 B17:D17 B18:D18 B19:AI19 B1:M1 B21:M21 B22:C22 B23:C23 B24:C24 B25:C25 B26:C26 B27:C27 B28:C28 B29:AY29 B2:O2 B31:Z31 B32:C32 B33:C33 B34:C34 B35:C35 B36:C36 B37:C37 B38:C38 B39:C39 B3:O3 B40:C40 B41:C41 B42:C42 B43:Z43 B44:C44 B45:C45 B46:C46 B47:C47 B48:C48 B49:C49 B4:O4 B50:C50 B51:C51 B52:AY52 B54:Z54 B55:AY55 B56:AY56 B57:AY57 B58:AY58 B59:AY59 B5:O5 B60:AY60 B61:AY61 B62:AY62 B63:AY63 B64:AY64 B65:AY65 B66:AY66 B67:AY67 B68:AY68 B69:AY69 B6:AY6 B7:AY7 B8:F8 B9:F9 D22:J22 D23:J23 D24:J24 D25:J25 D26:J26 D27:J27 D28:J28 D32:O32 D33:O33 D34:O34 D35:O35 D36:O36 D37:O37 D38:O38 D39:O39 D40:O40 D41:O41 D42:O42 D44:O44 D45:O45 D46:O46 D47:O47 D48:O48 D49:O49 D50:O50 D51:O51 E12:G12 E13:G13 E14:G14 E15:G15 E16:G16 E17:G17 E18:G18 G8:K8 G9:K9 H12:J12 H13:J13 H14:J14 H15:J15 H16:J16 H17:J17 H18:J18 K12:M12 K13:M13 K14:M14 K15:M15 K16:M16 K17:M17 K18:M18 K22:N22 K23:N23 K24:N24 K25:N25 K26:N26 K27:N27 K28:N28 L8:P8 L9:P9 N12:P12 N13:P13 N14:P14 N15:P15 N16:P16 N17:P17 N18:P18 N1:AY1 N21:AL21 O22:Q22 O23:Q23 O24:Q24 O25:Q25 O26:Q26 O27:Q27 O28:Q28 P2:AA2 P32:R32 P33:R33 P34:R34 P35:R35 P36:R36 P37:R37 P38:R38 P39:R39 P3:AA3 P40:R40 P41:R41 P42:R42 P44:R44 P45:R45 P46:R46 P47:R47 P48:R48 P49:R49 P4:AY4 P50:R50 P51:R51 P5:AY5 Q12:S12 Q13:S13 Q14:S14 Q15:S15 Q16:S16 Q17:S17 Q18:S18 Q8:V8 Q9:V9 R22:T22 R23:T23 R24:T24 R25:T25 R26:T26 R27:T27 R28:T28 S32:X32 S33:X33 S34:X34 S35:X35 S36:X36 S37:X37 S38:X38 S39:X39 S40:X40 S41:X41 S42:X42 S44:X44 S45:X45 S46:X46 S47:X47 S48:X48 S49:X49 S50:X50 S51:X51 T12:V12 T13:V13 T14:V14 T15:V15 T16:V16 T17:V17 T18:V18 U22:W22 U23:W23 U24:W24 U25:W25 U26:W26 U27:W27 U28:W28 W8:Z8 W9:Z9 X11:AC11 X12:AF12 X13:AF13 X14:AF14 X15:AF15 X16:AF16 X17:AF17 X18:AF18 X22:Y22 X23:Y23 X24:Y24 X25:Y25 X26:Y26 X27:Y27 X28:Y28 Y32:AF32 Y33:AF33 Y34:AF34 Y35:AF35 Y36:AF36 Y37:AF37 Y38:AF38 Y39:AF39 Y40:AF40 Y41:AF41 Y42:AF42 Y44:AF44 Y45:AF45 Y46:AF46 Y47:AF47 Y48:AF48 Y49:AF49 Y50:AF50 Y51:AF51 Z22:AB22 Z23:AB23 Z24:AB24 Z25:AB25 Z26:AB26 Z27:AB27 Z28:AB28
+
+## Dropdowns and checks
+AB3	list	"1,2,3,4,5,6,7,8,9,10"
+AC23:AC28	list	Data!$T$59:$T$61
+AG33:AG42 AG44:AG51	list	Data!$A$59:$A$63
+AK3	list	Data!$F$59:$F$61
+AQ13:AQ18	list	Data!$J$59:$J$61
+AV23:AV25	list	Data!$Q$59:$Q$61
+K23:K28	list	Data!$S$59:$S$61
+O23:O28 R23:R28	list	Data!$H$59:$H$64
+P3	list	Data!$A$4:$A$23
+S33:S42 S44:S51	list	Data!$B$59:$B$93
+U23:U28	list	Data!$G$59:$G$63
+Y33:Y42	list	Data!$C$59:$C$74
+
+## Conditional formats, first match wins
+N1:AY1	expression	LEFT($N$1,5)="A row"
+B23:C28	expression	$D23=""
+B33:O42	expression	$B33=TRUE
+B44:C51	expression	$B44="On"
+
+## Formulas
+B9	=HP_MAX
+B19	="Roll d20 and add the ability's skill check number and one background that fits."&IFERROR(" Gloves add another "&TEXT(MAX(FILTER(ITEM_BONUS,ITEM_SLOT="Gloves",ITEM_ATTUNED=TRUE)),"+0")&" for work with your hands.","")&IFERROR(" Boots add another "&TEXT(MAX(FILTER(ITEM_BONUS,ITEM_SLOT="Boots",ITEM_ATTUNED=TRUE)),"+0")&" for footwork.","")
+B44	=IF(INDEX(MOD_ACTIVE,12),"On","")
+B45	=IF(INDEX(MOD_ACTIVE,13),"On","")
+B46	=IF(INDEX(MOD_ACTIVE,14),"On","")
+B47	=IF(INDEX(MOD_ACTIVE,15),"On","")
+B48	=IF(INDEX(MOD_ACTIVE,16),"On","")
+B49	=IF(INDEX(MOD_ACTIVE,17),"On","")
+B50	=IF(INDEX(MOD_ACTIVE,18),"On","")
+B51	=IF(INDEX(MOD_ACTIVE,19),"On","")
+G9	=STAGGERED_AT
+H13	=T_STR
+H14	=T_CON
+H15	=T_DEX
+H16	=T_INT
+H17	=T_WIS
+H18	=T_CHA
+K13:K18	=E13+H13
+L9	=REC_MAX
+N1	=IF(AND(ROWS(MOD_NAME)=19,ROWS(ATK_NAME)=6),"Yellow cells are yours to fill in. White and blue cells work themselves out.","A row was added or deleted under Attack types or Bonuses, which breaks the numbers. Undo that, and empty the row instead.")
+N13:N18	=INT((K13-10)/2)
+Q9	=REC_ROLL
+Q13:Q18	=N13+LEVEL+SKILL_BONUS
+T13:T18	=N13*TIER_MULT+EPIC_BONUS
+W9	=AC
+Y44:Y51	=IF(D44="","","Permanent")
+AA9	=PD
+AD11	=SUM(BG_POINTS)&" of 8 points"
+AE9	=MD
+AF3	=TIER
+AF23	=IF(INDEX(ATK_NAME,1)="","",TEXT(INDEX(ATK_HIT_TOTAL,1),"+0;-0;+0")&" to hit, "&IF(INDEX(ATK_ROLL,1)="","see power",INDEX(ATK_ROLL,1)&TEXT(INDEX(ATK_DMG_TOTAL,1),"+0;-0;")))
+AF24	=IF(INDEX(ATK_NAME,2)="","",TEXT(INDEX(ATK_HIT_TOTAL,2),"+0;-0;+0")&" to hit, "&IF(INDEX(ATK_ROLL,2)="","see power",INDEX(ATK_ROLL,2)&TEXT(INDEX(ATK_DMG_TOTAL,2),"+0;-0;")))
+AF25	=IF(INDEX(ATK_NAME,3)="","",TEXT(INDEX(ATK_HIT_TOTAL,3),"+0;-0;+0")&" to hit, "&IF(INDEX(ATK_ROLL,3)="","see power",INDEX(ATK_ROLL,3)&TEXT(INDEX(ATK_DMG_TOTAL,3),"+0;-0;")))
+AF26	=IF(INDEX(ATK_NAME,4)="","",TEXT(INDEX(ATK_HIT_TOTAL,4),"+0;-0;+0")&" to hit, "&IF(INDEX(ATK_ROLL,4)="","see power",INDEX(ATK_ROLL,4)&TEXT(INDEX(ATK_DMG_TOTAL,4),"+0;-0;")))
+AF27	=IF(INDEX(ATK_NAME,5)="","",TEXT(INDEX(ATK_HIT_TOTAL,5),"+0;-0;+0")&" to hit, "&IF(INDEX(ATK_ROLL,5)="","see power",INDEX(ATK_ROLL,5)&TEXT(INDEX(ATK_DMG_TOTAL,5),"+0;-0;")))
+AF28	=IF(INDEX(ATK_NAME,6)="","",TEXT(INDEX(ATK_HIT_TOTAL,6),"+0;-0;+0")&" to hit, "&IF(INDEX(ATK_ROLL,6)="","see power",INDEX(ATK_ROLL,6)&TEXT(INDEX(ATK_DMG_TOTAL,6),"+0;-0;")))
+AI9	=TEXT(INIT,"+0;-0;+0")
+AN9	=TEXT(DISENGAGE,"+0;-0;+0")
+AN23	=IFERROR(INDEX(CLASS_TABLE,CLASS_ROW,20)&"","")
+AS9	=ATTUNE_USED&" of "&ATTUNE_MAX
+AU3	=ARMOR_PENALTY
+
+## Texts and numbers
+B1	Character
+B2	Name
+P2	Class
+AB2	Level
+AF2	Tier
+AK2	Armor
+AQ2	Shield
+AU2	Armor penalty
+P3	Barbarian
+AB3	1.0
+AK3	Light
+AQ3	False
+B4	Kin
+P4	Kin power
+B6	One Unique Thing
+B8	Max HP
+G8	Staggered at
+L8	Recoveries
+Q8	Recovery roll
+W8	AC
+AA8	PD
+AE8	MD
+AI8	Initiative
+AN8	Disengage
+AS8	Magic items attuned
+B11	Abilities
+X11	Backgrounds
+AK11	Icons
+B12	Ability
+E12	Base
+H12	Bonus
+K12	Score
+N12	Mod
+Q12	Skill check
+T12	Damage bonus
+X12	Background
+AG12	Points
+AK12	Icon
+AQ12	Relationship
+AU12	Dice
+AW12	Ready
+B13	STR
+E13	10.0
+B14	CON
+E14	10.0
+B15	DEX
+E15	10.0
+B16	INT
+E16	10.0
+B17	WIS
+E17	10.0
+B18	CHA
+E18	10.0
+AK19	(text of 105 characters)
+B21	Attack types
+N21	One row for each set of numbers, not one for each power
+AN21	Counters
+B22	Battle
+D22	Name
+K22	Kind
+O22	To hit
+R22	Damage
+U22	Dice
+X22	+ hit
+Z22	+ damage
+AC22	On miss
+AF22	Comes to
+AN22	Counter
+AT22	Full
+AV22	Refills at
+B23	True
+D23	Melee attack
+K23	Melee
+O23	STR
+R23	STR
+U23	d8
+AC23	Level
+AV23	Full heal-up
+B24	True
+D24	Ranged attack
+K24	Ranged
+O24	DEX
+R24	DEX
+U24	d6
+AC24	None
+AV24	Full heal-up
+B25	False
+D25	Spell
+K25	Spell
+O25	INT
+AC25	None
+AV25	Full heal-up
+B26	True
+AN26	(text of 134 characters)
+B27	True
+B28	True
+B29	(text of 413 characters)
+B31	Bonuses that come and go
+AA31	Tick On while a bonus counts
+B32	On
+D32	Name
+P32	Amount
+S32	Applies to
+Y32	Lasts
+AG32	Kind
+AM32	Notes
+B33	False
+D33	Example: Bless
+P33	1.0
+S33	All attacks
+Y33	End of battle
+AG33	Spell or power
+AM33	Example row. Type over it or clear it.
+B34	False
+B35	False
+B36	False
+B37	False
+B38	False
+B39	False
+B40	False
+B41	False
+B42	False
+B43	Bonuses that are always on
+AA43	No ticking: these count as soon as you fill them in
+B52	(text of 257 characters)
+B54	Notes
+AA54	Yours to use for anything
+
+## Notes
+AB3	(text of 83 characters)
+H12	From the bonuses further down this tab.
+Q12	(text of 80 characters)
+T12	(text of 76 characters)
+AW12	(text of 77 characters)
+B22	(text of 138 characters)
+D22	(text of 118 characters)
+R22	(text of 97 characters)
+AC22	(text of 134 characters)
+B32	(text of 77 characters)
+P32	(text of 113 characters)
+S32	(text of 205 characters)
+Y32	(text of 95 characters)
+
+# Tab: Items
+Frozen from: nothing
+Column widths: A=1.0, B-AY=3.0, AZ=1.0, BA-BE=13.0
+Row heights: 1=25.5, 2=6.0, 3=18.0, 4=24.0, 5=15.0, 20=6.0, 21=18.0, 22=15.0, 23=15.75, 24=15.75, 25=15.75, 26=15.75, 27=15.75, 28=15.75, 29=15.75, 30=15.75, 31=15.75, 32=15.75, 33=6.0, 34=18.0, 35=19.5, 36=15.0, 37=15.75, 38=15.75, 39=15.75, 40=15.75, 41=15.75, 42=15.75, 43=15.75, 44=15.75, 45=15.75, 46=15.75, 47=15.75, 48=15.75, 49=15.75, 50=15.75, 51=15.75
+
+## Merged cells
+AA36:AK36 AA37:AK37 AA38:AK38 AA39:AK39 AA40:AK40 AA41:AK41 AA42:AK42 AA43:AK43 AA44:AK44 AA45:AK45 AA46:AK46 AA47:AK47 AA48:AK48 AA49:AK49 AA50:AK50 AA51:AK51 AB10:AE10 AB11:AE11 AB12:AE12 AB13:AE13 AB14:AE14 AB15:AE15 AB16:AE16 AB17:AE17 AB18:AE18 AB19:AE19 AB5:AE5 AB6:AE6 AB7:AE7 AB8:AE8 AB9:AE9 AF21:AY21 AF22:AH22 AF23:AH23 AF24:AH24 AF25:AH25 AF26:AH26 AF27:AH27 AF28:AH28 AF29:AH29 AF30:AH30 AF31:AH31 AF32:AH32 AF5:AH5 AI10:AW10 AI11:AW11 AI12:AW12 AI13:AW13 AI14:AW14 AI15:AW15 AI16:AW16 AI17:AW17 AI18:AW18 AI19:AW19 AI22:AY22 AI23:AY23 AI24:AY24 AI25:AY25 AI26:AY26 AI27:AY27 AI28:AY28 AI29:AY29 AI30:AY30 AI31:AY31 AI32:AY32 AI5:AW5 AI6:AW6 AI7:AW7 AI8:AW8 AI9:AW9 AL36:AP36 AL37:AP37 AL38:AP38 AL39:AP39 AL40:AP40 AL41:AP41 AL42:AP42 AL43:AP43 AL44:AP44 AL45:AP45 AL46:AP46 AL47:AP47 AL48:AP48 AL49:AP49 AL50:AP50 AL51:AP51 AQ36:AV36 AQ37:AV37 AQ38:AV38 AQ39:AV39 AQ40:AV40 AQ41:AV41 AQ42:AV42 AQ43:AV43 AQ44:AV44 AQ45:AV45 AQ46:AV46 AQ47:AV47 AQ48:AV48 AQ49:AV49 AQ50:AV50 AQ51:AV51 AW36:AY36 AW37:AY37 AW38:AY38 AW39:AY39 AW40:AY40 AW41:AY41 AW42:AY42 AW43:AY43 AW44:AY44 AW45:AY45 AW46:AY46 AW47:AY47 AW48:AY48 AW49:AY49 AW50:AY50 AW51:AY51 AX10:AY10 AX11:AY11 AX12:AY12 AX13:AY13 AX14:AY14 AX15:AY15 AX16:AY16 AX17:AY17 AX18:AY18 AX19:AY19 AX5:AY5 AX6:AY6 AX7:AY7 AX8:AY8 AX9:AY9 B10:D10 B11:D11 B12:D12 B13:D13 B14:D14 B15:D15 B16:D16 B17:D17 B18:D18 B19:D19 B1:I1 B21:H21 B22:C22 B23:C23 B24:C24 B25:C25 B26:C26 B27:C27 B28:C28 B29:C29 B30:C30 B31:C31 B32:C32 B34:T34 B35:D35 B36:L36 B37:L37 B38:L38 B39:L39 B3:J3 B40:L40 B41:L41 B42:L42 B43:L43 B44:L44 B45:L45 B46:L46 B47:L47 B48:L48 B49:L49 B4:AY4 B50:L50 B51:L51 B5:D5 B6:D6 B7:D7 B8:D8 B9:D9 D22:F22 D23:F23 D24:F24 D25:F25 D26:F26 D27:F27 D28:F28 D29:F29 D30:F30 D31:F31 D32:F32 E10:I10 E11:I11 E12:I12 E13:I13 E14:I14 E15:I15 E16:I16 E17:I17 E18:I18 E19:I19 E35:L35 E5:I5 E6:I6 E7:I7 E8:I8 E9:I9 G22:M22 G23:M23 G24:M24 G25:M25 G26:M26 G27:M27 G28:M28 G29:M29 G30:M30 G31:M31 G32:M32 I21:AD21 J10:Q10 J11:Q11 J12:Q12 J13:Q13 J14:Q14 J15:Q15 J16:Q16 J17:Q17 J18:Q18 J19:Q19 J1:AY1 J5:Q5 J6:Q6 J7:Q7 J8:Q8 J9:Q9 K3:AY3 M35:R35 M36:Q36 M37:Q37 M38:Q38 M39:Q39 M40:Q40 M41:Q41 M42:Q42 M43:Q43 M44:Q44 M45:Q45 M46:Q46 M47:Q47 M48:Q48 M49:Q49 M50:Q50 M51:Q51 N22:Q22 N23:Q23 N24:Q24 N25:Q25 N26:Q26 N27:Q27 N28:Q28 N29:Q29 N30:Q30 N31:Q31 N32:Q32 R10:U10 R11:U11 R12:U12 R13:U13 R14:U14 R15:U15 R16:U16 R17:U17 R18:U18 R19:U19 R22:AD22 R23:AD23 R24:AD24 R25:AD25 R26:AD26 R27:AD27 R28:AD28 R29:AD29 R30:AD30 R31:AD31 R32:AD32 R36:W36 R37:W37 R38:W38 R39:W39 R40:W40 R41:W41 R42:W42 R43:W43 R44:W44 R45:W45 R46:W46 R47:W47 R48:W48 R49:W49 R50:W50 R51:W51 R5:U5 R6:U6 R7:U7 R8:U8 R9:U9 S35:X35 U34:AY34 V10:AA10 V11:AA11 V12:AA12 V13:AA13 V14:AA14 V15:AA15 V16:AA16 V17:AA17 V18:AA18 V19:AA19 V5:AA5 V6:AA6 V7:AA7 V8:AA8 V9:AA9 X36:Z36 X37:Z37 X38:Z38 X39:Z39 X40:Z40 X41:Z41 X42:Z42 X43:Z43 X44:Z44 X45:Z45 X46:Z46 X47:Z47 X48:Z48 X49:Z49 X50:Z50 X51:Z51 Y35:AY35
+
+## Dropdowns and checks
+AB6:AB19	list	Data!$V$59:$V$70
+E35	list	Data!$A$39:$A$55
+E6:E19	list	Data!$A$40:$A$55
+N23:N32 R6:R19 S35	list	Data!$I$59:$I$61
+
+## Conditional formats, first match wins
+V6:AA19	expression	NOT($B6)
+B23:C32	expression	N($D23)<1
+V6:AA19	expression	$B6
+AF6:AH19	expression	COLUMN()-COLUMN($AF6)>=N($BC6)
+AF6:AH19	expression	COLUMN()-COLUMN($AF6)>=N($BB6)
+
+## Formulas
+B37	=IF(Calculations!$U$4="","",INDEX(GMG_NAME,Calculations!$U$4))
+B38	=IF(Calculations!$U$5="","",INDEX(GMG_NAME,Calculations!$U$5))
+B39	=IF(Calculations!$U$6="","",INDEX(GMG_NAME,Calculations!$U$6))
+B40	=IF(Calculations!$U$7="","",INDEX(GMG_NAME,Calculations!$U$7))
+B41	=IF(Calculations!$U$8="","",INDEX(GMG_NAME,Calculations!$U$8))
+B42	=IF(Calculations!$U$9="","",INDEX(GMG_NAME,Calculations!$U$9))
+B43	=IF(Calculations!$U$10="","",INDEX(GMG_NAME,Calculations!$U$10))
+B44	=IF(Calculations!$U$11="","",INDEX(GMG_NAME,Calculations!$U$11))
+B45	=IF(Calculations!$U$12="","",INDEX(GMG_NAME,Calculations!$U$12))
+B46	=IF(Calculations!$U$13="","",INDEX(GMG_NAME,Calculations!$U$13))
+B47	=IF(Calculations!$U$14="","",INDEX(GMG_NAME,Calculations!$U$14))
+B48	=IF(Calculations!$U$15="","",INDEX(GMG_NAME,Calculations!$U$15))
+B49	=IF(Calculations!$U$16="","",INDEX(GMG_NAME,Calculations!$U$16))
+B50	=IF(Calculations!$U$17="","",INDEX(GMG_NAME,Calculations!$U$17))
+B51	=IF(Calculations!$U$18="","",INDEX(GMG_NAME,Calculations!$U$18))
+I21	="Each arc: "&INDEX(POTION_QUOTA,LEVEL)&" healing potion"&IF(INDEX(POTION_QUOTA,LEVEL)="1 adventurer","","s")&" (GMG 171)"
+J1	="Attuned: "&ATTUNE_USED&" of "&ATTUNE_MAX&"."&IF(ATTUNE_USED>ATTUNE_MAX," That's too many, so untick one.","")&IF(ITEM_CLASH<>""," Two attuned items share a slot ("&ITEM_CLASH&"), and only one can work.","")&IF(AND(TIER="Adventurer",COUNTIFS(ITEM_TIER,"Epic",ITEM_ATTUNED,TRUE)>0)," Adventurers can't attune epic items.","")&" Slots still free: "&IFERROR(TEXTJOIN(", ",TRUE,FILTER(SLOT_NAME,COUNTIFS(ITEM_SLOT,SLOT_NAME,ITEM_ATTUNED,TRUE)=0)),"none")&"."
+M37	=IF(Calculations!$U$4="","",INDEX(GMG_TIER,Calculations!$U$4))
+M38	=IF(Calculations!$U$5="","",INDEX(GMG_TIER,Calculations!$U$5))
+M39	=IF(Calculations!$U$6="","",INDEX(GMG_TIER,Calculations!$U$6))
+M40	=IF(Calculations!$U$7="","",INDEX(GMG_TIER,Calculations!$U$7))
+M41	=IF(Calculations!$U$8="","",INDEX(GMG_TIER,Calculations!$U$8))
+M42	=IF(Calculations!$U$9="","",INDEX(GMG_TIER,Calculations!$U$9))
+M43	=IF(Calculations!$U$10="","",INDEX(GMG_TIER,Calculations!$U$10))
+M44	=IF(Calculations!$U$11="","",INDEX(GMG_TIER,Calculations!$U$11))
+M45	=IF(Calculations!$U$12="","",INDEX(GMG_TIER,Calculations!$U$12))
+M46	=IF(Calculations!$U$13="","",INDEX(GMG_TIER,Calculations!$U$13))
+M47	=IF(Calculations!$U$14="","",INDEX(GMG_TIER,Calculations!$U$14))
+M48	=IF(Calculations!$U$15="","",INDEX(GMG_TIER,Calculations!$U$15))
+M49	=IF(Calculations!$U$16="","",INDEX(GMG_TIER,Calculations!$U$16))
+M50	=IF(Calculations!$U$17="","",INDEX(GMG_TIER,Calculations!$U$17))
+M51	=IF(Calculations!$U$18="","",INDEX(GMG_TIER,Calculations!$U$18))
+R37	=IF(Calculations!$U$4="","",INDEX(GMG_USAGE,Calculations!$U$4))
+R38	=IF(Calculations!$U$5="","",INDEX(GMG_USAGE,Calculations!$U$5))
+R39	=IF(Calculations!$U$6="","",INDEX(GMG_USAGE,Calculations!$U$6))
+R40	=IF(Calculations!$U$7="","",INDEX(GMG_USAGE,Calculations!$U$7))
+R41	=IF(Calculations!$U$8="","",INDEX(GMG_USAGE,Calculations!$U$8))
+R42	=IF(Calculations!$U$9="","",INDEX(GMG_USAGE,Calculations!$U$9))
+R43	=IF(Calculations!$U$10="","",INDEX(GMG_USAGE,Calculations!$U$10))
+R44	=IF(Calculations!$U$11="","",INDEX(GMG_USAGE,Calculations!$U$11))
+R45	=IF(Calculations!$U$12="","",INDEX(GMG_USAGE,Calculations!$U$12))
+R46	=IF(Calculations!$U$13="","",INDEX(GMG_USAGE,Calculations!$U$13))
+R47	=IF(Calculations!$U$14="","",INDEX(GMG_USAGE,Calculations!$U$14))
+R48	=IF(Calculations!$U$15="","",INDEX(GMG_USAGE,Calculations!$U$15))
+R49	=IF(Calculations!$U$16="","",INDEX(GMG_USAGE,Calculations!$U$16))
+R50	=IF(Calculations!$U$17="","",INDEX(GMG_USAGE,Calculations!$U$17))
+R51	=IF(Calculations!$U$18="","",INDEX(GMG_USAGE,Calculations!$U$18))
+V6:V19	=IF(E6="","",IFERROR(SUBSTITUTE(INDEX(SLOT_TEXT,MATCH(E6,SLOT_NAME,0)),"#",IF(R6="","?",INDEX(SLOT_BONUS,MATCH(E6,SLOT_NAME,0),MATCH(R6,TIER_NAMES,0)))),""))
+X37	=IF(Calculations!$U$4="","",INDEX(GMG_PAGE,Calculations!$U$4))
+X38	=IF(Calculations!$U$5="","",INDEX(GMG_PAGE,Calculations!$U$5))
+X39	=IF(Calculations!$U$6="","",INDEX(GMG_PAGE,Calculations!$U$6))
+X40	=IF(Calculations!$U$7="","",INDEX(GMG_PAGE,Calculations!$U$7))
+X41	=IF(Calculations!$U$8="","",INDEX(GMG_PAGE,Calculations!$U$8))
+X42	=IF(Calculations!$U$9="","",INDEX(GMG_PAGE,Calculations!$U$9))
+X43	=IF(Calculations!$U$10="","",INDEX(GMG_PAGE,Calculations!$U$10))
+X44	=IF(Calculations!$U$11="","",INDEX(GMG_PAGE,Calculations!$U$11))
+X45	=IF(Calculations!$U$12="","",INDEX(GMG_PAGE,Calculations!$U$12))
+X46	=IF(Calculations!$U$13="","",INDEX(GMG_PAGE,Calculations!$U$13))
+X47	=IF(Calculations!$U$14="","",INDEX(GMG_PAGE,Calculations!$U$14))
+X48	=IF(Calculations!$U$15="","",INDEX(GMG_PAGE,Calculations!$U$15))
+X49	=IF(Calculations!$U$16="","",INDEX(GMG_PAGE,Calculations!$U$16))
+X50	=IF(Calculations!$U$17="","",INDEX(GMG_PAGE,Calculations!$U$17))
+X51	=IF(Calculations!$U$18="","",INDEX(GMG_PAGE,Calculations!$U$18))
+Y35	=FOUND_COUNT&" to choose from"&IF(FOUND_COUNT>30,". Pick a slot to see them all; here are the first 30.",".")
+AA37	=IF(Calculations!$U$19="","",INDEX(GMG_NAME,Calculations!$U$19))
+AA38	=IF(Calculations!$U$20="","",INDEX(GMG_NAME,Calculations!$U$20))
+AA39	=IF(Calculations!$U$21="","",INDEX(GMG_NAME,Calculations!$U$21))
+AA40	=IF(Calculations!$U$22="","",INDEX(GMG_NAME,Calculations!$U$22))
+AA41	=IF(Calculations!$U$23="","",INDEX(GMG_NAME,Calculations!$U$23))
+AA42	=IF(Calculations!$U$24="","",INDEX(GMG_NAME,Calculations!$U$24))
+AA43	=IF(Calculations!$U$25="","",INDEX(GMG_NAME,Calculations!$U$25))
+AA44	=IF(Calculations!$U$26="","",INDEX(GMG_NAME,Calculations!$U$26))
+AA45	=IF(Calculations!$U$27="","",INDEX(GMG_NAME,Calculations!$U$27))
+AA46	=IF(Calculations!$U$28="","",INDEX(GMG_NAME,Calculations!$U$28))
+AA47	=IF(Calculations!$U$29="","",INDEX(GMG_NAME,Calculations!$U$29))
+AA48	=IF(Calculations!$U$30="","",INDEX(GMG_NAME,Calculations!$U$30))
+AA49	=IF(Calculations!$U$31="","",INDEX(GMG_NAME,Calculations!$U$31))
+AA50	=IF(Calculations!$U$32="","",INDEX(GMG_NAME,Calculations!$U$32))
+AA51	=IF(Calculations!$U$33="","",INDEX(GMG_NAME,Calculations!$U$33))
+AL37	=IF(Calculations!$U$19="","",INDEX(GMG_TIER,Calculations!$U$19))
+AL38	=IF(Calculations!$U$20="","",INDEX(GMG_TIER,Calculations!$U$20))
+AL39	=IF(Calculations!$U$21="","",INDEX(GMG_TIER,Calculations!$U$21))
+AL40	=IF(Calculations!$U$22="","",INDEX(GMG_TIER,Calculations!$U$22))
+AL41	=IF(Calculations!$U$23="","",INDEX(GMG_TIER,Calculations!$U$23))
+AL42	=IF(Calculations!$U$24="","",INDEX(GMG_TIER,Calculations!$U$24))
+AL43	=IF(Calculations!$U$25="","",INDEX(GMG_TIER,Calculations!$U$25))
+AL44	=IF(Calculations!$U$26="","",INDEX(GMG_TIER,Calculations!$U$26))
+AL45	=IF(Calculations!$U$27="","",INDEX(GMG_TIER,Calculations!$U$27))
+AL46	=IF(Calculations!$U$28="","",INDEX(GMG_TIER,Calculations!$U$28))
+AL47	=IF(Calculations!$U$29="","",INDEX(GMG_TIER,Calculations!$U$29))
+AL48	=IF(Calculations!$U$30="","",INDEX(GMG_TIER,Calculations!$U$30))
+AL49	=IF(Calculations!$U$31="","",INDEX(GMG_TIER,Calculations!$U$31))
+AL50	=IF(Calculations!$U$32="","",INDEX(GMG_TIER,Calculations!$U$32))
+AL51	=IF(Calculations!$U$33="","",INDEX(GMG_TIER,Calculations!$U$33))
+AQ37	=IF(Calculations!$U$19="","",INDEX(GMG_USAGE,Calculations!$U$19))
+AQ38	=IF(Calculations!$U$20="","",INDEX(GMG_USAGE,Calculations!$U$20))
+AQ39	=IF(Calculations!$U$21="","",INDEX(GMG_USAGE,Calculations!$U$21))
+AQ40	=IF(Calculations!$U$22="","",INDEX(GMG_USAGE,Calculations!$U$22))
+AQ41	=IF(Calculations!$U$23="","",INDEX(GMG_USAGE,Calculations!$U$23))
+AQ42	=IF(Calculations!$U$24="","",INDEX(GMG_USAGE,Calculations!$U$24))
+AQ43	=IF(Calculations!$U$25="","",INDEX(GMG_USAGE,Calculations!$U$25))
+AQ44	=IF(Calculations!$U$26="","",INDEX(GMG_USAGE,Calculations!$U$26))
+AQ45	=IF(Calculations!$U$27="","",INDEX(GMG_USAGE,Calculations!$U$27))
+AQ46	=IF(Calculations!$U$28="","",INDEX(GMG_USAGE,Calculations!$U$28))
+AQ47	=IF(Calculations!$U$29="","",INDEX(GMG_USAGE,Calculations!$U$29))
+AQ48	=IF(Calculations!$U$30="","",INDEX(GMG_USAGE,Calculations!$U$30))
+AQ49	=IF(Calculations!$U$31="","",INDEX(GMG_USAGE,Calculations!$U$31))
+AQ50	=IF(Calculations!$U$32="","",INDEX(GMG_USAGE,Calculations!$U$32))
+AQ51	=IF(Calculations!$U$33="","",INDEX(GMG_USAGE,Calculations!$U$33))
+AW37	=IF(Calculations!$U$19="","",INDEX(GMG_PAGE,Calculations!$U$19))
+AW38	=IF(Calculations!$U$20="","",INDEX(GMG_PAGE,Calculations!$U$20))
+AW39	=IF(Calculations!$U$21="","",INDEX(GMG_PAGE,Calculations!$U$21))
+AW40	=IF(Calculations!$U$22="","",INDEX(GMG_PAGE,Calculations!$U$22))
+AW41	=IF(Calculations!$U$23="","",INDEX(GMG_PAGE,Calculations!$U$23))
+AW42	=IF(Calculations!$U$24="","",INDEX(GMG_PAGE,Calculations!$U$24))
+AW43	=IF(Calculations!$U$25="","",INDEX(GMG_PAGE,Calculations!$U$25))
+AW44	=IF(Calculations!$U$26="","",INDEX(GMG_PAGE,Calculations!$U$26))
+AW45	=IF(Calculations!$U$27="","",INDEX(GMG_PAGE,Calculations!$U$27))
+AW46	=IF(Calculations!$U$28="","",INDEX(GMG_PAGE,Calculations!$U$28))
+AW47	=IF(Calculations!$U$29="","",INDEX(GMG_PAGE,Calculations!$U$29))
+AW48	=IF(Calculations!$U$30="","",INDEX(GMG_PAGE,Calculations!$U$30))
+AW49	=IF(Calculations!$U$31="","",INDEX(GMG_PAGE,Calculations!$U$31))
+AW50	=IF(Calculations!$U$32="","",INDEX(GMG_PAGE,Calculations!$U$32))
+AW51	=IF(Calculations!$U$33="","",INDEX(GMG_PAGE,Calculations!$U$33))
+BB5	={"Battle uses";ARRAYFORMULA(IF(REGEXMATCH(ITEM_USAGE&"","(?i)^(Recharge|Cyclic)"),1,IFERROR(VALUE(REGEXEXTRACT(ITEM_USAGE&"","(?i)(\d+)/battle")),0)))}
+BC5	={"All uses";ARRAYFORMULA(ITEM_GREEN+IFERROR(VALUE(REGEXEXTRACT(ITEM_USAGE&"","(?i)(\d+)/arc")),IF(REGEXMATCH(ITEM_USAGE&"","(?i)^(Arc|Chain)"),1,0)))}
+BD5	={"Bonus";IF(ITEM_ATTUNED=TRUE,IFERROR(IF(ITEM_TIER="Adventurer",VLOOKUP(ITEM_SLOT,{SLOT_NAME,SLOT_BONUS},2,FALSE),IF(ITEM_TIER="Champion",VLOOKUP(ITEM_SLOT,{SLOT_NAME,SLOT_BONUS},3,FALSE),IF(ITEM_TIER="Epic",VLOOKUP(ITEM_SLOT,{SLOT_NAME,SLOT_BONUS},4,FALSE),0))),0),0)}
+BE5	={"Counts";IF(ITEM_ATTUNED=TRUE,IF(IFERROR(MATCH(ITEM_TIER,TIER_NAMES,0),1)>MATCH(TIER,TIER_NAMES,0),2,1),0)}
+
+## Texts and numbers
+B1	Items
+B3	Magic items
+K3	(text of 95 characters)
+B4	(text of 260 characters)
+B5	Attuned
+E5	Slot
+J5	Name
+R5	Tier
+V5	Standard bonus
+AB5	Usage
+AF5	Used
+AI5	Power and quirk
+AX5	Page
+B6	False
+AF6	False
+AG6	False
+AH6	False
+B7	False
+AF7	False
+AG7	False
+AH7	False
+B8	False
+AF8	False
+AG8	False
+AH8	False
+B9	False
+AF9	False
+AG9	False
+AH9	False
+B10	False
+AF10	False
+AG10	False
+AH10	False
+B11	False
+AF11	False
+AG11	False
+AH11	False
+B12	False
+AF12	False
+AG12	False
+AH12	False
+B13	False
+AF13	False
+AG13	False
+AH13	False
+B14	False
+AF14	False
+AG14	False
+AH14	False
+B15	False
+AF15	False
+AG15	False
+AH15	False
+B16	False
+AF16	False
+AG16	False
+AH16	False
+B17	False
+AF17	False
+AG17	False
+AH17	False
+B18	False
+AF18	False
+AG18	False
+AH18	False
+B19	False
+AF19	False
+AG19	False
+AH19	False
+B21	One-use items
+AF21	Gear and gold
+B22	Use
+D22	Have
+G22	Name
+N22	Tier
+R22	What it does
+AF22	Count
+AI22	What
+B23	False
+D23	0.0
+G23	Healing potion
+N23	Adventurer
+R23	(text of 100 characters)
+AI23	Gold
+B24	False
+D24	0.0
+G24	Healing potion
+N24	Champion
+R24	(text of 80 characters)
+B25	False
+D25	0.0
+G25	Healing potion
+N25	Epic
+R25	(text of 65 characters)
+B26	False
+D26	0.0
+G26	Rune
+N26	Adventurer
+R26	(text of 92 characters)
+B27	False
+B28	False
+B29	False
+B30	False
+B31	False
+B32	False
+B34	Item finder
+U34	(text of 74 characters)
+B35	Slot
+E35	Any slot
+M35	Highest tier allowed
+S35	Epic
+B36	Item
+M36	From tier
+R36	Usage
+X36	Page
+AA36	Item
+AL36	From tier
+AQ36	Usage
+AW36	Page
+
+## Notes
+AB5	(text of 133 characters)
+AI5	(text of 170 characters)
+
+# Tab: Powers
+Frozen from: A3
+Column widths: A=1.0, B=6.57, C=12.71, D=24.0, E=15.71, F-J=3.0, K=14.14, L=48.86, M=7.57, N=1.0, O-Q=13.0
+Row heights: 1=25.5, 2=18.0, 21=15.75, 22=15.75, 23=15.75, 24=15.75, 25=15.75, 26=15.75, 27=15.75, 28=15.75, 29=15.75, 30=15.75, 31=15.75, 32=15.75, 33=15.75, 34=15.75, 35=15.75, 36=15.75, 37=15.75, 38=15.75, 39=15.75, 40=15.75, 41=15.75, 42=15.75, 43=15.75, 44=15.75, 45=15.75, 46=15.75, 47=15.75, 48=15.75, 49=15.75, 50=15.75, 51=15.75, 52=15.75, 53=15.75, 54=15.75, 55=15.75, 56=15.75, 57=15.75, 58=15.75, 59=15.75, 60=15.75, 61=15.75, 62=15.75, 63=15.75, 64=15.75, 65=15.75, 66=15.75, 67=15.75, 68=15.75, 69=15.75, 70=15.75, 71=15.75, 72=15.75, 73=15.75, 74=15.75, 75=15.75, 76=15.75, 77=15.75, 78=15.75, 79=15.75, 80=15.75, 81=15.75, 82=15.75, 83=15.75, 84=15.75, 85=18.0
+
+## Merged cells
+B1:D1 B85:M85 E1:M1 F2:J2
+
+## Dropdowns and checks
+C3:C84	list	Data!$E$59:$E$81
+E3:E84	list	Data!$D$59:$D$81
+K3:K84	list	Character!$D$23:$D$28
+
+## Conditional formats, first match wins
+D3:D84	expression	$Q3=1
+B3:B84 F3:J84	expression	$C3="Heading"
+C3:C84	expression	$C3="Heading"
+C3:E84 K3:M84	expression	$C3="Heading"
+B3:B84	expression	$D3=""
+F3:J84	expression	COLUMN()-COLUMN($F3)>=N($P3)
+F3:J84	expression	COLUMN()-COLUMN($F3)>=N($O3)
+
+## Formulas
+O2	={"Battle uses";ARRAYFORMULA(IF(REGEXMATCH(POW_USAGE&"","(?i)^(Recharge|Cyclic)"),1,IFERROR(VALUE(REGEXEXTRACT(POW_USAGE&"","(?i)(\d+)/battle")),0)))}
+P2	={"All uses";ARRAYFORMULA(POW_GREEN+IFERROR(VALUE(REGEXEXTRACT(POW_USAGE&"","(?i)(\d+)/arc")),IF(REGEXMATCH(POW_USAGE&"","(?i)^(Arc|Chain)"),1,0)))}
+Q2	={"Used up";IF((POW_BOXES>0)*(MMULT(IF(POW_USES=TRUE,1,0)*(SEQUENCE(1,5)<=POW_BOXES),SEQUENCE(5,1,1,0))>=IF(POW_BOXES>5,5,POW_BOXES)),1,0)}
+
+## Texts and numbers
+B1	Powers
+E1	(text of 96 characters)
+B2	Battle
+C2	Type
+D2	Name
+E2	Usage
+F2	Used
+K2	Attack
+L2	What it does
+M2	Page
+B3	True
+F3	False
+G3	False
+H3	False
+I3	False
+J3	False
+B4	True
+C4	Heading
+D4	Powers and spells
+F4	False
+G4	False
+H4	False
+I4	False
+J4	False
+B5	True
+C5	Std
+D5	Example attack
+E5	At-will
+F5	False
+G5	False
+H5	False
+I5	False
+J5	False
+K5	Melee attack
+L5	(text of 145 characters)
+B6	True
+C6	On miss
+D6	Example extra
+F6	False
+G6	False
+H6	False
+I6	False
+J6	False
+L6	(text of 139 characters)
+B7	True
+C7	Std
+D7	Example spell
+E7	Recharge 11+
+F7	False
+G7	False
+H7	False
+I7	False
+J7	False
+K7	Spell
+L7	(text of 113 characters)
+B8	True
+C8	Free
+D8	Example power
+E8	1/battle + 2/arc
+F8	False
+G8	False
+H8	False
+I8	False
+J8	False
+L8	Example.
+B9	True
+F9	False
+G9	False
+H9	False
+I9	False
+J9	False
+B10	True
+F10	False
+G10	False
+H10	False
+I10	False
+J10	False
+B11	True
+F11	False
+G11	False
+H11	False
+I11	False
+J11	False
+B12	True
+F12	False
+G12	False
+H12	False
+I12	False
+J12	False
+B13	True
+F13	False
+G13	False
+H13	False
+I13	False
+J13	False
+B14	True
+F14	False
+G14	False
+H14	False
+I14	False
+J14	False
+B15	True
+F15	False
+G15	False
+H15	False
+I15	False
+J15	False
+B16	True
+F16	False
+G16	False
+H16	False
+I16	False
+J16	False
+B17	True
+F17	False
+G17	False
+H17	False
+I17	False
+J17	False
+B18	True
+F18	False
+G18	False
+H18	False
+I18	False
+J18	False
+B19	True
+F19	False
+G19	False
+H19	False
+I19	False
+J19	False
+B20	True
+F20	False
+G20	False
+H20	False
+I20	False
+J20	False
+B21	True
+F21	False
+G21	False
+H21	False
+I21	False
+J21	False
+B22	True
+F22	False
+G22	False
+H22	False
+I22	False
+J22	False
+B23	True
+F23	False
+G23	False
+H23	False
+I23	False
+J23	False
+B24	True
+F24	False
+G24	False
+H24	False
+I24	False
+J24	False
+B25	True
+F25	False
+G25	False
+H25	False
+I25	False
+J25	False
+B26	True
+F26	False
+G26	False
+H26	False
+I26	False
+J26	False
+B27	True
+F27	False
+G27	False
+H27	False
+I27	False
+J27	False
+B28	True
+F28	False
+G28	False
+H28	False
+I28	False
+J28	False
+B29	False
+C29	Heading
+D29	Talents and class features
+F29	False
+G29	False
+H29	False
+I29	False
+J29	False
+B30	False
+C30	Talent
+D30	Example talent
+E30	Always on
+F30	False
+G30	False
+H30	False
+I30	False
+J30	False
+L30	(text of 76 characters)
+B31	False
+F31	False
+G31	False
+H31	False
+I31	False
+J31	False
+B32	False
+F32	False
+G32	False
+H32	False
+I32	False
+J32	False
+B33	False
+F33	False
+G33	False
+H33	False
+I33	False
+J33	False
+B34	False
+F34	False
+G34	False
+H34	False
+I34	False
+J34	False
+B35	False
+F35	False
+G35	False
+H35	False
+I35	False
+J35	False
+B36	False
+F36	False
+G36	False
+H36	False
+I36	False
+J36	False
+B37	False
+F37	False
+G37	False
+H37	False
+I37	False
+J37	False
+B38	False
+F38	False
+G38	False
+H38	False
+I38	False
+J38	False
+B39	False
+F39	False
+G39	False
+H39	False
+I39	False
+J39	False
+B40	False
+F40	False
+G40	False
+H40	False
+I40	False
+J40	False
+B41	False
+F41	False
+G41	False
+H41	False
+I41	False
+J41	False
+B42	False
+F42	False
+G42	False
+H42	False
+I42	False
+J42	False
+B43	False
+C43	Heading
+D43	Feats
+F43	False
+G43	False
+H43	False
+I43	False
+J43	False
+B44	False
+F44	False
+G44	False
+H44	False
+I44	False
+J44	False
+B45	False
+F45	False
+G45	False
+H45	False
+I45	False
+J45	False
+B46	False
+F46	False
+G46	False
+H46	False
+I46	False
+J46	False
+B47	False
+F47	False
+G47	False
+H47	False
+I47	False
+J47	False
+B48	False
+F48	False
+G48	False
+H48	False
+I48	False
+J48	False
+B49	False
+F49	False
+G49	False
+H49	False
+I49	False
+J49	False
+B50	False
+F50	False
+G50	False
+H50	False
+I50	False
+J50	False
+B51	False
+F51	False
+G51	False
+H51	False
+I51	False
+J51	False
+B52	False
+F52	False
+G52	False
+H52	False
+I52	False
+J52	False
+B53	False
+F53	False
+G53	False
+H53	False
+I53	False
+J53	False
+B54	False
+F54	False
+G54	False
+H54	False
+I54	False
+J54	False
+B55	False
+F55	False
+G55	False
+H55	False
+I55	False
+J55	False
+B56	False
+F56	False
+G56	False
+H56	False
+I56	False
+J56	False
+B57	False
+F57	False
+G57	False
+H57	False
+I57	False
+J57	False
+B58	False
+F58	False
+G58	False
+H58	False
+I58	False
+J58	False
+B59	False
+F59	False
+G59	False
+H59	False
+I59	False
+J59	False
+B60	False
+F60	False
+G60	False
+H60	False
+I60	False
+J60	False
+B61	False
+F61	False
+G61	False
+H61	False
+I61	False
+J61	False
+B62	False
+F62	False
+G62	False
+H62	False
+I62	False
+J62	False
+B63	False
+F63	False
+G63	False
+H63	False
+I63	False
+J63	False
+B64	False
+F64	False
+G64	False
+H64	False
+I64	False
+J64	False
+B65	False
+F65	False
+G65	False
+H65	False
+I65	False
+J65	False
+B66	False
+F66	False
+G66	False
+H66	False
+I66	False
+J66	False
+B67	False
+F67	False
+G67	False
+H67	False
+I67	False
+J67	False
+B68	False
+F68	False
+G68	False
+H68	False
+I68	False
+J68	False
+B69	False
+F69	False
+G69	False
+H69	False
+I69	False
+J69	False
+B70	False
+F70	False
+G70	False
+H70	False
+I70	False
+J70	False
+B71	False
+F71	False
+G71	False
+H71	False
+I71	False
+J71	False
+B72	False
+F72	False
+G72	False
+H72	False
+I72	False
+J72	False
+B73	False
+F73	False
+G73	False
+H73	False
+I73	False
+J73	False
+B74	False
+F74	False
+G74	False
+H74	False
+I74	False
+J74	False
+B75	False
+F75	False
+G75	False
+H75	False
+I75	False
+J75	False
+B76	False
+F76	False
+G76	False
+H76	False
+I76	False
+J76	False
+B77	False
+F77	False
+G77	False
+H77	False
+I77	False
+J77	False
+B78	False
+F78	False
+G78	False
+H78	False
+I78	False
+J78	False
+B79	False
+F79	False
+G79	False
+H79	False
+I79	False
+J79	False
+B80	False
+F80	False
+G80	False
+H80	False
+I80	False
+J80	False
+B81	False
+F81	False
+G81	False
+H81	False
+I81	False
+J81	False
+B82	False
+F82	False
+G82	False
+H82	False
+I82	False
+J82	False
+B83	False
+F83	False
+G83	False
+H83	False
+I83	False
+J83	False
+B84	True
+F84	False
+G84	False
+H84	False
+I84	False
+J84	False
+B85	(text of 94 characters)
+
+## Notes
+B2	(text of 118 characters)
+C2	(text of 266 characters)
+E2	(text of 265 characters)
+F2	(text of 129 characters)
+K2	(text of 99 characters)
+
+# Tab: Battle
+Frozen from: A9
+Column widths: A=1.0, B-AY=3.0, AZ=1.0, BA-BG=20.43
+Row heights: 1=18.0, 2=12.75, 3=22.5, 4=6.0, 5=15.0, 6=12.75, 7=22.5, 8=22.5, 9=6.0, 10=18.0, 11=18.0, 12=6.0, 13=12.75, 14=21.0, 15=6.0, 16=22.5, 17=22.5, 18=6.0, 19=18.0, 21=15.75, 22=15.75, 23=15.75, 24=15.75, 25=15.75, 26=15.75, 27=15.75, 28=15.75, 29=15.75, 30=15.75, 31=15.75, 32=15.75, 33=15.75, 34=15.75, 35=15.75, 36=15.75, 37=15.75, 38=15.75, 39=15.75, 40=15.75, 41=15.75, 42=15.75, 43=15.75, 44=15.75, 45=15.75, 46=15.75, 47=15.75, 48=15.75, 49=15.75, 50=15.75, 51=15.75, 52=15.75, 53=15.75, 54=15.75, 55=15.75, 56=15.75, 57=15.75, 58=15.75, 59=15.75, 60=15.75, 61=15.75, 62=15.75, 63=15.75, 64=15.75, 65=15.75, 66=15.75, 67=15.75, 68=15.75, 69=15.75, 70=15.75, 71=15.75, 72=15.75, 73=15.75, 74=15.75, 75=15.75, 76=15.75, 77=15.75, 78=15.75, 79=15.75, 80=15.75, 81=15.75, 82=15.75, 83=15.75, 84=15.75, 85=15.75, 86=15.75, 87=15.75, 88=15.75, 89=15.75, 90=15.75, 91=15.75, 92=15.75, 93=15.75, 94=15.75, 95=15.75, 96=15.75, 97=15.75, 98=15.75, 99=15.75, 100=15.75, 101=15.75, 102=15.75, 103=15.75, 104=15.75, 105=15.75, 106=15.75, 107=15.75, 108=15.75, 109=15.75, 110=15.75, 111=15.75, 112=15.75, 113=15.75, 114=15.75, 115=15.75, 116=15.75, 117=15.75, 118=15.75, 119=15.75, 120=15.0
+
+## Merged cells
+AB100:AV100 AB101:AV101 AB102:AV102 AB103:AV103 AB104:AV104 AB105:AV105 AB106:AV106 AB107:AV107 AB108:AV108 AB109:AV109 AB10:AE10 AB110:AV110 AB111:AV111 AB112:AV112 AB113:AV113 AB114:AV114 AB115:AV115 AB116:AV116 AB117:AV117 AB118:AV118 AB119:AV119 AB11:AE11 AB19:AV19 AB20:AV20 AB21:AV21 AB22:AV22 AB23:AV23 AB24:AV24 AB25:AV25 AB26:AV26 AB27:AV27 AB28:AV28 AB29:AV29 AB30:AV30 AB31:AV31 AB32:AV32 AB33:AV33 AB34:AV34 AB35:AV35 AB36:AV36 AB37:AV37 AB38:AV38 AB39:AV39 AB40:AV40 AB41:AV41 AB42:AV42 AB43:AV43 AB44:AV44 AB45:AV45 AB46:AV46 AB47:AV47 AB48:AV48 AB49:AV49 AB50:AV50 AB51:AV51 AB52:AV52 AB53:AV53 AB54:AV54 AB55:AV55 AB56:AV56 AB57:AV57 AB58:AV58 AB59:AV59 AB5:AJ5 AB60:AV60 AB61:AV61 AB62:AV62 AB63:AV63 AB64:AV64 AB65:AV65 AB66:AV66 AB67:AV67 AB68:AV68 AB69:AV69 AB6:AE6 AB70:AV70 AB71:AV71 AB72:AV72 AB73:AV73 AB74:AV74 AB75:AV75 AB76:AV76 AB77:AV77 AB78:AV78 AB79:AV79 AB7:AE7 AB80:AV80 AB81:AV81 AB82:AV82 AB83:AV83 AB84:AV84 AB85:AV85 AB86:AV86 AB87:AV87 AB88:AV88 AB89:AV89 AB90:AV90 AB91:AV91 AB92:AV92 AB93:AV93 AB94:AV94 AB95:AV95 AB96:AV96 AB97:AV97 AB98:AV98 AB99:AV99 AD13:AJ13 AD14:AJ14 AE8:AJ8 AF1:AJ1 AF6:AF7 AG10:AJ10 AG6:AJ7 AI16:AP16 AI17:AP17 AL10:AY10 AL11:AO11 AL13:AY13 AL1:AY1 AL2:AN2 AL3:AN3 AL5:AY5 AL6:AP6 AL7:AP7 AL8:AO8 AM14:AY14 AO2:AQ2 AO3:AQ3 AP11:AT11 AP8:AY8 AQ6:AS6 AQ7:AS7 AR16:AY16 AR17:AY17 AR2:AT2 AR3:AT3 AT6:AV6 AT7:AV7 AU11:AY11 AU2:AY2 AU3:AY3 AW100:AY100 AW101:AY101 AW102:AY102 AW103:AY103 AW104:AY104 AW105:AY105 AW106:AY106 AW107:AY107 AW108:AY108 AW109:AY109 AW110:AY110 AW111:AY111 AW112:AY112 AW113:AY113 AW114:AY114 AW115:AY115 AW116:AY116 AW117:AY117 AW118:AY118 AW119:AY119 AW19:AY19 AW20:AY20 AW21:AY21 AW22:AY22 AW23:AY23 AW24:AY24 AW25:AY25 AW26:AY26 AW27:AY27 AW28:AY28 AW29:AY29 AW30:AY30 AW31:AY31 AW32:AY32 AW33:AY33 AW34:AY34 AW35:AY35 AW36:AY36 AW37:AY37 AW38:AY38 AW39:AY39 AW40:AY40 AW41:AY41 AW42:AY42 AW43:AY43 AW44:AY44 AW45:AY45 AW46:AY46 AW47:AY47 AW48:AY48 AW49:AY49 AW50:AY50 AW51:AY51 AW52:AY52 AW53:AY53 AW54:AY54 AW55:AY55 AW56:AY56 AW57:AY57 AW58:AY58 AW59:AY59 AW60:AY60 AW61:AY61 AW62:AY62 AW63:AY63 AW64:AY64 AW65:AY65 AW66:AY66 AW67:AY67 AW68:AY68 AW69:AY69 AW6:AY6 AW70:AY70 AW71:AY71 AW72:AY72 AW73:AY73 AW74:AY74 AW75:AY75 AW76:AY76 AW77:AY77 AW78:AY78 AW79:AY79 AW7:AY7 AW80:AY80 AW81:AY81 AW82:AY82 AW83:AY83 AW84:AY84 AW85:AY85 AW86:AY86 AW87:AY87 AW88:AY88 AW89:AY89 AW90:AY90 AW91:AY91 AW92:AY92 AW93:AY93 AW94:AY94 AW95:AY95 AW96:AY96 AW97:AY97 AW98:AY98 AW99:AY99 B100:D100 B101:D101 B102:D102 B103:D103 B104:D104 B105:D105 B106:D106 B107:D107 B108:D108 B109:D109 B10:F11 B110:D110 B111:D111 B112:D112 B113:D113 B114:D114 B115:D115 B116:D116 B117:D117 B118:D118 B119:D119 B120:AY120 B13:F14 B16:F17 B19:D19 B1:U1 B20:D20 B21:D21 B22:D22 B23:D23 B24:D24 B25:D25 B26:D26 B27:D27 B28:D28 B29:D29 B2:B3 B30:D30 B31:D31 B32:D32 B33:D33 B34:D34 B35:D35 B36:D36 B37:D37 B38:D38 B39:D39 B40:D40 B41:D41 B42:D42 B43:D43 B44:D44 B45:D45 B46:D46 B47:D47 B48:D48 B49:D49 B50:D50 B51:D51 B52:D52 B53:D53 B54:D54 B55:D55 B56:D56 B57:D57 B58:D58 B59:D59 B5:G5 B60:D60 B61:D61 B62:D62 B63:D63 B64:D64 B65:D65 B66:D66 B67:D67 B68:D68 B69:D69 B6:F6 B70:D70 B71:D71 B72:D72 B73:D73 B74:D74 B75:D75 B76:D76 B77:D77 B78:D78 B79:D79 B7:F7 B80:D80 B81:D81 B82:D82 B83:D83 B84:D84 B85:D85 B86:D86 B87:D87 B88:D88 B89:D89 B8:D8 B90:D90 B91:D91 B92:D92 B93:D93 B94:D94 B95:D95 B96:D96 B97:D97 B98:D98 B99:D99 C2:G3 E100:M100 E101:M101 E102:M102 E103:M103 E104:M104 E105:M105 E106:M106 E107:M107 E108:M108 E109:M109 E110:M110 E111:M111 E112:M112 E113:M113 E114:M114 E115:M115 E116:M116 E117:M117 E118:M118 E119:M119 E19:M19 E20:M20 E21:M21 E22:M22 E23:M23 E24:M24 E25:M25 E26:M26 E27:M27 E28:M28 E29:M29 E30:M30 E31:M31 E32:M32 E33:M33 E34:M34 E35:M35 E36:M36 E37:M37 E38:M38 E39:M39 E40:M40 E41:M41 E42:M42 E43:M43 E44:M44 E45:M45 E46:M46 E47:M47 E48:M48 E49:M49 E50:M50 E51:M51 E52:M52 E53:M53 E54:M54 E55:M55 E56:M56 E57:M57 E58:M58 E59:M59 E60:M60 E61:M61 E62:M62 E63:M63 E64:M64 E65:M65 E66:M66 E67:M67 E68:M68 E69:M69 E70:M70 E71:M71 E72:M72 E73:M73 E74:M74 E75:M75 E76:M76 E77:M77 E78:M78 E79:M79 E80:M80 E81:M81 E82:M82 E83:M83 E84:M84 E85:M85 E86:M86 E87:M87 E88:M88 E89:M89 E8:F8 E90:M90 E91:M91 E92:M92 E93:M93 E94:M94 E95:M95 E96:M96 E97:M97 E98:M98 E99:M99 G13:O13 G14:O14 G6:I6 G7:I7 H10:K10 H11:K11 H16:O16 H17:O17 H2:AJ3 H5:U5 H8:N8 J6:L6 J7:L7 M10:P10 M11:P11 M6:O6 M7:O7 N19:R19 P13:U13 P14:U14 P6:U6 P7:U7 P8:U8 Q16:X16 Q17:X17 R10:U10 R11:U11 S100:V100 S101:V101 S102:V102 S103:V103 S104:V104 S105:V105 S106:V106 S107:V107 S108:V108 S109:V109 S110:V110 S111:V111 S112:V112 S113:V113 S114:V114 S115:V115 S116:V116 S117:V117 S118:V118 S119:V119 S19:V19 S20:V20 S21:V21 S22:V22 S23:V23 S24:V24 S25:V25 S26:V26 S27:V27 S28:V28 S29:V29 S30:V30 S31:V31 S32:V32 S33:V33 S34:V34 S35:V35 S36:V36 S37:V37 S38:V38 S39:V39 S40:V40 S41:V41 S42:V42 S43:V43 S44:V44 S45:V45 S46:V46 S47:V47 S48:V48 S49:V49 S50:V50 S51:V51 S52:V52 S53:V53 S54:V54 S55:V55 S56:V56 S57:V57 S58:V58 S59:V59 S60:V60 S61:V61 S62:V62 S63:V63 S64:V64 S65:V65 S66:V66 S67:V67 S68:V68 S69:V69 S70:V70 S71:V71 S72:V72 S73:V73 S74:V74 S75:V75 S76:V76 S77:V77 S78:V78 S79:V79 S80:V80 S81:V81 S82:V82 S83:V83 S84:V84 S85:V85 S86:V86 S87:V87 S88:V88 S89:V89 S90:V90 S91:V91 S92:V92 S93:V93 S94:V94 S95:V95 S96:V96 S97:V97 S98:V98 S99:V99 V13:AC13 V14:AC14 W100:AA100 W101:AA101 W102:AA102 W103:AA103 W104:AA104 W105:AA105 W106:AA106 W107:AA107 W108:AA108 W109:AA109 W10:Z10 W110:AA110 W111:AA111 W112:AA112 W113:AA113 W114:AA114 W115:AA115 W116:AA116 W117:AA117 W118:AA118 W119:AA119 W11:Z11 W19:AA19 W20:AA20 W21:AA21 W22:AA22 W23:AA23 W24:AA24 W25:AA25 W26:AA26 W27:AA27 W28:AA28 W29:AA29 W30:AA30 W31:AA31 W32:AA32 W33:AA33 W34:AA34 W35:AA35 W36:AA36 W37:AA37 W38:AA38 W39:AA39 W40:AA40 W41:AA41 W42:AA42 W43:AA43 W44:AA44 W45:AA45 W46:AA46 W47:AA47 W48:AA48 W49:AA49 W50:AA50 W51:AA51 W52:AA52 W53:AA53 W54:AA54 W55:AA55 W56:AA56 W57:AA57 W58:AA58 W59:AA59 W5:AA5 W60:AA60 W61:AA61 W62:AA62 W63:AA63 W64:AA64 W65:AA65 W66:AA66 W67:AA67 W68:AA68 W69:AA69 W6:AA6 W70:AA70 W71:AA71 W72:AA72 W73:AA73 W74:AA74 W75:AA75 W76:AA76 W77:AA77 W78:AA78 W79:AA79 W7:AA7 W80:AA80 W81:AA81 W82:AA82 W83:AA83 W84:AA84 W85:AA85 W86:AA86 W87:AA87 W88:AA88 W89:AA89 W90:AA90 W91:AA91 W92:AA92 W93:AA93 W94:AA94 W95:AA95 W96:AA96 W97:AA97 W98:AA98 W99:AA99 X1:AB1 X8:AC8 Z16:AG16 Z17:AG17
+
+## Dropdowns and checks
+AD14	list	Data!$C$59:$C$74
+AP8	list	Calculations!$AR$4:$AR$33
+AU11	list	Data!$P$59:$P$61
+V14	list	Data!$U$59:$U$94
+
+## Conditional formats, first match wins
+H2:AJ3	expression	LEFT($H$2,9)="Your turn"
+B7:F7 P7:U7	expression	OR($P$7="Down",$P$7="Dead")
+B7:F7 P7:U7	expression	$P$7="Staggered"
+E8:F8	expression	$E$8>0
+M7:O7	expression	$M$7>0
+AQ6:AS6 AQ7:AS7	expression	$AQ$6=""
+AT6:AV6 AT7:AV7	expression	$AT$6=""
+AW6:AY6 AW7:AY7	expression	$AW$6=""
+W7:AA7	expression	$W$7<=0
+AB7:AE7	expression	ISTEXT($AB$7)
+G8:N8 O8:U8	expression	$B$7>0
+W1:AB1	expression	$X$1="Battle started"
+B2:G3	expression	$B$2
+G10:K10	expression	$G$10
+L10:P10	expression	$L$10
+Q10:U10	expression	$Q$10
+V10:Z10	expression	$V$10
+AA10:AE10	expression	$AA$10
+AF10:AJ10	expression	$AF$10
+G11:K11	expression	$G$11
+L11:P11	expression	$L$11
+Q11:U11	expression	$Q$11
+V11:Z11	expression	$V$11
+AA11:AE11	expression	$AA$11
+AL11:AO11 AP11:AT11 AU11:AY11	expression	N($AL$11)>0
+AL11:AO11 AP11:AT11 AU11:AY11	expression	N($AL$11)<=0
+G14:O14	expression	AND(ISNUMBER($G$14),$G$14=0)
+P14:U14	expression	AND(ISNUMBER($P$14),$P$14=0)
+V14:AC14	expression	$V$14="pick one"
+G16:O16	expression	$H$16=""
+G16:O16	expression	$G$16
+P16:X16	expression	$Q$16=""
+P16:X16	expression	$P$16
+Y16:AG16	expression	$Z$16=""
+Y16:AG16	expression	$Y$16
+AH16:AP16	expression	$AI$16=""
+AH16:AP16	expression	$AH$16
+AQ16:AY16	expression	$AR$16=""
+AQ16:AY16	expression	$AQ$16
+G17:O17	expression	$H$17=""
+G17:O17	expression	$G$17
+P17:X17	expression	$Q$17=""
+P17:X17	expression	$P$17
+Y17:AG17	expression	$Z$17=""
+Y17:AG17	expression	$Y$17
+AH17:AP17	expression	$AI$17=""
+AH17:AP17	expression	$AH$17
+AQ17:AY17	expression	$AR$17=""
+AQ17:AY17	expression	$AQ$17
+AP8:AY8	expression	AND($AP$8<>"Everything",$AP$8<>"")
+N20:R119	expression	$BG20
+N20:R119	expression	AND(COLUMN()-COLUMN($N20)+1>$BE20,AND($BB20<>"",ISODD(ROW())))
+N20:R119	expression	COLUMN()-COLUMN($N20)+1>$BE20
+N20:R119	expression	AND($BF20=2,LEFT($BC20,1)="T")
+N20:R119	expression	REGEXMATCH($BC20&"","^[OT]")
+N20:R119	expression	COLUMN()-COLUMN($N20)+1>$BD20
+AB20:AV119	expression	$BG20
+B20:M119 S20:V119	expression	$BF20=3
+S20:V119	expression	LEFT($S20,4)="Roll"
+B20:M119 S20:AY119	expression	$BG20
+B20:M119 S20:AY119	expression	AND($BF20=2,AND($BB20<>"",ISODD(ROW())))
+B20:M119 S20:AY119	expression	$BF20=2
+B20:M119 S20:AY119	expression	AND($BB20<>"",ISODD(ROW()))
+E20:M119	expression	AND($BF20=2,AND($BB20<>"",ISODD(ROW())))
+E20:M119	expression	$BF20=2
+
+## Formulas
+B1	=IF(NAME="","Your character",NAME)&IF(CLASS="",""," · "&CLASS&" "&LEVEL)
+B6	="HP / "&HP_MAX
+B7	=HP_SHOWN
+B8	="Skulls / "&SKULL_MAX
+B20:B119	=IF($BB20="","",INDEX(SRC_TYPE,$BB20)&"")
+B120	=IF(COUNT(LIST_POS)>=100,"There may be more that doesn't fit here. Untick some under Battle on the Powers tab.","")
+C2	=IF($B$2,"My turn: untick to end","My turn")
+E20	=IF($BB20="","Nothing to show",IF(INDEX(SRC_TRIGGER,$BB20),"↳ ","")&INDEX(SRC_NAME,$BB20))
+E21:E119	=IF($BB21="","",IF(INDEX(SRC_TRIGGER,$BB21),"↳ ","")&INDEX(SRC_NAME,$BB21))
+H8	="Death save made +"&HEAL_NEXT&" HP"
+H16:H17	=LET(k,(ROW()-ROW(MOD_STRIP))*5+(COLUMN()-COLUMN(MOD_STRIP)-1)/9+1,full,INDEX(MOD_TARGET,k),nm,IF(INDEX(MOD_NAME,k)="",full&"",INDEX(MOD_NAME,k)),amount,INDEX(MOD_VALUE,k),target,SUBSTITUTE(full,"All ",""),short,IFERROR(INDEX(LASTS_SHORT,MATCH(INDEX(MOD_ENDS,k),LASTS,0))&"",""),what,IF(ISNUMBER(amount),TEXT(amount,"+0;-0;+0")&" "&target,target),IF(nm="","",what&IF(OR(what="",short=""),"",", ")&short&IF(OR(what&short="",nm=full,nm=full&" "&TEXT(amount,"+0;-0;+0")),IF(what&short="",nm,""),": "&nm)))
+P6	="Staggered at "&STAGGERED_AT
+P7	=IF(OR(HP_CUR<=HP_DEAD,SKULLS>=SKULL_MAX),"Dead",IF(HP_CUR<=0,"Down",IF(HP_CUR<=STAGGERED_AT,"Staggered","OK")))
+Q16:Q17	=LET(k,(ROW()-ROW(MOD_STRIP))*5+(COLUMN()-COLUMN(MOD_STRIP)-1)/9+1,full,INDEX(MOD_TARGET,k),nm,IF(INDEX(MOD_NAME,k)="",full&"",INDEX(MOD_NAME,k)),amount,INDEX(MOD_VALUE,k),target,SUBSTITUTE(full,"All ",""),short,IFERROR(INDEX(LASTS_SHORT,MATCH(INDEX(MOD_ENDS,k),LASTS,0))&"",""),what,IF(ISNUMBER(amount),TEXT(amount,"+0;-0;+0")&" "&target,target),IF(nm="","",what&IF(OR(what="",short=""),"",", ")&short&IF(OR(what&short="",nm=full,nm=full&" "&TEXT(amount,"+0;-0;+0")),IF(what&short="",nm,""),": "&nm)))
+S20:S119	=IF($BB20="","",INDEX(SRC_NOW,$BB20)&"")
+W6	=IF(N(REC_OVER)>0,"Overspent: "&REC_OVER,"Recoveries / "&REC_MAX)
+W7	=REC_MAX
+W19	=LET(hit,INDEX(TOT_CHANGE,5),same,AND(INDEX(TOT_CHANGE,6)=hit,INDEX(TOT_CHANGE,7)=hit,INDEX(TOT_CHANGE,8)&INDEX(TOT_CHANGE,9)&INDEX(TOT_CHANGE,10)=""),IF(same,IF(hit="","Roll","Roll, with "&TRIM(hit)),"Roll, with ▲▼"))
+W20:W119	=IF($BB20="","",INDEX(SRC_ROLL,$BB20)&"")
+X1	=IF(IN_BATTLE,"Battle started","Start battle")
+X8	="Recovery +"&HEAL_NEXT&" HP"
+Z16:Z17	=LET(k,(ROW()-ROW(MOD_STRIP))*5+(COLUMN()-COLUMN(MOD_STRIP)-1)/9+1,full,INDEX(MOD_TARGET,k),nm,IF(INDEX(MOD_NAME,k)="",full&"",INDEX(MOD_NAME,k)),amount,INDEX(MOD_VALUE,k),target,SUBSTITUTE(full,"All ",""),short,IFERROR(INDEX(LASTS_SHORT,MATCH(INDEX(MOD_ENDS,k),LASTS,0))&"",""),what,IF(ISNUMBER(amount),TEXT(amount,"+0;-0;+0")&" "&target,target),IF(nm="","",what&IF(OR(what="",short=""),"",", ")&short&IF(OR(what&short="",nm=full,nm=full&" "&TEXT(amount,"+0;-0;+0")),IF(what&short="",nm,""),": "&nm)))
+AB6	="Roll "&REC_ROLL
+AB7	="avg "&REC_AVG
+AB20	=IF($BB20="","Set Show in list to Everything to see it all.",INDEX(SRC_TEXT,$BB20)&"")
+AB21:AB119	=IF($BB21="","",INDEX(SRC_TEXT,$BB21)&"")
+AE8	="Rally +"&HEAL_NEXT&" HP"&IF(RALLIED,", on 11+","")
+AI16:AI17	=LET(k,(ROW()-ROW(MOD_STRIP))*5+(COLUMN()-COLUMN(MOD_STRIP)-1)/9+1,full,INDEX(MOD_TARGET,k),nm,IF(INDEX(MOD_NAME,k)="",full&"",INDEX(MOD_NAME,k)),amount,INDEX(MOD_VALUE,k),target,SUBSTITUTE(full,"All ",""),short,IFERROR(INDEX(LASTS_SHORT,MATCH(INDEX(MOD_ENDS,k),LASTS,0))&"",""),what,IF(ISNUMBER(amount),TEXT(amount,"+0;-0;+0")&" "&target,target),IF(nm="","",what&IF(OR(what="",short=""),"",", ")&short&IF(OR(what&short="",nm=full,nm=full&" "&TEXT(amount,"+0;-0;+0")),IF(what&short="",nm,""),": "&nm)))
+AL2	="AC"&INDEX(TOT_CHANGE,1)
+AL3	=AC
+AL6	="Initiative"&INDEX(TOT_CHANGE,4)
+AL7	=INIT
+AO2	="PD"&INDEX(TOT_CHANGE,2)
+AO3	=PD
+AQ6	=INDEX(TRACK_NAME,1)&""
+AR2	="MD"&INDEX(TOT_CHANGE,3)
+AR3	=MD
+AR16:AR17	=LET(k,(ROW()-ROW(MOD_STRIP))*5+(COLUMN()-COLUMN(MOD_STRIP)-1)/9+1,full,INDEX(MOD_TARGET,k),nm,IF(INDEX(MOD_NAME,k)="",full&"",INDEX(MOD_NAME,k)),amount,INDEX(MOD_VALUE,k),target,SUBSTITUTE(full,"All ",""),short,IFERROR(INDEX(LASTS_SHORT,MATCH(INDEX(MOD_ENDS,k),LASTS,0))&"",""),what,IF(ISNUMBER(amount),TEXT(amount,"+0;-0;+0")&" "&target,target),IF(nm="","",what&IF(OR(what="",short=""),"",", ")&short&IF(OR(what&short="",nm=full,nm=full&" "&TEXT(amount,"+0;-0;+0")),IF(what&short="",nm,""),": "&nm)))
+AT6	=INDEX(TRACK_NAME,2)&""
+AU2	="Disengage"&INDEX(TOT_CHANGE,15)
+AU3	=DISENGAGE
+AW6	=INDEX(TRACK_NAME,3)&""
+AW20:AW119	=IF($BB20="","",INDEX(SRC_PAGE,$BB20)&"")
+BB20	=IF(N(INDEX(LIST_POS,1))=0,"",INDEX(LIST_POS,1))
+BB21	=IF(N(INDEX(LIST_POS,2))=0,"",INDEX(LIST_POS,2))
+BB22	=IF(N(INDEX(LIST_POS,3))=0,"",INDEX(LIST_POS,3))
+BB23	=IF(N(INDEX(LIST_POS,4))=0,"",INDEX(LIST_POS,4))
+BB24	=IF(N(INDEX(LIST_POS,5))=0,"",INDEX(LIST_POS,5))
+BB25	=IF(N(INDEX(LIST_POS,6))=0,"",INDEX(LIST_POS,6))
+BB26	=IF(N(INDEX(LIST_POS,7))=0,"",INDEX(LIST_POS,7))
+BB27	=IF(N(INDEX(LIST_POS,8))=0,"",INDEX(LIST_POS,8))
+BB28	=IF(N(INDEX(LIST_POS,9))=0,"",INDEX(LIST_POS,9))
+BB29	=IF(N(INDEX(LIST_POS,10))=0,"",INDEX(LIST_POS,10))
+BB30	=IF(N(INDEX(LIST_POS,11))=0,"",INDEX(LIST_POS,11))
+BB31	=IF(N(INDEX(LIST_POS,12))=0,"",INDEX(LIST_POS,12))
+BB32	=IF(N(INDEX(LIST_POS,13))=0,"",INDEX(LIST_POS,13))
+BB33	=IF(N(INDEX(LIST_POS,14))=0,"",INDEX(LIST_POS,14))
+BB34	=IF(N(INDEX(LIST_POS,15))=0,"",INDEX(LIST_POS,15))
+BB35	=IF(N(INDEX(LIST_POS,16))=0,"",INDEX(LIST_POS,16))
+BB36	=IF(N(INDEX(LIST_POS,17))=0,"",INDEX(LIST_POS,17))
+BB37	=IF(N(INDEX(LIST_POS,18))=0,"",INDEX(LIST_POS,18))
+BB38	=IF(N(INDEX(LIST_POS,19))=0,"",INDEX(LIST_POS,19))
+BB39	=IF(N(INDEX(LIST_POS,20))=0,"",INDEX(LIST_POS,20))
+BB40	=IF(N(INDEX(LIST_POS,21))=0,"",INDEX(LIST_POS,21))
+BB41	=IF(N(INDEX(LIST_POS,22))=0,"",INDEX(LIST_POS,22))
+BB42	=IF(N(INDEX(LIST_POS,23))=0,"",INDEX(LIST_POS,23))
+BB43	=IF(N(INDEX(LIST_POS,24))=0,"",INDEX(LIST_POS,24))
+BB44	=IF(N(INDEX(LIST_POS,25))=0,"",INDEX(LIST_POS,25))
+BB45	=IF(N(INDEX(LIST_POS,26))=0,"",INDEX(LIST_POS,26))
+BB46	=IF(N(INDEX(LIST_POS,27))=0,"",INDEX(LIST_POS,27))
+BB47	=IF(N(INDEX(LIST_POS,28))=0,"",INDEX(LIST_POS,28))
+BB48	=IF(N(INDEX(LIST_POS,29))=0,"",INDEX(LIST_POS,29))
+BB49	=IF(N(INDEX(LIST_POS,30))=0,"",INDEX(LIST_POS,30))
+BB50	=IF(N(INDEX(LIST_POS,31))=0,"",INDEX(LIST_POS,31))
+BB51	=IF(N(INDEX(LIST_POS,32))=0,"",INDEX(LIST_POS,32))
+BB52	=IF(N(INDEX(LIST_POS,33))=0,"",INDEX(LIST_POS,33))
+BB53	=IF(N(INDEX(LIST_POS,34))=0,"",INDEX(LIST_POS,34))
+BB54	=IF(N(INDEX(LIST_POS,35))=0,"",INDEX(LIST_POS,35))
+BB55	=IF(N(INDEX(LIST_POS,36))=0,"",INDEX(LIST_POS,36))
+BB56	=IF(N(INDEX(LIST_POS,37))=0,"",INDEX(LIST_POS,37))
+BB57	=IF(N(INDEX(LIST_POS,38))=0,"",INDEX(LIST_POS,38))
+BB58	=IF(N(INDEX(LIST_POS,39))=0,"",INDEX(LIST_POS,39))
+BB59	=IF(N(INDEX(LIST_POS,40))=0,"",INDEX(LIST_POS,40))
+BB60	=IF(N(INDEX(LIST_POS,41))=0,"",INDEX(LIST_POS,41))
+BB61	=IF(N(INDEX(LIST_POS,42))=0,"",INDEX(LIST_POS,42))
+BB62	=IF(N(INDEX(LIST_POS,43))=0,"",INDEX(LIST_POS,43))
+BB63	=IF(N(INDEX(LIST_POS,44))=0,"",INDEX(LIST_POS,44))
+BB64	=IF(N(INDEX(LIST_POS,45))=0,"",INDEX(LIST_POS,45))
+BB65	=IF(N(INDEX(LIST_POS,46))=0,"",INDEX(LIST_POS,46))
+BB66	=IF(N(INDEX(LIST_POS,47))=0,"",INDEX(LIST_POS,47))
+BB67	=IF(N(INDEX(LIST_POS,48))=0,"",INDEX(LIST_POS,48))
+BB68	=IF(N(INDEX(LIST_POS,49))=0,"",INDEX(LIST_POS,49))
+BB69	=IF(N(INDEX(LIST_POS,50))=0,"",INDEX(LIST_POS,50))
+BB70	=IF(N(INDEX(LIST_POS,51))=0,"",INDEX(LIST_POS,51))
+BB71	=IF(N(INDEX(LIST_POS,52))=0,"",INDEX(LIST_POS,52))
+BB72	=IF(N(INDEX(LIST_POS,53))=0,"",INDEX(LIST_POS,53))
+BB73	=IF(N(INDEX(LIST_POS,54))=0,"",INDEX(LIST_POS,54))
+BB74	=IF(N(INDEX(LIST_POS,55))=0,"",INDEX(LIST_POS,55))
+BB75	=IF(N(INDEX(LIST_POS,56))=0,"",INDEX(LIST_POS,56))
+BB76	=IF(N(INDEX(LIST_POS,57))=0,"",INDEX(LIST_POS,57))
+BB77	=IF(N(INDEX(LIST_POS,58))=0,"",INDEX(LIST_POS,58))
+BB78	=IF(N(INDEX(LIST_POS,59))=0,"",INDEX(LIST_POS,59))
+BB79	=IF(N(INDEX(LIST_POS,60))=0,"",INDEX(LIST_POS,60))
+BB80	=IF(N(INDEX(LIST_POS,61))=0,"",INDEX(LIST_POS,61))
+BB81	=IF(N(INDEX(LIST_POS,62))=0,"",INDEX(LIST_POS,62))
+BB82	=IF(N(INDEX(LIST_POS,63))=0,"",INDEX(LIST_POS,63))
+BB83	=IF(N(INDEX(LIST_POS,64))=0,"",INDEX(LIST_POS,64))
+BB84	=IF(N(INDEX(LIST_POS,65))=0,"",INDEX(LIST_POS,65))
+BB85	=IF(N(INDEX(LIST_POS,66))=0,"",INDEX(LIST_POS,66))
+BB86	=IF(N(INDEX(LIST_POS,67))=0,"",INDEX(LIST_POS,67))
+BB87	=IF(N(INDEX(LIST_POS,68))=0,"",INDEX(LIST_POS,68))
+BB88	=IF(N(INDEX(LIST_POS,69))=0,"",INDEX(LIST_POS,69))
+BB89	=IF(N(INDEX(LIST_POS,70))=0,"",INDEX(LIST_POS,70))
+BB90	=IF(N(INDEX(LIST_POS,71))=0,"",INDEX(LIST_POS,71))
+BB91	=IF(N(INDEX(LIST_POS,72))=0,"",INDEX(LIST_POS,72))
+BB92	=IF(N(INDEX(LIST_POS,73))=0,"",INDEX(LIST_POS,73))
+BB93	=IF(N(INDEX(LIST_POS,74))=0,"",INDEX(LIST_POS,74))
+BB94	=IF(N(INDEX(LIST_POS,75))=0,"",INDEX(LIST_POS,75))
+BB95	=IF(N(INDEX(LIST_POS,76))=0,"",INDEX(LIST_POS,76))
+BB96	=IF(N(INDEX(LIST_POS,77))=0,"",INDEX(LIST_POS,77))
+BB97	=IF(N(INDEX(LIST_POS,78))=0,"",INDEX(LIST_POS,78))
+BB98	=IF(N(INDEX(LIST_POS,79))=0,"",INDEX(LIST_POS,79))
+BB99	=IF(N(INDEX(LIST_POS,80))=0,"",INDEX(LIST_POS,80))
+BB100	=IF(N(INDEX(LIST_POS,81))=0,"",INDEX(LIST_POS,81))
+BB101	=IF(N(INDEX(LIST_POS,82))=0,"",INDEX(LIST_POS,82))
+BB102	=IF(N(INDEX(LIST_POS,83))=0,"",INDEX(LIST_POS,83))
+BB103	=IF(N(INDEX(LIST_POS,84))=0,"",INDEX(LIST_POS,84))
+BB104	=IF(N(INDEX(LIST_POS,85))=0,"",INDEX(LIST_POS,85))
+BB105	=IF(N(INDEX(LIST_POS,86))=0,"",INDEX(LIST_POS,86))
+BB106	=IF(N(INDEX(LIST_POS,87))=0,"",INDEX(LIST_POS,87))
+BB107	=IF(N(INDEX(LIST_POS,88))=0,"",INDEX(LIST_POS,88))
+BB108	=IF(N(INDEX(LIST_POS,89))=0,"",INDEX(LIST_POS,89))
+BB109	=IF(N(INDEX(LIST_POS,90))=0,"",INDEX(LIST_POS,90))
+BB110	=IF(N(INDEX(LIST_POS,91))=0,"",INDEX(LIST_POS,91))
+BB111	=IF(N(INDEX(LIST_POS,92))=0,"",INDEX(LIST_POS,92))
+BB112	=IF(N(INDEX(LIST_POS,93))=0,"",INDEX(LIST_POS,93))
+BB113	=IF(N(INDEX(LIST_POS,94))=0,"",INDEX(LIST_POS,94))
+BB114	=IF(N(INDEX(LIST_POS,95))=0,"",INDEX(LIST_POS,95))
+BB115	=IF(N(INDEX(LIST_POS,96))=0,"",INDEX(LIST_POS,96))
+BB116	=IF(N(INDEX(LIST_POS,97))=0,"",INDEX(LIST_POS,97))
+BB117	=IF(N(INDEX(LIST_POS,98))=0,"",INDEX(LIST_POS,98))
+BB118	=IF(N(INDEX(LIST_POS,99))=0,"",INDEX(LIST_POS,99))
+BB119	=IF(N(INDEX(LIST_POS,100))=0,"",INDEX(LIST_POS,100))
+BC20:BC119	=IF($BB20="","",INDEX(SRC_KEY,$BB20)&"")
+BD20:BD119	=IF($BB20="",0,N(INDEX(SRC_BATTLE,$BB20)))
+BE20:BE119	=IF($BB20="",0,N(INDEX(SRC_TOTAL,$BB20)))
+BF20:BF119	=IF($BB20="",0,IF(INDEX(SRC_ON,$BB20),3,N(INDEX(SRC_STATE,$BB20))))
+BG20:BG119	=IF($BB20="",FALSE,INDEX(SRC_KIND,$BB20)=1)
+
+## Texts and numbers
+W1	False
+AE1	False
+AF1	End battle
+AL1	Defenses and disengage
+B2	False
+H2	(text of 94 characters)
+B5	Hit points
+H5	Type 15, or 15/2 for half. =60 sets HP to 60
+W5	Healing
+AB5	To roll, type the total first
+AL5	Initiative and counters
+G6	Damage
+J6	Heal
+M6	Temp HP
+AF6	False
+AG6	Spend one, no/roll healing
+M7	0.0
+E8	0.0
+G8	False
+O8	False
+P8	Death save failed
+W8	False
+AD8	False
+AL8	Show in list
+AP8	Everything
+B10	Conditions
+G10	False
+H10	Dazed
+L10	False
+M10	Weakened
+Q10	False
+R10	Hindered
+V10	False
+W10	Stuck
+AA10	False
+AB10	Vulnerable
+AF10	False
+AG10	Fear
+AL10	Ongoing damage
+G11	False
+H11	Confused
+L11	False
+M11	Shocked
+Q11	False
+R11	Stunned
+V11	False
+W11	Charmed
+AA11	False
+AB11	Helpless
+AL11	0.0
+AP11	0.0
+AU11	Save 11+
+B13	New bonus or condition
+G13	From
+P13	Amount
+V13	To what, or condition
+AD13	Until
+AL13	For a condition, leave the amount empty
+G14	0.0
+P14	0.0
+V14	pick one
+AD14	End of battle
+AL14	False
+AM14	Add it
+B16	Bonuses and timed conditions
+G16	False
+P16	False
+Y16	False
+AH16	False
+AQ16	False
+G17	False
+P17	False
+Y17	False
+AH17	False
+AQ17	False
+B19	Type
+E19	What you can do
+N19	Used
+S19	Usage
+AB19	What it does
+AW19	Page
+BB19	Which one
+BC19	Comes from
+BD19	Battle uses
+BE19	All uses
+BF19	0 fresh, 1 part, 2 used, 3 its bonus is on
+BG19	Heading?
+N20	False
+O20	False
+P20	False
+Q20	False
+R20	False
+N21	False
+O21	False
+P21	False
+Q21	False
+R21	False
+N22	False
+O22	False
+P22	False
+Q22	False
+R22	False
+N23	False
+O23	False
+P23	False
+Q23	False
+R23	False
+N24	False
+O24	False
+P24	False
+Q24	False
+R24	False
+N25	False
+O25	False
+P25	False
+Q25	False
+R25	False
+N26	False
+O26	False
+P26	False
+Q26	False
+R26	False
+N27	False
+O27	False
+P27	False
+Q27	False
+R27	False
+N28	False
+O28	False
+P28	False
+Q28	False
+R28	False
+N29	False
+O29	False
+P29	False
+Q29	False
+R29	False
+N30	False
+O30	False
+P30	False
+Q30	False
+R30	False
+N31	False
+O31	False
+P31	False
+Q31	False
+R31	False
+N32	False
+O32	False
+P32	False
+Q32	False
+R32	False
+N33	False
+O33	False
+P33	False
+Q33	False
+R33	False
+N34	False
+O34	False
+P34	False
+Q34	False
+R34	False
+N35	False
+O35	False
+P35	False
+Q35	False
+R35	False
+N36	False
+O36	False
+P36	False
+Q36	False
+R36	False
+N37	False
+O37	False
+P37	False
+Q37	False
+R37	False
+N38	False
+O38	False
+P38	False
+Q38	False
+R38	False
+N39	False
+O39	False
+P39	False
+Q39	False
+R39	False
+N40	False
+O40	False
+P40	False
+Q40	False
+R40	False
+N41	False
+O41	False
+P41	False
+Q41	False
+R41	False
+N42	False
+O42	False
+P42	False
+Q42	False
+R42	False
+N43	False
+O43	False
+P43	False
+Q43	False
+R43	False
+N44	False
+O44	False
+P44	False
+Q44	False
+R44	False
+N45	False
+O45	False
+P45	False
+Q45	False
+R45	False
+N46	False
+O46	False
+P46	False
+Q46	False
+R46	False
+N47	False
+O47	False
+P47	False
+Q47	False
+R47	False
+N48	False
+O48	False
+P48	False
+Q48	False
+R48	False
+N49	False
+O49	False
+P49	False
+Q49	False
+R49	False
+N50	False
+O50	False
+P50	False
+Q50	False
+R50	False
+N51	False
+O51	False
+P51	False
+Q51	False
+R51	False
+N52	False
+O52	False
+P52	False
+Q52	False
+R52	False
+N53	False
+O53	False
+P53	False
+Q53	False
+R53	False
+N54	False
+O54	False
+P54	False
+Q54	False
+R54	False
+N55	False
+O55	False
+P55	False
+Q55	False
+R55	False
+N56	False
+O56	False
+P56	False
+Q56	False
+R56	False
+N57	False
+O57	False
+P57	False
+Q57	False
+R57	False
+N58	False
+O58	False
+P58	False
+Q58	False
+R58	False
+N59	False
+O59	False
+P59	False
+Q59	False
+R59	False
+N60	False
+O60	False
+P60	False
+Q60	False
+R60	False
+N61	False
+O61	False
+P61	False
+Q61	False
+R61	False
+N62	False
+O62	False
+P62	False
+Q62	False
+R62	False
+N63	False
+O63	False
+P63	False
+Q63	False
+R63	False
+N64	False
+O64	False
+P64	False
+Q64	False
+R64	False
+N65	False
+O65	False
+P65	False
+Q65	False
+R65	False
+N66	False
+O66	False
+P66	False
+Q66	False
+R66	False
+N67	False
+O67	False
+P67	False
+Q67	False
+R67	False
+N68	False
+O68	False
+P68	False
+Q68	False
+R68	False
+N69	False
+O69	False
+P69	False
+Q69	False
+R69	False
+N70	False
+O70	False
+P70	False
+Q70	False
+R70	False
+N71	False
+O71	False
+P71	False
+Q71	False
+R71	False
+N72	False
+O72	False
+P72	False
+Q72	False
+R72	False
+N73	False
+O73	False
+P73	False
+Q73	False
+R73	False
+N74	False
+O74	False
+P74	False
+Q74	False
+R74	False
+N75	False
+O75	False
+P75	False
+Q75	False
+R75	False
+N76	False
+O76	False
+P76	False
+Q76	False
+R76	False
+N77	False
+O77	False
+P77	False
+Q77	False
+R77	False
+N78	False
+O78	False
+P78	False
+Q78	False
+R78	False
+N79	False
+O79	False
+P79	False
+Q79	False
+R79	False
+N80	False
+O80	False
+P80	False
+Q80	False
+R80	False
+N81	False
+O81	False
+P81	False
+Q81	False
+R81	False
+N82	False
+O82	False
+P82	False
+Q82	False
+R82	False
+N83	False
+O83	False
+P83	False
+Q83	False
+R83	False
+N84	False
+O84	False
+P84	False
+Q84	False
+R84	False
+N85	False
+O85	False
+P85	False
+Q85	False
+R85	False
+N86	False
+O86	False
+P86	False
+Q86	False
+R86	False
+N87	False
+O87	False
+P87	False
+Q87	False
+R87	False
+N88	False
+O88	False
+P88	False
+Q88	False
+R88	False
+N89	False
+O89	False
+P89	False
+Q89	False
+R89	False
+N90	False
+O90	False
+P90	False
+Q90	False
+R90	False
+N91	False
+O91	False
+P91	False
+Q91	False
+R91	False
+N92	False
+O92	False
+P92	False
+Q92	False
+R92	False
+N93	False
+O93	False
+P93	False
+Q93	False
+R93	False
+N94	False
+O94	False
+P94	False
+Q94	False
+R94	False
+N95	False
+O95	False
+P95	False
+Q95	False
+R95	False
+N96	False
+O96	False
+P96	False
+Q96	False
+R96	False
+N97	False
+O97	False
+P97	False
+Q97	False
+R97	False
+N98	False
+O98	False
+P98	False
+Q98	False
+R98	False
+N99	False
+O99	False
+P99	False
+Q99	False
+R99	False
+N100	False
+O100	False
+P100	False
+Q100	False
+R100	False
+N101	False
+O101	False
+P101	False
+Q101	False
+R101	False
+N102	False
+O102	False
+P102	False
+Q102	False
+R102	False
+N103	False
+O103	False
+P103	False
+Q103	False
+R103	False
+N104	False
+O104	False
+P104	False
+Q104	False
+R104	False
+N105	False
+O105	False
+P105	False
+Q105	False
+R105	False
+N106	False
+O106	False
+P106	False
+Q106	False
+R106	False
+N107	False
+O107	False
+P107	False
+Q107	False
+R107	False
+N108	False
+O108	False
+P108	False
+Q108	False
+R108	False
+N109	False
+O109	False
+P109	False
+Q109	False
+R109	False
+N110	False
+O110	False
+P110	False
+Q110	False
+R110	False
+N111	False
+O111	False
+P111	False
+Q111	False
+R111	False
+N112	False
+O112	False
+P112	False
+Q112	False
+R112	False
+N113	False
+O113	False
+P113	False
+Q113	False
+R113	False
+N114	False
+O114	False
+P114	False
+Q114	False
+R114	False
+N115	False
+O115	False
+P115	False
+Q115	False
+R115	False
+N116	False
+O116	False
+P116	False
+Q116	False
+R116	False
+N117	False
+O117	False
+P117	False
+Q117	False
+R117	False
+N118	False
+O118	False
+P118	False
+Q118	False
+R118	False
+N119	False
+O119	False
+P119	False
+Q119	False
+R119	False
+
+## Notes
+AL3	(text of 102 characters)
+G7	(text of 160 characters)
+J7	(text of 137 characters)
+AB7	(text of 164 characters)
+AP8	(text of 66 characters)
+P14	(text of 72 characters)
+W19	(text of 158 characters)
+
+# Tab: Arc and level
+Frozen from: nothing
+Column widths: A=1.0, B-AY=3.0
+Row heights: 1=25.5, 2=6.0, 3=18.0, 4=21.0, 5=25.5, 6=18.0, 7=18.0, 8=18.0, 9=6.0, 10=18.0, 11=15.0, 12=25.5, 13=18.0, 14=25.5, 15=18.0, 16=25.5, 17=18.0, 18=18.0, 19=18.0, 20=18.0, 21=25.5, 22=18.0, 23=6.0, 24=18.0, 25=21.0, 26=15.0, 27=18.0, 28=18.0, 29=25.5, 30=18.0, 31=18.0, 32=18.0, 33=18.0, 34=18.0, 35=6.0, 36=18.0, 37=15.75, 38=15.75, 39=15.75, 40=15.75, 41=15.75, 42=15.75, 43=15.75, 44=15.75, 45=15.75, 46=15.75, 47=15.75
+
+## Merged cells
+AA10:AY10 AA27:AY27 AA28:AY28 AA29:AY29 AA30:AY30 AA31:AY31 AA36:AY36 AF11:AY11 AF12:AY12 AF13:AY13 AF14:AY14 AF15:AY15 AF16:AY16 AF17:AY17 AF18:AY18 AF19:AY19 AF20:AY20 AF21:AY21 AF22:AY22 B10:Z10 B11:C11 B12:C12 B13:C13 B14:C14 B15:C15 B16:C16 B17:C17 B18:C18 B19:C19 B1:M1 B20:C20 B21:C21 B22:C22 B24:AY24 B26:L26 B27:L27 B28:L28 B29:L29 B30:L30 B31:L31 B32:L32 B33:L33 B34:L34 B36:Z36 B37:AY37 B38:AY38 B39:AY39 B3:AY3 B40:AY40 B41:AY41 B42:AY42 B43:AY43 B44:AY44 B45:AY45 B46:AY46 B5:L5 B6:L6 B7:L7 B8:L8 C25:L25 C4:L4 D11:L11 D12:L12 D13:L13 D14:L14 D15:L15 D16:L16 D17:L17 D18:L18 D19:L19 D20:L20 D21:L21 D22:L22 M11:AE11 M12:AE12 M13:AE13 M14:AE14 M15:AE15 M16:AE16 M17:AE17 M18:AE18 M19:AE19 M20:AE20 M21:AE21 M22:AE22 M25:AY25 M26:R26 M27:R27 M28:R28 M29:R29 M30:R30 M31:R31 M32:R32 M33:R33 M34:R34 M4:AY4 M5:AY5 M6:AY6 M7:AY7 M8:AY8 N1:AY1 S26:X26 S27:X27 S28:X28 S29:X29 S30:X30 S31:X31 S32:X32 S33:X33 S34:X34 Z26:AY26
+
+## Dropdowns and checks
+
+## Conditional formats, first match wins
+AA27:AY31	expression	$Z27
+B12:L22	expression	$B12
+
+## Formulas
+C25	=IF(LEVEL>=10,"Level 10 is the top","Level up to "&LEVEL+1)
+M5	=IF(ICON_POINTS=0,"Set your icon dice on the Character tab.","Roll "&ICON_POINTS&"d6. Each 5 or 6 is a connection: add 1 under Ready on the Character tab. No luck? You still have one, with an icon the GM picks and a twist (HH 269).")
+M6	="You start each arc at level "&LEVEL&" with "&INDEX(POTION_QUOTA,LEVEL)&". Set the numbers on the Items tab."
+M7	="You've attuned "&ATTUNE_USED&" of "&ATTUNE_MAX&". Swap or add items on the Items tab."
+M13	="Damage uses the next tier's multiplier: x"&TIER_MULT&" now"
+M16	="Max HP is "&HP_MAX&IF(ADV_HP,""," now, "&HP_NEXT&" with this")&". Current HP goes up by the same amount."
+M17	="You can attune "&ATTUNE_MAX&IF(ADV_ITEM,""," now, "&ATTUNE_MAX+1&" with this")&"."
+M18	="MD is "&MD&IF(ADV_MD,""," now, "&MD+1&" with this")&"."
+M19	="PD is "&PD&IF(ADV_PD,""," now, "&PD+1&" with this")&"."
+M21	="Initiative is "&TEXT(INIT,"+0;-0;+0")&IF(ADV_SKILLS,""," now, "&TEXT(INIT+1,"+0;-0;+0")&" with this")&". Skill checks change the same way."
+M25	=IF(LEVEL>=10,"No more levels to gain. Incremental advances still work.","Tick this to add a level. The numbers on the left change by themselves, and the list on the right says what's left for you.")
+M26	="Level "&LEVEL
+M27	=HP_MAX
+M28	=AC&", "&PD&", "&MD
+M29	=TEXT(INIT,"+0;-0;+0")
+M30	="+"&LEVEL&" from level"
+M31	=LEVEL
+M32	="x"&TIER_MULT&IF(EPIC_BONUS>0," +"&EPIC_BONUS,"")
+M33	=REC_ROLL
+M34	=ATTUNE_MAX
+N1	=IF(INDEX(ACTION_LOG,1)="","Tick a box below, and what it did shows up here.",LAST_ACTION)
+S26	=IF(LEVEL>=10,"","Level "&LEVEL+1)
+S27	=IF(LEVEL>=10,"",HP_NEXT)
+S28	=IF(LEVEL>=10,"",AC+1&", "&PD+1-N(ADV_PD)&", "&MD+1-N(ADV_MD))
+S29	=IF(LEVEL>=10,"",TEXT(INIT+1-N(ADV_SKILLS),"+0;-0;+0"))
+S30	=IF(LEVEL>=10,"","+"&LEVEL+1&" from level")
+S31	=IF(LEVEL>=10,"",LEVEL+1)
+S32	=IF(LEVEL>=10,"","x"&INDEX(LEVEL_TABLE,LEVEL+1,4)&IF(INDEX(LEVEL_TABLE,LEVEL+1,5)>0," +"&INDEX(LEVEL_TABLE,LEVEL+1,5),""))
+S33	=IF(LEVEL>=10,"",LEVEL+1&"d"&CV_REC_DIE&TEXT(CON_MOD*INDEX(LEVEL_TABLE,LEVEL+1,4)+INDEX(LEVEL_TABLE,LEVEL+1,5)+BELT*(LEVEL+1)+T_RECOVERY,"+0;-0;+0"))
+S34	=IF(LEVEL>=10,"",LEVEL+1)
+Z26	="Your to-do list for reaching level "&LEVEL&IF(COUNTIF(TODO_DONE,TRUE)=ROWS(TODO_DONE),": all done",": "&COUNTIF(TODO_DONE,TRUE)&" of "&ROWS(TODO_DONE)&" done")
+AA10	=COUNTIF(ADV_ALL,TRUE)&" taken this level. Level up clears them (HH 221)"
+AA27	=IF(OR(LEVEL=4,LEVEL=7,LEVEL=10),"Add +1 to "&IF(LEVEL=4,"three",IF(LEVEL=7,"four","five"))&" abilities under Base on the Character tab.","No ability increase at this level. The next is at "&IF(LEVEL<4,"4th",IF(LEVEL<7,"7th","10th"))&".")
+AA28	="Pick a feat: "&IF(LEVEL>=8,"adventurer, champion or epic",IF(LEVEL>=5,"adventurer or champion","adventurer"))&". Add it to the Powers tab."
+AA29	="Add the new powers, spells or talents from your class's table: "&IFERROR(INDEX(CLASS_TABLE,CLASS_ROW,2),"your class chapter")&"."&IF(TAKEN_EARLY="",""," You already took these as advances: "&TAKEN_EARLY&".")
+AA31	=IF(ATTUNE_USED<ATTUNE_MAX,"You have room to attune "&ATTUNE_MAX-ATTUNE_USED&" more magic item"&IF(ATTUNE_MAX-ATTUNE_USED=1,"","s")&", once you find one.","Your magic item limit is full.")
+
+## Texts and numbers
+B1	Arc and level
+B3	Between arcs
+B4	False
+C4	Full heal-up
+M4	(text of 114 characters)
+B5	Icons
+B6	Healing potions
+B7	New magic items
+B8	Incremental advance
+M8	(text of 87 characters)
+B10	Incremental advances
+B11	Got it
+D11	Advance
+M11	The sheet does this
+AF11	You do this
+B12	False
+D12	Ability bonus
+AF12	(text of 130 characters)
+B13	False
+D13	Ability multiplier
+AF13	Only does something at 4th and 7th level.
+B14	False
+D14	Class feature
+AF14	(text of 90 characters)
+B15	False
+D15	Feat
+AF15	Add the feat to the Powers tab.
+B16	False
+D16	Hit points
+B17	False
+D17	Magic item
+AF17	Attune an item on the Items tab.
+B18	False
+D18	Mental Defense
+B19	False
+D19	Physical Defense
+B20	False
+D20	Power or spell
+AF20	Add it to the Powers tab.
+B21	False
+D21	Skills and initiative
+B22	False
+D22	Talent
+AF22	Add it to the Powers tab.
+B24	Full level up
+B25	False
+B26	Changes by itself
+B27	Max HP
+Z27	True
+B28	AC, PD, MD
+Z28	False
+B29	Initiative
+Z29	False
+B30	Attacks and skill checks
+Z30	False
+AA30	(text of 63 characters)
+B31	Weapon dice
+Z31	False
+B32	Ability multiplier for damage
+B33	Recovery roll
+B34	Magic items you can attune
+B36	Log
+AA36	The last ten things the tick boxes did, newest first
+
+## Notes
+
+# Tab: Data
+Frozen from: B2
+Column widths: A=19.0, B=16.43, C=17.71, D=15.14, E=13.86, F=16.43, G-M=10.14, N=32.86, O-S=10.14, T=20.14, U=40.43, V-W=10.14, X=12.57, Y=29.0, Z=10.14, AA=12.57, AB=6.29
+Row heights: 21=15.75, 22=15.75, 23=15.75, 24=15.75, 25=15.75, 26=15.75, 27=15.75, 28=15.75, 29=15.75, 30=15.75, 31=15.75, 32=15.75, 33=15.75, 34=15.75, 35=15.75, 36=15.75, 37=15.75, 38=15.75, 39=15.75, 40=15.75, 41=15.75, 42=15.75, 43=15.75, 44=15.75, 45=15.75, 46=15.75, 47=15.75, 48=15.75, 49=15.75, 50=15.75, 51=15.75, 52=15.75, 53=15.75, 54=15.75, 55=15.75, 56=15.75, 57=15.75, 58=15.75, 59=15.75, 60=15.75, 61=15.75, 62=15.75, 63=15.75, 64=15.75, 65=15.75, 66=15.75, 67=15.75, 68=15.75, 69=15.75, 70=15.75, 71=15.75, 72=15.75, 73=15.75, 74=15.75, 75=15.75, 76=15.75, 77=15.75, 78=15.75, 79=15.75, 80=15.75, 81=15.75, 82=15.75, 83=15.75, 84=15.75, 85=15.75, 86=15.75, 87=15.75, 88=15.75, 89=15.75, 90=15.75, 91=15.75, 92=15.75, 93=15.75, 94=15.75, 95=15.75, 96=15.75, 97=15.75, 98=15.75, 99=15.75, 100=15.75, 101=15.75, 102=15.75, 103=15.75, 104=15.75, 105=15.75, 106=15.75, 107=15.75, 108=15.75, 109=15.75, 110=15.75, 111=15.75, 112=15.75, 113=15.75, 114=15.75, 115=15.75, 116=15.75, 117=15.75, 118=15.75, 119=15.75, 120=15.75, 121=15.75, 122=15.75, 123=15.75, 124=15.75, 125=15.75, 126=15.75, 127=15.75, 128=15.75, 129=15.75, 130=15.75, 131=15.75, 132=15.75, 133=15.75, 134=15.75, 135=15.75, 136=15.75, 137=15.75, 138=15.75, 139=15.75, 140=15.75, 141=15.75, 142=15.75, 143=15.75, 144=15.75, 145=15.75, 146=15.75, 147=15.75, 148=15.75, 149=15.75, 150=15.75, 151=15.75, 152=15.75, 153=15.75
+
+## Merged cells
+
+
+## Dropdowns and checks
+
+## Conditional formats, first match wins
+
+## Formulas
+D61	=IF(INDEX(TRACK_NAME,1)="","","1 "&REGEXREPLACE(INDEX(TRACK_NAME,1)&"","([^us])s$","$1"))
+D62	=IF(INDEX(TRACK_NAME,2)="","","1 "&REGEXREPLACE(INDEX(TRACK_NAME,2)&"","([^us])s$","$1"))
+D63	=IF(INDEX(TRACK_NAME,3)="","","1 "&REGEXREPLACE(INDEX(TRACK_NAME,3)&"","([^us])s$","$1"))
+K28	="d20"&TEXT(DISENGAGE,"+0;-0;+0")
+K30	=REC_ROLL
+K31	="d20"&TEXT(SAVE_BONUS,"+0;-0;+0")
+
+## Texts and numbers
+(1621 cells left out: tables built from the rulebooks)
+
+## Notes
+
+# Tab: Calculations
+Frozen from: nothing
+Column widths: A=1.0, B=21.43, C=13.86, D=24.0, E-I=11.43, J=10.14, K=21.43, L=13.86, M=32.86, N=3.86, O=13.86, P-R=7.57, S=32.86, T=3.86, U-V=10.14, W-X=3.86, Y-AN=11.43, AO-AV=8.71, AW=3.0, AX=21.43, AY=13.86, AZ-BC=8.71
+Row heights: 21=15.75, 22=15.75, 23=15.75, 24=15.75, 25=15.75, 26=15.75, 27=15.75, 28=15.75, 29=15.75, 30=15.75, 31=15.75, 32=15.75, 33=15.75, 34=15.75, 35=15.75, 36=15.75, 37=15.75, 38=15.75, 39=15.75, 40=15.75, 41=15.75, 42=15.75, 43=15.75, 44=15.75, 45=15.75, 46=15.75, 47=15.75, 48=15.75, 49=15.75, 50=15.75, 51=15.75, 52=15.75, 53=15.75, 54=15.75, 55=15.75, 56=15.75, 57=15.75, 58=15.75, 59=15.75, 60=15.75, 61=15.75, 62=15.75, 63=15.75, 64=15.75, 65=15.75, 66=15.75, 67=15.75, 68=15.75, 69=15.75, 70=15.75, 71=15.75, 72=15.75, 73=15.75, 74=15.75, 75=15.75, 76=15.75, 77=15.75, 78=15.75, 79=15.75, 80=15.75, 81=15.75, 82=15.75, 83=15.75, 84=15.75, 85=15.75, 86=15.75, 87=15.75, 88=15.75, 89=15.75, 90=15.75, 91=15.75, 92=15.75, 93=15.75, 94=15.75, 95=15.75, 96=15.75, 97=15.75, 98=15.75, 99=15.75, 100=15.75, 101=15.75, 102=15.75, 103=15.75, 104=15.75, 105=15.75, 106=15.75, 107=15.75, 108=15.75, 109=15.75, 110=15.75, 111=15.75, 112=15.75, 113=15.75, 114=15.75, 115=15.75, 116=15.75, 117=15.75, 118=15.75, 119=15.75, 120=15.75, 121=15.75, 122=15.75, 123=15.75, 124=15.75, 125=15.75, 126=15.75, 127=15.75, 128=15.75, 129=15.75, 130=15.75, 131=15.75, 132=15.75, 133=15.75, 134=15.75, 135=15.75, 136=15.75, 137=15.75, 138=15.75, 139=15.75, 140=15.75, 141=15.75, 142=15.75, 143=15.75, 144=15.75, 145=15.75, 146=15.75, 147=15.75, 148=15.75, 149=15.75, 150=15.75, 151=15.75, 152=15.75, 153=15.75, 154=15.75, 155=15.75, 156=15.75, 157=15.75, 158=15.75, 159=15.75, 160=15.75, 161=15.75, 162=15.75, 163=15.75, 164=15.75, 165=15.75, 166=15.75, 167=15.75, 168=15.75, 169=15.75, 170=15.75, 171=15.75, 172=15.75, 173=15.75, 174=15.75, 175=15.75, 176=15.75, 177=15.75, 178=15.75, 179=15.75, 180=15.75, 181=15.75, 182=15.75, 183=15.75, 184=15.75, 185=15.75, 186=15.75, 187=15.75, 188=15.75, 189=15.75, 190=15.75, 191=15.75, 192=15.75, 193=15.75, 194=15.75, 195=15.75, 196=15.75, 197=15.75, 198=15.75, 199=15.75, 200=15.75, 201=15.75, 202=15.75, 203=15.75
+
+## Merged cells
+
+
+## Dropdowns and checks
+
+## Conditional formats, first match wins
+
+## Formulas
+B38	=INDEX(ATK_NAME,1)&""
+B39	=INDEX(ATK_NAME,2)&""
+B40	=INDEX(ATK_NAME,3)&""
+B41	=INDEX(ATK_NAME,4)&""
+B42	=INDEX(ATK_NAME,5)&""
+B43	=INDEX(ATK_NAME,6)&""
+B46:B51	=B38
+C29	=STR_MOD
+C30	=CON_MOD
+C31	=DEX_MOD
+C32	=INT_MOD
+C33	=WIS_MOD
+C34	=CHA_MOD
+C38	=IF(B38="",0,IFERROR(INDEX(ABIL_MODS,MATCH(INDEX(ATK_HIT,1),ABIL_NAMES,0)),0)+LEVEL+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,1)&" atk",TOT_TARGET,0)),0)+ARMOR_PENALTY+N(INDEX(ATK_PLUS_HIT,1)))
+C39	=IF(B39="",0,IFERROR(INDEX(ABIL_MODS,MATCH(INDEX(ATK_HIT,2),ABIL_NAMES,0)),0)+LEVEL+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,2)&" atk",TOT_TARGET,0)),0)+ARMOR_PENALTY+N(INDEX(ATK_PLUS_HIT,2)))
+C40	=IF(B40="",0,IFERROR(INDEX(ABIL_MODS,MATCH(INDEX(ATK_HIT,3),ABIL_NAMES,0)),0)+LEVEL+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,3)&" atk",TOT_TARGET,0)),0)+ARMOR_PENALTY+N(INDEX(ATK_PLUS_HIT,3)))
+C41	=IF(B41="",0,IFERROR(INDEX(ABIL_MODS,MATCH(INDEX(ATK_HIT,4),ABIL_NAMES,0)),0)+LEVEL+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,4)&" atk",TOT_TARGET,0)),0)+ARMOR_PENALTY+N(INDEX(ATK_PLUS_HIT,4)))
+C42	=IF(B42="",0,IFERROR(INDEX(ABIL_MODS,MATCH(INDEX(ATK_HIT,5),ABIL_NAMES,0)),0)+LEVEL+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,5)&" atk",TOT_TARGET,0)),0)+ARMOR_PENALTY+N(INDEX(ATK_PLUS_HIT,5)))
+C43	=IF(B43="",0,IFERROR(INDEX(ABIL_MODS,MATCH(INDEX(ATK_HIT,6),ABIL_NAMES,0)),0)+LEVEL+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,6)&" atk",TOT_TARGET,0)),0)+ARMOR_PENALTY+N(INDEX(ATK_PLUS_HIT,6)))
+C46:C51	="d20"&TEXT(C38,"+0;-0;+0")
+D29	=STR_DMG
+D30	=CON_DMG
+D31	=DEX_DMG
+D32	=INT_DMG
+D33	=WIS_DMG
+D34	=CHA_DMG
+D38	=IF(REGEXMATCH(INDEX(ATK_DICE,1)&"","^d\d+$"),LEVEL&INDEX(ATK_DICE,1),INDEX(ATK_DICE,1)&"")
+D39	=IF(REGEXMATCH(INDEX(ATK_DICE,2)&"","^d\d+$"),LEVEL&INDEX(ATK_DICE,2),INDEX(ATK_DICE,2)&"")
+D40	=IF(REGEXMATCH(INDEX(ATK_DICE,3)&"","^d\d+$"),LEVEL&INDEX(ATK_DICE,3),INDEX(ATK_DICE,3)&"")
+D41	=IF(REGEXMATCH(INDEX(ATK_DICE,4)&"","^d\d+$"),LEVEL&INDEX(ATK_DICE,4),INDEX(ATK_DICE,4)&"")
+D42	=IF(REGEXMATCH(INDEX(ATK_DICE,5)&"","^d\d+$"),LEVEL&INDEX(ATK_DICE,5),INDEX(ATK_DICE,5)&"")
+D43	=IF(REGEXMATCH(INDEX(ATK_DICE,6)&"","^d\d+$"),LEVEL&INDEX(ATK_DICE,6),INDEX(ATK_DICE,6)&"")
+D46:D51	=C46&IF(D38="",IF(E38=0,"",CHAR(10)&TEXT(E38,"+0;-0")&" damage"),CHAR(10)&D38&TEXT(E38,"+0;-0;"))
+E4:E25	=SUMIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$B4)+IF($C4="",0,SUMIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$C4))
+E38	=IF(B38="",0,IFERROR(INDEX(ABIL_DMGS,MATCH(INDEX(ATK_DMG,1),ABIL_NAMES,0))-IF(INDEX(ATK_KIND,1)="Spell",EPIC_BONUS,0),0)+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,1)&" dmg",TOT_TARGET,0)),0)+N(INDEX(ATK_PLUS_DMG,1)))
+E39	=IF(B39="",0,IFERROR(INDEX(ABIL_DMGS,MATCH(INDEX(ATK_DMG,2),ABIL_NAMES,0))-IF(INDEX(ATK_KIND,2)="Spell",EPIC_BONUS,0),0)+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,2)&" dmg",TOT_TARGET,0)),0)+N(INDEX(ATK_PLUS_DMG,2)))
+E40	=IF(B40="",0,IFERROR(INDEX(ABIL_DMGS,MATCH(INDEX(ATK_DMG,3),ABIL_NAMES,0))-IF(INDEX(ATK_KIND,3)="Spell",EPIC_BONUS,0),0)+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,3)&" dmg",TOT_TARGET,0)),0)+N(INDEX(ATK_PLUS_DMG,3)))
+E41	=IF(B41="",0,IFERROR(INDEX(ABIL_DMGS,MATCH(INDEX(ATK_DMG,4),ABIL_NAMES,0))-IF(INDEX(ATK_KIND,4)="Spell",EPIC_BONUS,0),0)+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,4)&" dmg",TOT_TARGET,0)),0)+N(INDEX(ATK_PLUS_DMG,4)))
+E42	=IF(B42="",0,IFERROR(INDEX(ABIL_DMGS,MATCH(INDEX(ATK_DMG,5),ABIL_NAMES,0))-IF(INDEX(ATK_KIND,5)="Spell",EPIC_BONUS,0),0)+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,5)&" dmg",TOT_TARGET,0)),0)+N(INDEX(ATK_PLUS_DMG,5)))
+E43	=IF(B43="",0,IFERROR(INDEX(ABIL_DMGS,MATCH(INDEX(ATK_DMG,6),ABIL_NAMES,0))-IF(INDEX(ATK_KIND,6)="Spell",EPIC_BONUS,0),0)+IFERROR(INDEX(TOT_TOTAL,MATCH(INDEX(ATK_KIND,6)&" dmg",TOT_TARGET,0)),0)+N(INDEX(ATK_PLUS_DMG,6)))
+E46:E51	=IF(D38="",C46,D46)
+F4	=0-REC_OVER
+F5	=N(ADV_PD)-REC_OVER
+F6	=N(ADV_MD)-REC_OVER
+F7	=N(ADV_SKILLS)
+F8:F10	=0-REC_OVER
+F19	=N(ADV_SKILLS)
+F38:F43	=IF(REGEXMATCH(D38&"","(?i)\dd\d"),IFERROR(ROUND(SUM(ARRAYFORMULA(LET(part,SPLIT(SUBSTITUTE(SUBSTITUTE(D38," ",""),"-","+-"),"+")&"",IF(REGEXMATCH(part,"(?i)^-?\d*d\d"),IFERROR(VALUE(REGEXEXTRACT(part,"^-?\d+")),IF(LEFT(part)="-",-1,1))*(IFERROR(VALUE(REGEXEXTRACT(part,"(?i)d(\d+)")),0)+1)/2,IFERROR(VALUE(part),0)))))+E38,0),""),"")
+F46:F51	=IF(G38=0,"",IF(G38="half"," Miss: half damage."," Miss: "&G38&"."))
+G4:G25	=MAX(0,MAXIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$B4),IF($C4="",0,MAXIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$C4)),IF($D4="",0,IFERROR(MAX(FILTER(ITEM_BONUS,REGEXMATCH(ITEM_SLOT&"","^("&$D4&")$"))),0)))
+G38	=IF(INDEX(ATK_MISS,1)="Level",IF(CV_MISS="Yes",LEVEL,0),IF(OR(INDEX(ATK_MISS,1)="",INDEX(ATK_MISS,1)="None"),0,IF(INDEX(ATK_MISS,1)="Half","half",INDEX(ATK_MISS,1))))
+G39	=IF(INDEX(ATK_MISS,2)="Level",IF(CV_MISS="Yes",LEVEL,0),IF(OR(INDEX(ATK_MISS,2)="",INDEX(ATK_MISS,2)="None"),0,IF(INDEX(ATK_MISS,2)="Half","half",INDEX(ATK_MISS,2))))
+G40	=IF(INDEX(ATK_MISS,3)="Level",IF(CV_MISS="Yes",LEVEL,0),IF(OR(INDEX(ATK_MISS,3)="",INDEX(ATK_MISS,3)="None"),0,IF(INDEX(ATK_MISS,3)="Half","half",INDEX(ATK_MISS,3))))
+G41	=IF(INDEX(ATK_MISS,4)="Level",IF(CV_MISS="Yes",LEVEL,0),IF(OR(INDEX(ATK_MISS,4)="",INDEX(ATK_MISS,4)="None"),0,IF(INDEX(ATK_MISS,4)="Half","half",INDEX(ATK_MISS,4))))
+G42	=IF(INDEX(ATK_MISS,5)="Level",IF(CV_MISS="Yes",LEVEL,0),IF(OR(INDEX(ATK_MISS,5)="",INDEX(ATK_MISS,5)="None"),0,IF(INDEX(ATK_MISS,5)="Half","half",INDEX(ATK_MISS,5))))
+G43	=IF(INDEX(ATK_MISS,6)="Level",IF(CV_MISS="Yes",LEVEL,0),IF(OR(INDEX(ATK_MISS,6)="",INDEX(ATK_MISS,6)="None"),0,IF(INDEX(ATK_MISS,6)="Half","half",INDEX(ATK_MISS,6))))
+G46:G51	=IF(D38="","Damage is in the power. ","Average "&F38&". ")&"Crit on "&CRIT_ON&"."&F46
+H4:H6	=MIN(0,MINIFS(COND_DEF,COND_ON,TRUE),MINIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B4),IF($C4="",0,MINIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C4)))
+H7	=MIN(0,0,MINIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B7),IF($C7="",0,MINIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C7)))
+H8:H10	=MIN(0,MINIFS(COND_ATK,COND_ON,TRUE),MINIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B8),IF($C8="",0,MINIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C8)))
+H11:H25	=MIN(0,0,MINIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B11),IF($C11="",0,MINIFS(MOD_VALUE,MOD_ACTIVE,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C11)))
+I4:I25	=SUM(E4:H4)
+J4	=LET(change,$I4-(SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$B4)+IF($C4="",0,SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$C4))+MAX(0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$B4),IF($C4="",0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$C4)),IF($D4="",0,IFERROR(MAX(FILTER(ITEM_BONUS,REGEXMATCH(ITEM_SLOT&"","^("&$D4&")$"))),0)))+MIN(0,0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B4),IF($C4="",0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C4)))+0),IF(change=0,"",IF(change>0," ▲"," ▼")&ABS(change)))
+J5	=LET(change,$I5-(SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$B5)+IF($C5="",0,SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$C5))+MAX(0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$B5),IF($C5="",0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$C5)),IF($D5="",0,IFERROR(MAX(FILTER(ITEM_BONUS,REGEXMATCH(ITEM_SLOT&"","^("&$D5&")$"))),0)))+MIN(0,0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B5),IF($C5="",0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C5)))+N(ADV_PD)),IF(change=0,"",IF(change>0," ▲"," ▼")&ABS(change)))
+J6	=LET(change,$I6-(SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$B6)+IF($C6="",0,SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$C6))+MAX(0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$B6),IF($C6="",0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$C6)),IF($D6="",0,IFERROR(MAX(FILTER(ITEM_BONUS,REGEXMATCH(ITEM_SLOT&"","^("&$D6&")$"))),0)))+MIN(0,0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B6),IF($C6="",0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C6)))+N(ADV_MD)),IF(change=0,"",IF(change>0," ▲"," ▼")&ABS(change)))
+J7	=LET(change,$I7-(SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$B7)+IF($C7="",0,SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$C7))+MAX(0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$B7),IF($C7="",0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$C7)),IF($D7="",0,IFERROR(MAX(FILTER(ITEM_BONUS,REGEXMATCH(ITEM_SLOT&"","^("&$D7&")$"))),0)))+MIN(0,0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B7),IF($C7="",0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C7)))+N(ADV_SKILLS)),IF(change=0,"",IF(change>0," ▲"," ▼")&ABS(change)))
+J8:J18	=LET(change,$I8-(SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$B8)+IF($C8="",0,SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$C8))+MAX(0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$B8),IF($C8="",0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$C8)),IF($D8="",0,IFERROR(MAX(FILTER(ITEM_BONUS,REGEXMATCH(ITEM_SLOT&"","^("&$D8&")$"))),0)))+MIN(0,0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B8),IF($C8="",0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C8)))+0),IF(change=0,"",IF(change>0," ▲"," ▼")&ABS(change)))
+J19	=LET(change,$I19-(SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$B19)+IF($C19="",0,SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$C19))+MAX(0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$B19),IF($C19="",0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$C19)),IF($D19="",0,IFERROR(MAX(FILTER(ITEM_BONUS,REGEXMATCH(ITEM_SLOT&"","^("&$D19&")$"))),0)))+MIN(0,0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B19),IF($C19="",0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C19)))+N(ADV_SKILLS)),IF(change=0,"",IF(change>0," ▲"," ▼")&ABS(change)))
+J20:J25	=LET(change,$I20-(SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$B20)+IF($C20="",0,SUMIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"<>Magic item",MOD_KIND,"<>Condition",MOD_TARGET,$C20))+MAX(0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$B20),IF($C20="",0,MAXIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Magic item",MOD_TARGET,$C20)),IF($D20="",0,IFERROR(MAX(FILTER(ITEM_BONUS,REGEXMATCH(ITEM_SLOT&"","^("&$D20&")$"))),0)))+MIN(0,0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$B20),IF($C20="",0,MINIFS(MOD_VALUE,MOD_ALWAYS,TRUE,MOD_KIND,"Condition",MOD_TARGET,$C20)))+0),IF(change=0,"",IF(change>0," ▲"," ▼")&ABS(change)))
+L5	=MATCH(CLASS,INDEX(CLASS_TABLE,0,1),0)
+L6	=INDEX(CLASS_TABLE,CLASS_ROW,3)
+L7	=INDEX(CLASS_TABLE,CLASS_ROW,IF(ARMOR="Heavy",6,IF(ARMOR="Light",5,4)))
+L8	=IF(SHIELD,INDEX(CLASS_TABLE,CLASS_ROW,7),0)
+L9	=IF(ARMOR="Heavy",INDEX(CLASS_TABLE,CLASS_ROW,9),IF(ARMOR="Light",INDEX(CLASS_TABLE,CLASS_ROW,8),0))+IF(SHIELD,INDEX(CLASS_TABLE,CLASS_ROW,10),0)
+L10	=INDEX(CLASS_TABLE,CLASS_ROW,11)
+L11	=INDEX(CLASS_TABLE,CLASS_ROW,12)
+L12	=MEDIAN(INDEX(ABIL_MODS,MATCH(INDEX(CLASS_TABLE,CLASS_ROW,13),ABIL_NAMES,0)),INDEX(ABIL_MODS,MATCH(INDEX(CLASS_TABLE,CLASS_ROW,14),ABIL_NAMES,0)),INDEX(ABIL_MODS,MATCH(INDEX(CLASS_TABLE,CLASS_ROW,15),ABIL_NAMES,0)))
+L13	=MEDIAN(STR_MOD,CON_MOD,DEX_MOD)
+L14	=MEDIAN(INT_MOD,WIS_MOD,CHA_MOD)
+L15	=INDEX(CLASS_TABLE,CLASS_ROW,16)
+L16	=INDEX(CLASS_TABLE,CLASS_ROW,17)
+L17	=INDEX(CLASS_TABLE,CLASS_ROW,18)
+L18	=INDEX(CLASS_TABLE,CLASS_ROW,19)
+L20	=INDEX(LEVEL_TABLE,LEVEL,3)
+L21	=INDEX(LEVEL_TABLE,MIN(10,LEVEL+N(ADV_HP)),2)
+L22	=IF(OR(LEVEL>=8,AND(ADV_MULT,LEVEL>=7)),4,IF(OR(LEVEL>=5,AND(ADV_MULT,LEVEL>=4)),2,1))
+L23	=INDEX(LEVEL_TABLE,LEVEL,5)
+L24	=LEVEL+N(ADV_ITEM)
+L25	=SUM(ITEM_COST)
+L26	=SUM(ICON_DICE)
+L28	=(CV_HP_BASE+CON_MOD)*CV_HP_MULT+$I$15
+L29	=(CV_HP_BASE+CON_MOD)*INDEX(LEVEL_TABLE,MIN(10,LEVEL+1),2)+$I$15
+L30	=INT(HP_MAX/2)
+L31	=-INT(HP_MAX/2)
+L32	=CV_ARMOR_AC+CV_SHIELD_AC+CV_MID_AC+LEVEL+$I$4
+L33	=CV_PD_BASE+CV_MID_PD+LEVEL+$I$5
+L34	=CV_MD_BASE+CV_MID_MD+LEVEL+$I$6
+L35	=DEX_MOD+LEVEL+$I$7
+L36	=IF($I$17=0,"20",20-$I$17&"+")
+L37	=IFERROR(MAX(FILTER(ITEM_BONUS,ITEM_SLOT="Belt")),0)
+L38	=CON_DMG+BELT*LEVEL+T_RECOVERY
+L39	=LEVEL&"d"&CV_REC_DIE
+L40	=REC_DICE&TEXT(REC_BONUS,"+0;-0;+0")
+L41	=ROUND(LEVEL*(CV_REC_DIE+1)/2+REC_BONUS,0)
+L42	=IFERROR(INDEX(FILTER(ITEM_SLOT,ITEM_ATTUNED=TRUE,ITEM_SLOT<>"Wondrous",COUNTIFS(ITEM_SLOT,ITEM_SLOT,ITEM_ATTUNED,TRUE)>IF(ITEM_SLOT="Ring",2,1)),1),"")
+L50	=ROUNDUP(IF(ISNUMBER(HEAL_ROLL),HEAL_ROLL,REC_AVG)/IF(REC_LEFT>0,1,2),0)
+L52	=IFERROR(LET(base,HP_MAX-N(HP_DMG),damage,REGEXREPLACE(IF(ISFORMULA(HP_DAMAGE),FORMULATEXT(HP_DAMAGE),HP_DAMAGE&""),"\s",""),heal,REGEXREPLACE(IF(ISFORMULA(HP_HEAL),FORMULATEXT(HP_HEAL),HP_HEAL&""),"\s",""),amount,LAMBDA(typed,LET(t,REGEXREPLACE(typed,"^=?[-+]?",""),IF(REGEXMATCH(t,"^\d+/\d+$"),REGEXEXTRACT(t,"^\d+")/REGEXEXTRACT(t,"\d+$"),IF(REGEXMATCH(t,"^\d+(\+\d+)*$"),SUM(SPLIT(t,"+")),0)))),hurt,ROUNDDOWN(amount(damage),0),healed,ROUNDUP(amount(heal),0),IF(REGEXMATCH(damage,"^=\d+$"),MIN(HP_MAX,hurt),IF(REGEXMATCH(heal,"^=\d+$"),MIN(HP_MAX,healed),IF(hurt>0,base-MAX(0,hurt-ROUNDUP(N(HP_TEMP),0)),IF(healed>0,MIN(HP_MAX,MAX(base,0)+healed),base))))),HP_MAX-N(HP_DMG))
+O4	=Data!$K$59
+O5	=Data!$K$60
+O6	=Data!$K$61
+O7	=Data!$K$62
+O8	=Data!$K$63
+O9	=Data!$K$64
+O10	=Data!$K$65
+O11	=Data!$K$66
+O12	=Data!$K$67
+O13	=Data!$K$68
+O14	=Data!$K$69
+P4	=INDEX(COND_STRIP,1,1)
+P5	=INDEX(COND_STRIP,1,6)
+P6	=INDEX(COND_STRIP,1,11)
+P7	=INDEX(COND_STRIP,1,16)
+P8	=INDEX(COND_STRIP,1,21)
+P9	=INDEX(COND_STRIP,1,26)
+P10	=INDEX(COND_STRIP,2,1)
+P11	=INDEX(COND_STRIP,2,6)
+P12	=INDEX(COND_STRIP,2,11)
+P13	=INDEX(COND_STRIP,2,16)
+P14	=INDEX(COND_STRIP,2,21)
+Q4	=Data!$L$59
+Q5	=Data!$L$60
+Q6	=Data!$L$61
+Q7	=Data!$L$62
+Q8	=Data!$L$63
+Q9	=Data!$L$64
+Q10	=Data!$L$65
+Q11	=Data!$L$66
+Q12	=Data!$L$67
+Q13	=Data!$L$68
+Q14	=Data!$L$69
+R4	=Data!$M$59
+R5	=Data!$M$60
+R6	=Data!$M$61
+R7	=Data!$M$62
+R8	=Data!$M$63
+R9	=Data!$M$64
+R10	=Data!$M$65
+R11	=Data!$M$66
+R12	=Data!$M$67
+R13	=Data!$M$68
+R14	=Data!$M$69
+R19	=INDEX(MOD_STRIP,1,1)
+R20	=INDEX(MOD_STRIP,1,10)
+R21	=INDEX(MOD_STRIP,1,19)
+R22	=INDEX(MOD_STRIP,1,28)
+R23	=INDEX(MOD_STRIP,1,37)
+R24	=INDEX(MOD_STRIP,2,1)
+R25	=INDEX(MOD_STRIP,2,10)
+R26	=INDEX(MOD_STRIP,2,19)
+R27	=INDEX(MOD_STRIP,2,28)
+R28	=INDEX(MOD_STRIP,2,37)
+R30	=INDEX(MOD_NAME,12)&INDEX(MOD_TARGET,12)<>""
+R31	=INDEX(MOD_NAME,13)&INDEX(MOD_TARGET,13)<>""
+R32	=INDEX(MOD_NAME,14)&INDEX(MOD_TARGET,14)<>""
+R33	=INDEX(MOD_NAME,15)&INDEX(MOD_TARGET,15)<>""
+R34	=INDEX(MOD_NAME,16)&INDEX(MOD_TARGET,16)<>""
+R35	=INDEX(MOD_NAME,17)&INDEX(MOD_TARGET,17)<>""
+R36	=INDEX(MOD_NAME,18)&INDEX(MOD_TARGET,18)<>""
+R37	=INDEX(MOD_NAME,19)&INDEX(MOD_TARGET,19)<>""
+S4	=Data!$N$59
+S5	=Data!$N$60
+S6	=Data!$N$61
+S7	=Data!$N$62
+S8	=Data!$N$63
+S9	=Data!$N$64
+S10	=Data!$N$65
+S11	=Data!$N$66
+S12	=Data!$N$67
+S13	=Data!$N$68
+S14	=Data!$N$69
+S30:S37	=R30
+U4	=IFERROR(FILTER(ROW(GMG_NAME)-3,((FIND_SLOT="Any slot")+(GMG_SLOT=FIND_SLOT)+(GMG_SLOT="Any weapon")*REGEXMATCH(FIND_SLOT,"weapon")+(GMG_SLOT="Ammunition")*(FIND_SLOT="Ranged weapon"))>0,MATCH(GMG_TIER,TIER_NAMES,0)<=MATCH(FIND_TIER,TIER_NAMES,0)),"")
+V4	=COUNT($U$4:$U$200)
+Y4	=SEQUENCE(ROWS(ATK_NAME)+ROWS(POW_NAME)+ROWS(ITEM_NAME)+ROWS(ONEUSE_NAME)+9,1)
+Z4	=ARRAYFORMULA({"";LEFT(ATK_NAME&"",0);IF((POW_BOXES=0)*((IFERROR(MATCH(REGEXREPLACE(LOWER(IFERROR(REGEXEXTRACT(POW_USAGE&"","(?:^|\+ ?)\d+ ([^/+]+)$"),"-")&""),"([^us])s$","$1"),REGEXREPLACE(LOWER(TRACK_NAME&""),"([^us])s$","$1"),0),0)>0)+REGEXMATCH(POW_TYPE&"","^(Opening|Flow|Finishing)$")+(POW_ATK="")*(POW_NAME<>"")*(COUNTIFS(MOD_NAME,POW_NAME,MOD_ENDS,"<>Permanent")>0))>0,"T","P")&SEQUENCE(ROWS(POW_NAME));"";"I"&SEQUENCE(ROWS(ITEM_NAME));"";"O"&SEQUENCE(ROWS(ONEUSE_NAME));"";LEFT(EV_NAME&"",0)})
+AA4	=ARRAYFORMULA({"";IF(ATK_NAME="","","Std");IF(POW_TYPE="Heading","",POW_TYPE&"");"";IF(REGEXMATCH(ITEM_TEXT&"","(?i)^standard action"),"Std",IF(REGEXMATCH(ITEM_TEXT&"","(?i)^move action"),"Move",IF(REGEXMATCH(ITEM_TEXT&"","(?i)^quick action"),"Quick",IF(REGEXMATCH(ITEM_TEXT&"","(?i)^free action"),"Free",IF(REGEXMATCH(ITEM_TEXT&"","(?i)^interrupt action"),"Int","")))));"";IF(REGEXMATCH(ONEUSE_TEXT&"","(?i)^standard action"),"Std",IF(REGEXMATCH(ONEUSE_TEXT&"","(?i)^move action"),"Move",IF(REGEXMATCH(ONEUSE_TEXT&"","(?i)^quick action"),"Quick",IF(REGEXMATCH(ONEUSE_TEXT&"","(?i)^free action"),"Free",IF(REGEXMATCH(ONEUSE_TEXT&"","(?i)^interrupt action"),"Int","")))));"";EV_TYPE&""})
+AB4	={"Attacks";ATK_NAME&"";POW_NAME&"";"Magic items";IF(ITEM_NAME="",ITEM_SLOT,ITEM_NAME)&"";"One-use items";ONEUSE_NAME&IF(ONEUSE_TIER="",""," ("&LOWER(ONEUSE_TIER)&")");"Everyone can do these";EV_NAME&""}
+AC4	={"";IF(ATK_NAME="","","At-will");POW_USAGE&"";"";ITEM_USAGE&"";"";LEFT(ONEUSE_NAME&"",0);"";EV_USAGE&""}
+AD4	=ARRAYFORMULA({"";IF(ATK_NAME="","",ATK_SHOW);IF(POW_ATK="","",IFERROR(VLOOKUP(POW_ATK,{ATK_NAME,ATK_SHOW,ATK_SHOW_PLAIN},IF(REGEXMATCH(POW_TEXT&"","(?i)damage"),2,3),FALSE),"Pick its attack again"));"";LEFT(ITEM_NAME&"",0);"";LEFT(ONEUSE_NAME&"",0);"";EV_ROLL&""})
+AE4	=ARRAYFORMULA({"From Attack types on the Character tab";IF(ATK_NAME="","",ATK_TEXT);IF(POW_TYPE="Heading","From the Powers tab",POW_TEXT&"");"From the Items tab";REGEXREPLACE(ITEM_TEXT&"","(?s)\s*Quirk:.*$","");"From the Items tab";ONEUSE_TEXT&"";"";EV_TEXT&""})
+AF4	={"";LEFT(ATK_NAME&"",0);POW_PAGE&"";"";ITEM_PAGE&"";"";LEFT(ONEUSE_NAME&"",0);"";EV_PAGE&""}
+AG4	={1;IF(ATK_NAME="",0,2);IF(POW_TYPE="Heading",1,IF(POW_NAME="",0,2));1;IF(ITEM_SLOT&ITEM_NAME="",0,2);1;IF(ONEUSE_NAME="",0,2);1;2*IF(LEN(EV_NAME)>=0,1,1)}
+AH4	=ARRAYFORMULA(IFERROR(IF(REGEXMATCH(SRC_KEY,"^[OT]"),1,{0;0*LEN(ATK_NAME);POW_GREEN;0;ITEM_GREEN;0;0*LEN(ONEUSE_NAME);0;0*LEN(EV_NAME)})*(SRC_KEY<>""),0))
+AI4	=ARRAYFORMULA(IFERROR(LET(all,IF(REGEXMATCH(SRC_KEY,"^[OT]"),1,{0;0*LEN(ATK_NAME);POW_BOXES;0;ITEM_BOXES;0;0*LEN(ONEUSE_NAME);0;0*LEN(EV_NAME)})*(SRC_KEY<>""),boxes,IF(LEFT(SRC_KEY,1)="I",3,5),IF(all>boxes,boxes,all)),0))
+AJ4	={0;0*LEN(ATK_NAME);MMULT(IF(POW_USES=TRUE,1,0)*(SEQUENCE(1,5)<=POW_BOXES),SEQUENCE(5,1,1,0));0;MMULT(IF(ITEM_USES=TRUE,1,0)*(SEQUENCE(1,3)<=ITEM_BOXES),SEQUENCE(3,1,1,0));0;0*LEN(ONEUSE_NAME);0;0*LEN(EV_NAME)}
+AK4	=IF(SRC_PRICE>SRC_LEFT,2,IF((SRC_TOTAL=0)+(SRC_USED=0),0,IF(SRC_USED>=SRC_TOTAL,2,1)))
+AL4	=ARRAYFORMULA((SRC_KEY<>"")*(SRC_KIND=2)*NOT(REGEXMATCH(SRC_TYPE&"","^(Opening|Flow|Finishing)$"))*COUNTIFS(MOD_NAME,SRC_NAME,MOD_ACTIVE,TRUE,MOD_ALWAYS,FALSE)>0)
+AM4	=ARRAYFORMULA(IF(SRC_ON,"On now",IF(LEFT(SRC_KEY,1)="O",IFERROR(VLOOKUP(SRC_KEY,{"O"&SEQUENCE(ROWS(ONEUSE_NAME)),ONEUSE_COUNT},2,FALSE)&" left",""),IF((SRC_STATE=2)*REGEXMATCH(SRC_USAGE&"","(?i)^Recharge"),IF(IN_BATTLE,SRC_USAGE,"Roll "&REGEXREPLACE(SRC_USAGE&"","(?i)^Recharge\s*","")),SRC_USAGE&IF(SRC_PRICE>0,", "&SRC_LEFT&" left","")))))
+AN4	=ARRAYFORMULA(IF(SRC_POS="","",IFERROR(LOOKUP(SRC_POS,FILTER(SRC_POS,SRC_KIND=1),FILTER(SRC_NAME,SRC_KIND=1)),"")))
+AO4	={0;(ATK_NAME<>"")*(ATK_BATTLE=TRUE);(POW_TYPE<>"Heading")*(POW_NAME<>"")*(POW_BATTLE=TRUE);0;(ITEM_ATTUNED=TRUE)*(ITEM_USAGE<>"");0;(ONEUSE_NAME<>"")*(IFERROR(VALUE(ONEUSE_COUNT&""),0)>0);0;IF(LEN(EV_NAME)>=0,1,1)}
+AP4	=IF(SRC_POS="","",SRC_SHOWN*IF((POW_SHOW="Everything")+(POW_SHOW=""),1,IF(POW_SHOW="Available",IF(SRC_STATE=2,0,1),IF((SRC_ACTION=POW_SHOW)+(SRC_GROUP=POW_SHOW),1,0))))
+AQ4	=IFERROR(ARRAYFORMULA(FILTER(SRC_POS,IF(SRC_KIND=1,COUNTIFS(SRC_GROUP,SRC_NAME,SRC_KEEP,1)>0,SRC_KEEP=1))),"")
+AR4	=ARRAYFORMULA({"Everything";"Available";"Std";"Move";"Quick";"Free";"Int";FILTER(SRC_NAME,SRC_KIND=1,COUNTIFS(SRC_GROUP,SRC_NAME,SRC_SHOWN,1)>0)})
+AS4	=ARRAYFORMULA((SRC_KEY<>"")*REGEXMATCH(SRC_TYPE&"","(?i)^(On|Even|Odd|Nat)\b")>0)
+AT4	=ARRAYFORMULA(LET(own,IF(REGEXMATCH(SRC_TYPE&"","^(Opening|Flow|Finishing)$"),"Std",SRC_TYPE&""),IF(SRC_TRIGGER,IFERROR(LOOKUP(SRC_POS,FILTER(SRC_POS,NOT(SRC_TRIGGER)),FILTER(own,NOT(SRC_TRIGGER))),""),own)))
+AU4	=ARRAYFORMULA(IF(IFERROR(MATCH(REGEXREPLACE(LOWER(IFERROR(REGEXEXTRACT(SRC_USAGE&"","(?:^|\+ ?)\d+ ([^/+]+)$"),"-")&""),"([^us])s$","$1"),REGEXREPLACE(LOWER(TRACK_NAME&""),"([^us])s$","$1"),0),0)>0,IFERROR(VALUE(REGEXEXTRACT(SRC_USAGE&"","(?:^|\+ ?)(\d+) [^/+]+$")),0),0))
+AV4	=ARRAYFORMULA(IFERROR(VLOOKUP(IFERROR(MATCH(REGEXREPLACE(LOWER(IFERROR(REGEXEXTRACT(SRC_USAGE&"","(?:^|\+ ?)\d+ ([^/+]+)$"),"-")&""),"([^us])s$","$1"),REGEXREPLACE(LOWER(TRACK_NAME&""),"([^us])s$","$1"),0),0),{1,N(TRACK_1);2,N(TRACK_2);3,N(TRACK_3)},2,FALSE),0))
+AZ4	={ROW(ACTION_LOG),COLUMN(ACTION_LOG),ROWS(ACTION_LOG),COLUMNS(ACTION_LOG)}
+AZ5	={ROW(ACT_ADD),COLUMN(ACT_ADD),ROWS(ACT_ADD),COLUMNS(ACT_ADD)}
+AZ6	={ROW(ACT_END),COLUMN(ACT_END),ROWS(ACT_END),COLUMNS(ACT_END)}
+AZ7	={ROW(ACT_HEALUP),COLUMN(ACT_HEALUP),ROWS(ACT_HEALUP),COLUMNS(ACT_HEALUP)}
+AZ8	={ROW(ACT_LEVELUP),COLUMN(ACT_LEVELUP),ROWS(ACT_LEVELUP),COLUMNS(ACT_LEVELUP)}
+AZ9	={ROW(ACT_RALLY),COLUMN(ACT_RALLY),ROWS(ACT_RALLY),COLUMNS(ACT_RALLY)}
+AZ10	={ROW(ACT_RECOVERY),COLUMN(ACT_RECOVERY),ROWS(ACT_RECOVERY),COLUMNS(ACT_RECOVERY)}
+AZ11	={ROW(ACT_SAVE_FAILED),COLUMN(ACT_SAVE_FAILED),ROWS(ACT_SAVE_FAILED),COLUMNS(ACT_SAVE_FAILED)}
+AZ12	={ROW(ACT_SAVE_MADE),COLUMN(ACT_SAVE_MADE),ROWS(ACT_SAVE_MADE),COLUMNS(ACT_SAVE_MADE)}
+AZ13	={ROW(ACT_SPEND),COLUMN(ACT_SPEND),ROWS(ACT_SPEND),COLUMNS(ACT_SPEND)}
+AZ14	={ROW(ACT_START),COLUMN(ACT_START),ROWS(ACT_START),COLUMNS(ACT_START)}
+AZ15	={ROW(ADV_ALL),COLUMN(ADV_ALL),ROWS(ADV_ALL),COLUMNS(ADV_ALL)}
+AZ16	={ROW(ADV_LABEL),COLUMN(ADV_LABEL),ROWS(ADV_LABEL),COLUMNS(ADV_LABEL)}
+AZ17	={ROW(ATK_BATTLE),COLUMN(ATK_BATTLE),ROWS(ATK_BATTLE),COLUMNS(ATK_BATTLE)}
+AZ18	={ROW(ATK_NAME),COLUMN(ATK_NAME),ROWS(ATK_NAME),COLUMNS(ATK_NAME)}
+AZ19	={ROW(BONUS_FROM),COLUMN(BONUS_FROM),ROWS(BONUS_FROM),COLUMNS(BONUS_FROM)}
+AZ20	={ROW(BONUS_TO),COLUMN(BONUS_TO),ROWS(BONUS_TO),COLUMNS(BONUS_TO)}
+AZ21	={ROW(BONUS_UNTIL),COLUMN(BONUS_UNTIL),ROWS(BONUS_UNTIL),COLUMNS(BONUS_UNTIL)}
+AZ22	={ROW(BONUS_VALUE),COLUMN(BONUS_VALUE),ROWS(BONUS_VALUE),COLUMNS(BONUS_VALUE)}
+AZ23	={ROW(COND_EFFECT),COLUMN(COND_EFFECT),ROWS(COND_EFFECT),COLUMNS(COND_EFFECT)}
+AZ24	={ROW(COND_NAME),COLUMN(COND_NAME),ROWS(COND_NAME),COLUMNS(COND_NAME)}
+AZ25	={ROW(COND_STRIP),COLUMN(COND_STRIP),ROWS(COND_STRIP),COLUMNS(COND_STRIP)}
+AZ26	={ROW(CYCLE_AT),COLUMN(CYCLE_AT),ROWS(CYCLE_AT),COLUMNS(CYCLE_AT)}
+AZ27	={ROW(HEAL_ROLL),COLUMN(HEAL_ROLL),ROWS(HEAL_ROLL),COLUMNS(HEAL_ROLL)}
+AZ28	={ROW(HP_CUR),COLUMN(HP_CUR),ROWS(HP_CUR),COLUMNS(HP_CUR)}
+AZ29	={ROW(HP_DAMAGE),COLUMN(HP_DAMAGE),ROWS(HP_DAMAGE),COLUMNS(HP_DAMAGE)}
+AZ30	={ROW(HP_DEAD),COLUMN(HP_DEAD),ROWS(HP_DEAD),COLUMNS(HP_DEAD)}
+AZ31	={ROW(HP_DMG),COLUMN(HP_DMG),ROWS(HP_DMG),COLUMNS(HP_DMG)}
+AZ32	={ROW(HP_HEAL),COLUMN(HP_HEAL),ROWS(HP_HEAL),COLUMNS(HP_HEAL)}
+AZ33	={ROW(HP_MAX),COLUMN(HP_MAX),ROWS(HP_MAX),COLUMNS(HP_MAX)}
+AZ34	={ROW(HP_TEMP),COLUMN(HP_TEMP),ROWS(HP_TEMP),COLUMNS(HP_TEMP)}
+AZ35	={ROW(ICON_POINTS),COLUMN(ICON_POINTS),ROWS(ICON_POINTS),COLUMNS(ICON_POINTS)}
+AZ36	={ROW(ICON_READY),COLUMN(ICON_READY),ROWS(ICON_READY),COLUMNS(ICON_READY)}
+AZ37	={ROW(INIT),COLUMN(INIT),ROWS(INIT),COLUMNS(INIT)}
+AZ38	={ROW(IN_BATTLE),COLUMN(IN_BATTLE),ROWS(IN_BATTLE),COLUMNS(IN_BATTLE)}
+AZ39	={ROW(ITEM_ATTUNED),COLUMN(ITEM_ATTUNED),ROWS(ITEM_ATTUNED),COLUMNS(ITEM_ATTUNED)}
+AZ40	={ROW(ITEM_NAME),COLUMN(ITEM_NAME),ROWS(ITEM_NAME),COLUMNS(ITEM_NAME)}
+AZ41	={ROW(ITEM_USAGE),COLUMN(ITEM_USAGE),ROWS(ITEM_USAGE),COLUMNS(ITEM_USAGE)}
+AZ42	={ROW(ITEM_USES),COLUMN(ITEM_USES),ROWS(ITEM_USES),COLUMNS(ITEM_USES)}
+AZ43	={ROW(LAST_ACTION),COLUMN(LAST_ACTION),ROWS(LAST_ACTION),COLUMNS(LAST_ACTION)}
+AZ44	={ROW(LEVEL),COLUMN(LEVEL),ROWS(LEVEL),COLUMNS(LEVEL)}
+AZ45	={ROW(LIST_MOVED),COLUMN(LIST_MOVED),ROWS(LIST_MOVED),COLUMNS(LIST_MOVED)}
+AZ46	={ROW(LIST_SRC),COLUMN(LIST_SRC),ROWS(LIST_SRC),COLUMNS(LIST_SRC)}
+AZ47	={ROW(LIST_USES),COLUMN(LIST_USES),ROWS(LIST_USES),COLUMNS(LIST_USES)}
+AZ48	={ROW(MOD_ACTIVE),COLUMN(MOD_ACTIVE),ROWS(MOD_ACTIVE),COLUMNS(MOD_ACTIVE)}
+AZ49	={ROW(MOD_ENDS),COLUMN(MOD_ENDS),ROWS(MOD_ENDS),COLUMNS(MOD_ENDS)}
+AZ50	={ROW(MOD_KIND),COLUMN(MOD_KIND),ROWS(MOD_KIND),COLUMNS(MOD_KIND)}
+AZ51	={ROW(MOD_NAME),COLUMN(MOD_NAME),ROWS(MOD_NAME),COLUMNS(MOD_NAME)}
+AZ52	={ROW(MOD_NOTES),COLUMN(MOD_NOTES),ROWS(MOD_NOTES),COLUMNS(MOD_NOTES)}
+AZ53	={ROW(MOD_ON),COLUMN(MOD_ON),ROWS(MOD_ON),COLUMNS(MOD_ON)}
+AZ54	={ROW(MOD_QUICK),COLUMN(MOD_QUICK),ROWS(MOD_QUICK),COLUMNS(MOD_QUICK)}
+AZ55	={ROW(MOD_SKIP),COLUMN(MOD_SKIP),ROWS(MOD_SKIP),COLUMNS(MOD_SKIP)}
+AZ56	={ROW(MOD_STRIP),COLUMN(MOD_STRIP),ROWS(MOD_STRIP),COLUMNS(MOD_STRIP)}
+AZ57	={ROW(MOD_TARGET),COLUMN(MOD_TARGET),ROWS(MOD_TARGET),COLUMNS(MOD_TARGET)}
+AZ58	={ROW(MOD_VALUE),COLUMN(MOD_VALUE),ROWS(MOD_VALUE),COLUMNS(MOD_VALUE)}
+AZ59	={ROW(ONEUSE_COUNT),COLUMN(ONEUSE_COUNT),ROWS(ONEUSE_COUNT),COLUMNS(ONEUSE_COUNT)}
+AZ60	={ROW(ONEUSE_NAME),COLUMN(ONEUSE_NAME),ROWS(ONEUSE_NAME),COLUMNS(ONEUSE_NAME)}
+AZ61	={ROW(ONEUSE_TIER),COLUMN(ONEUSE_TIER),ROWS(ONEUSE_TIER),COLUMNS(ONEUSE_TIER)}
+AZ62	={ROW(ONEUSE_USE),COLUMN(ONEUSE_USE),ROWS(ONEUSE_USE),COLUMNS(ONEUSE_USE)}
+AZ63	={ROW(ONGOING),COLUMN(ONGOING),ROWS(ONGOING),COLUMNS(ONGOING)}
+AZ64	={ROW(ONGOING_SAVE),COLUMN(ONGOING_SAVE),ROWS(ONGOING_SAVE),COLUMNS(ONGOING_SAVE)}
+AZ65	={ROW(ONGOING_TYPE),COLUMN(ONGOING_TYPE),ROWS(ONGOING_TYPE),COLUMNS(ONGOING_TYPE)}
+AZ66	={ROW(POW_BATTLE),COLUMN(POW_BATTLE),ROWS(POW_BATTLE),COLUMNS(POW_BATTLE)}
+AZ67	={ROW(POW_NAME),COLUMN(POW_NAME),ROWS(POW_NAME),COLUMNS(POW_NAME)}
+AZ68	={ROW(POW_SHOW),COLUMN(POW_SHOW),ROWS(POW_SHOW),COLUMNS(POW_SHOW)}
+AZ69	={ROW(POW_TYPE),COLUMN(POW_TYPE),ROWS(POW_TYPE),COLUMNS(POW_TYPE)}
+AZ70	={ROW(POW_USAGE),COLUMN(POW_USAGE),ROWS(POW_USAGE),COLUMNS(POW_USAGE)}
+AZ71	={ROW(POW_USES),COLUMN(POW_USES),ROWS(POW_USES),COLUMNS(POW_USES)}
+AZ72	={ROW(RALLIED),COLUMN(RALLIED),ROWS(RALLIED),COLUMNS(RALLIED)}
+AZ73	={ROW(REC_AVG),COLUMN(REC_AVG),ROWS(REC_AVG),COLUMNS(REC_AVG)}
+AZ74	={ROW(REC_LEFT),COLUMN(REC_LEFT),ROWS(REC_LEFT),COLUMNS(REC_LEFT)}
+AZ75	={ROW(REC_MAX),COLUMN(REC_MAX),ROWS(REC_MAX),COLUMNS(REC_MAX)}
+AZ76	={ROW(REC_OVER),COLUMN(REC_OVER),ROWS(REC_OVER),COLUMNS(REC_OVER)}
+AZ77	={ROW(REC_ROLL),COLUMN(REC_ROLL),ROWS(REC_ROLL),COLUMNS(REC_ROLL)}
+AZ78	={ROW(SAVE_BONUS),COLUMN(SAVE_BONUS),ROWS(SAVE_BONUS),COLUMNS(SAVE_BONUS)}
+AZ79	={ROW(SCRIPT_INSTALLED),COLUMN(SCRIPT_INSTALLED),ROWS(SCRIPT_INSTALLED),COLUMNS(SCRIPT_INSTALLED)}
+AZ80	={ROW(SHIELD),COLUMN(SHIELD),ROWS(SHIELD),COLUMNS(SHIELD)}
+AZ81	={ROW(SKULLS),COLUMN(SKULLS),ROWS(SKULLS),COLUMNS(SKULLS)}
+AZ82	={ROW(SKULL_MAX),COLUMN(SKULL_MAX),ROWS(SKULL_MAX),COLUMNS(SKULL_MAX)}
+AZ83	={ROW(STAGGERED_AT),COLUMN(STAGGERED_AT),ROWS(STAGGERED_AT),COLUMNS(STAGGERED_AT)}
+AZ84	={ROW(TAKEN_EARLY),COLUMN(TAKEN_EARLY),ROWS(TAKEN_EARLY),COLUMNS(TAKEN_EARLY)}
+AZ85	={ROW(TODO_DONE),COLUMN(TODO_DONE),ROWS(TODO_DONE),COLUMNS(TODO_DONE)}
+AZ86	={ROW(TRACK_1),COLUMN(TRACK_1),ROWS(TRACK_1),COLUMNS(TRACK_1)}
+AZ87	={ROW(TRACK_2),COLUMN(TRACK_2),ROWS(TRACK_2),COLUMNS(TRACK_2)}
+AZ88	={ROW(TRACK_3),COLUMN(TRACK_3),ROWS(TRACK_3),COLUMNS(TRACK_3)}
+AZ89	={ROW(TRACK_FULL),COLUMN(TRACK_FULL),ROWS(TRACK_FULL),COLUMNS(TRACK_FULL)}
+AZ90	={ROW(TRACK_NAME),COLUMN(TRACK_NAME),ROWS(TRACK_NAME),COLUMNS(TRACK_NAME)}
+AZ91	={ROW(TRACK_RESETS),COLUMN(TRACK_RESETS),ROWS(TRACK_RESETS),COLUMNS(TRACK_RESETS)}
+AZ92	={ROW(TURN),COLUMN(TURN),ROWS(TURN),COLUMNS(TURN)}
+
+## Texts and numbers
+B1	(text of 82 characters)
+B3	Your numbers add up like this
+C3	Also counts
+D3	Item slots
+E3	Bonuses
+F3	Built in
+G3	Magic item
+H3	Conditions
+I3	Total
+J3	Ticks change
+K3	Named numbers
+L3	Value
+M3	Use the name in your own formulas
+O3	Condition
+P3	On
+Q3	Attacks
+R3	Defenses
+S3	Effect
+U3	Finder rows
+V3	Matches
+Y3	List: pos
+Z3	List: key
+AA3	List: type
+AB3	List: name
+AC3	List: usage
+AD3	List: roll
+AE3	List: text
+AF3	List: page
+AG3	List: kind
+AH3	List: battle
+AI3	List: total
+AJ3	List: used
+AK3	List: state
+AL3	List: on
+AM3	List: now
+AN3	List: group
+AO3	List: shown
+AP3	List: keep
+AQ3	In the Battle list
+AR3	Show
+AS3	List: trigger
+AT3	List: action
+AU3	List: price
+AV3	List: left
+AX3	Names the script uses
+AY3	Tab
+AZ3	Row
+BA3	Column
+BB3	Rows
+BC3	Columns
+B4	AC
+C4	All defenses
+D4	Armor
+K4	From your class
+AX4	ACTION_LOG
+AY4	Arc and level
+B5	PD
+C5	All defenses
+D5	Cloak
+K5	Row in the class table
+M5	CLASS_ROW
+AX5	ACT_ADD
+AY5	Battle
+B6	MD
+C6	All defenses
+D6	Helmet
+K6	HP base
+M6	CV_HP_BASE
+AX6	ACT_END
+AY6	Battle
+B7	Init
+D7	Boots
+K7	Armor AC
+M7	CV_ARMOR_AC
+AX7	ACT_HEALUP
+AY7	Arc and level
+B8	Melee atk
+C8	All attacks
+D8	Melee weapon
+K8	Shield AC
+M8	CV_SHIELD_AC
+AX8	ACT_LEVELUP
+AY8	Arc and level
+B9	Ranged atk
+C9	All attacks
+D9	Ranged weapon
+K9	Armor and shield, to hit
+M9	ARMOR_PENALTY
+AX9	ACT_RALLY
+AY9	Battle
+B10	Spell atk
+C10	All attacks
+D10	Wand|Symbol|Staff
+K10	PD base
+M10	CV_PD_BASE
+AX10	ACT_RECOVERY
+AY10	Battle
+B11	Melee dmg
+D11	Melee weapon
+F11	0.0
+K11	MD base
+M11	CV_MD_BASE
+AX11	ACT_SAVE_FAILED
+AY11	Battle
+B12	Ranged dmg
+D12	Ranged weapon
+F12	0.0
+K12	Middle ability mod for AC
+M12	CV_MID_AC
+AX12	ACT_SAVE_MADE
+AY12	Battle
+B13	Spell dmg
+D13	Wand|Symbol|Staff
+F13	0.0
+K13	Middle ability mod for PD
+M13	CV_MID_PD
+AX13	ACT_SPEND
+AY13	Battle
+B14	Saves
+F14	0.0
+K14	Middle ability mod for MD
+M14	CV_MID_MD
+AX14	ACT_START
+AY14	Battle
+B15	Max HP
+F15	0.0
+K15	Recoveries
+M15	REC_MAX
+AX15	ADV_ALL
+AY15	Arc and level
+B16	Recovery
+F16	0.0
+K16	Recovery die
+M16	CV_REC_DIE
+AX16	ADV_LABEL
+AY16	Arc and level
+B17	Crit range
+F17	0.0
+K17	Miss damage
+M17	CV_MISS
+AX17	ATK_BATTLE
+AY17	Character
+B18	Disengage
+D18	Boots
+F18	0.0
+K18	Skulls that kill you
+M18	SKULL_MAX
+O18	Bonus row
+P18	Skip
+Q18	Quick
+R18	Active
+S18	Active without any ticks
+AX18	ATK_NAME
+AY18	Character
+B19	Skills
+K19	From your level
+O19	1.0
+P19	False
+Q19	False
+S19	False
+AX19	BONUS_FROM
+AY19	Battle
+B20	STR
+F20	0.0
+K20	Tier
+M20	TIER
+O20	2.0
+P20	False
+Q20	False
+S20	False
+AX20	BONUS_TO
+AY20	Battle
+B21	CON
+F21	0.0
+K21	HP multiplier
+M21	CV_HP_MULT
+O21	3.0
+P21	False
+Q21	False
+S21	False
+AX21	BONUS_UNTIL
+AY21	Battle
+B22	DEX
+F22	0.0
+K22	Ability multiplier for damage
+M22	TIER_MULT
+O22	4.0
+P22	False
+Q22	False
+S22	False
+AX22	BONUS_VALUE
+AY22	Battle
+B23	INT
+F23	0.0
+K23	Epic bonus to damage
+M23	EPIC_BONUS
+O23	5.0
+P23	False
+Q23	False
+S23	False
+AX23	COND_EFFECT
+AY23	Calculations
+B24	WIS
+F24	0.0
+K24	Magic items you can attune
+M24	ATTUNE_MAX
+O24	6.0
+P24	False
+Q24	False
+S24	False
+AX24	COND_NAME
+AY24	Calculations
+B25	CHA
+F25	0.0
+K25	Magic items attuned
+M25	ATTUNE_USED
+O25	7.0
+P25	False
+Q25	False
+S25	False
+AX25	COND_STRIP
+AY25	Battle
+K26	Icon dice
+M26	ICON_POINTS
+O26	8.0
+P26	False
+Q26	False
+S26	False
+AX26	CYCLE_AT
+AY26	Calculations
+K27	Results
+O27	9.0
+P27	False
+Q27	False
+S27	False
+AX27	HEAL_ROLL
+AY27	Battle
+B28	Abilities
+C28	Mod
+D28	Damage
+K28	Max HP
+M28	HP_MAX
+O28	10.0
+P28	False
+Q28	False
+S28	False
+AX28	HP_CUR
+AY28	Battle
+B29	STR
+K29	Max HP next level
+M29	HP_NEXT
+O29	11.0
+P29	False
+Q29	False
+R29	False
+S29	False
+AX29	HP_DAMAGE
+AY29	Battle
+B30	CON
+K30	Staggered at
+M30	STAGGERED_AT
+O30	12.0
+P30	False
+Q30	False
+AX30	HP_DEAD
+AY30	Calculations
+B31	DEX
+K31	Dead at
+M31	HP_DEAD
+O31	13.0
+P31	False
+Q31	False
+AX31	HP_DMG
+AY31	Calculations
+B32	INT
+K32	AC
+M32	AC
+O32	14.0
+P32	False
+Q32	False
+AX32	HP_HEAL
+AY32	Battle
+B33	WIS
+K33	PD
+M33	PD
+O33	15.0
+P33	False
+Q33	False
+AX33	HP_MAX
+AY33	Calculations
+B34	CHA
+K34	MD
+M34	MD
+O34	16.0
+P34	False
+Q34	False
+AX34	HP_TEMP
+AY34	Battle
+K35	Initiative
+M35	INIT
+O35	17.0
+P35	False
+Q35	False
+AX35	ICON_POINTS
+AY35	Calculations
+K36	Crit on
+M36	CRIT_ON
+O36	18.0
+P36	False
+Q36	False
+AX36	ICON_READY
+AY36	Character
+B37	Attack types
+C37	To hit
+D37	Dice
+E37	Damage +
+F37	Average
+G37	On a miss
+K37	Belt, per level
+M37	BELT
+O37	19.0
+P37	False
+Q37	False
+AX37	INIT
+AY37	Calculations
+K38	Recovery bonus
+M38	REC_BONUS
+AX38	IN_BATTLE
+AY38	Calculations
+K39	Recovery dice
+M39	REC_DICE
+AX39	ITEM_ATTUNED
+AY39	Items
+K40	Recovery roll
+M40	REC_ROLL
+AX40	ITEM_NAME
+AY40	Items
+K41	Recovery average
+M41	REC_AVG
+AX41	ITEM_USAGE
+AY41	Items
+K42	Two attuned in one slot
+M42	ITEM_CLASH
+AX42	ITEM_USES
+AY42	Items
+K43	Kept by the script
+AX43	LAST_ACTION
+AY43	Battle
+K44	Damage taken
+M44	HP_DMG
+AX44	LEVEL
+AY44	Character
+B45	What Battle shows
+C45	To-hit roll
+D45	Roll
+E45	Roll, for powers without damage
+F45	Miss
+G45	What it does
+K45	Recoveries overspent
+L45	0.0
+M45	REC_OVER
+AX45	LIST_MOVED
+AY45	Calculations
+K46	In a battle
+L46	False
+M46	IN_BATTLE
+AX46	LIST_SRC
+AY46	Battle
+K47	Rallied this battle
+L47	False
+M47	RALLIED
+AX47	LIST_USES
+AY47	Battle
+K48	When the Battle list last moved
+L48	0.0
+M48	LIST_MOVED
+AX48	MOD_ACTIVE
+AY48	Calculations
+K49	Taken as advances before this level
+M49	TAKEN_EARLY
+AX49	MOD_ENDS
+AY49	Character
+K50	Your next recovery heals
+M50	HEAL_NEXT
+AX50	MOD_KIND
+AY50	Character
+K51	Last cycle attack, and whether it was this turn
+M51	CYCLE_AT
+AX51	MOD_NAME
+AY51	Character
+K52	HP now
+M52	HP_SHOWN
+AX52	MOD_NOTES
+AY52	Character
+K53	Script version, noted when the sheet is opened
+L53	10.0
+M53	SCRIPT_INSTALLED
+AX53	MOD_ON
+AY53	Character
+AX54	MOD_QUICK
+AY54	Calculations
+AX55	MOD_SKIP
+AY55	Calculations
+AX56	MOD_STRIP
+AY56	Battle
+AX57	MOD_TARGET
+AY57	Character
+AX58	MOD_VALUE
+AY58	Character
+AX59	ONEUSE_COUNT
+AY59	Items
+AX60	ONEUSE_NAME
+AY60	Items
+AX61	ONEUSE_TIER
+AY61	Items
+AX62	ONEUSE_USE
+AY62	Items
+AX63	ONGOING
+AY63	Battle
+AX64	ONGOING_SAVE
+AY64	Battle
+AX65	ONGOING_TYPE
+AY65	Battle
+AX66	POW_BATTLE
+AY66	Powers
+AX67	POW_NAME
+AY67	Powers
+AX68	POW_SHOW
+AY68	Battle
+AX69	POW_TYPE
+AY69	Powers
+AX70	POW_USAGE
+AY70	Powers
+AX71	POW_USES
+AY71	Powers
+AX72	RALLIED
+AY72	Calculations
+AX73	REC_AVG
+AY73	Calculations
+AX74	REC_LEFT
+AY74	Battle
+AX75	REC_MAX
+AY75	Calculations
+AX76	REC_OVER
+AY76	Calculations
+AX77	REC_ROLL
+AY77	Calculations
+AX78	SAVE_BONUS
+AY78	Calculations
+AX79	SCRIPT_INSTALLED
+AY79	Calculations
+AX80	SHIELD
+AY80	Character
+AX81	SKULLS
+AY81	Battle
+AX82	SKULL_MAX
+AY82	Calculations
+AX83	STAGGERED_AT
+AY83	Calculations
+AX84	TAKEN_EARLY
+AY84	Calculations
+AX85	TODO_DONE
+AY85	Arc and level
+AX86	TRACK_1
+AY86	Battle
+AX87	TRACK_2
+AY87	Battle
+AX88	TRACK_3
+AY88	Battle
+AX89	TRACK_FULL
+AY89	Character
+AX90	TRACK_NAME
+AY90	Character
+AX91	TRACK_RESETS
+AY91	Character
+AX92	TURN
+AY92	Battle
+
+## Notes

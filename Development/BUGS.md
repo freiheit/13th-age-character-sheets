@@ -1,6 +1,6 @@
 # Known bugs
 
-Bugs that aren't fixed yet, in template v5 with script v10. When one is fixed, it moves to `CHANGELOG.md` under the release that fixes it.
+Bugs that aren't fixed yet, in template v5.1 with script v10. When one is fixed, it moves to `CHANGELOG.md` under the release that fixes it.
 
 None known.
 

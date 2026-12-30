@@ -12,11 +12,11 @@ How the 13th Age 2E character sheet was designed and scripted, for anyone who wa
 | `How-it-was-built.md` | How to recreate the sheet: steps, the Data tab's layout, and what went wrong along the way |
 | `AGENTS.md` | Short instructions for AI coding assistants that work on the sheet |
 | `Requirements.md` | What the sheet has to do, and the design decisions behind it |
-| `Spec-v5.md` | How the current template works: tabs, calculations, named ranges, script |
+| `Spec-v5.1.md` | How the current template works: tabs, calculations, named ranges, script |
 | `Design-system.md`, `design-tokens.json` | Colors, text sizes, grid and wording rules |
-| `Code-v10.gs` | **The current script**, the one in template v5 |
-| `Template-v5-dump.txt` | Template v5 as text: formulas, named ranges, dropdowns, conditional formats, sizes |
-| `scripts/` | `dump_sheet.py` turns a downloaded sheet into text, so you can compare two versions. It made `Template-v5-dump.txt` |
+| `Code-v10.gs` | **The current script**, the one in templates v5 and v5.1 |
+| `Template-v5.1-dump.txt` | Template v5.1 as text: formulas, named ranges, dropdowns, conditional formats, sizes |
+| `scripts/` | `dump_sheet.py` turns a downloaded sheet into text, so you can compare two versions. It made `Template-v5.1-dump.txt` |
 | `simulator/` | Tests for the script. They run on your computer, without Google. See the README in it |
 | `History/` | Earlier scripts, the first spec and the old build scripts (below) |
 
@@ -49,14 +49,14 @@ Specs and dumps of retired templates are in *Archive*, in the folder of their te
 | 9.1 | 2026-12-25 | Draft of template v4 | Notes its version when the sheet is opened, for Start here. *No copy kept*, never released |
 | 9.2 | 2026-12-25 | Draft of template v4 | Start battle shows its message sooner. *No copy kept*, never released |
 | 9.3 | 2026-12-25 | Template v4 | Much faster clicks: finds cells through `NAME_MAP` and reads a tab at a time |
-| 10 | 2026-12-26 | **Template v5** | Damage and Heal take `15/2` and `12+5`. Rounds damage down and healing up. Fixes for timed bonuses, death, End battle and quick clicks |
+| 10 | 2026-12-26 | **Templates v5 and v5.1** | Damage and Heal take `15/2` and `12+5`. Rounds damage down and healing up. Fixes for timed bonuses, death, End battle and quick clicks |
 
 A script only works with the template it was written for, because it finds cells by their named ranges.
 
 ## Make your own version
 
-1. Open template v5 and choose **File > Make a copy**. The script comes along.
-2. Read `Spec-v5.md`, then open **Extensions > Apps Script** in your copy to change the script.
+1. Open template v5.1 and choose **File > Make a copy**. The script comes along.
+2. Read `Spec-v5.1.md`, then open **Extensions > Apps Script** in your copy to change the script.
 3. Bump the version and date at the top of the script (the comment and `SCRIPT_VERSION`), and the number under Script setup on Start here, each time you change it.
 4. Share what you make under the same license, credit this sheet, and keep the Pelgrane Press notice.
 5. This sheet uses 13th Age names under the 13th Age Community Use Policy (linked below). That permission is personal to freiheit and doesn't pass on with the CC license. If you publish your own version, follow the policy yourself: keep it free, include the notice with your project's name in it, and tell Pelgrane Press or Fire Opal Media about it.
@@ -64,7 +64,7 @@ A script only works with the template it was written for, because it finds cells
 ## What's left out
 
 - **Rulebook material.** No Pelgrane PDFs, pregen sheets or text extracted from the books. You need your own copies: [13th Age 2E](https://pelgranepress.com/13th-age-second-edition/) and [13 True Ways](https://pelgranepress.com/product/13-true-ways/). The rules of the nine core classes are also in the free [13th Age 2E SRD](https://pelgranepress.com/files/13th_Age/13th_Age_2e_System_Reference_Document_V2_0_Letter.pdf), which comes under the Open Game License.
-- **Rules text in the old scripts.** Descriptions of conditions, potions and class features are replaced by "(rules text left out)". So are the contents of the Data tab and long texts in `Template-v5-dump.txt`. The template itself has them.
+- **Rules text in the old scripts.** Descriptions of conditions, potions and class features are replaced by "(rules text left out)". So are the contents of the Data tab and long texts in `Template-v5.1-dump.txt`. The template itself has them.
 - **Files that no longer exist**: scripts v2, v4 and v7, the final set of script tests, and the program that filled in the pregens.
 
 ---
