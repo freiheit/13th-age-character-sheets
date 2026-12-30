@@ -8,9 +8,9 @@ Google Sheets character sheets for **13th Age 2nd Edition**. The sheet does the 
 
 | Item | What it is |
 |---|---|
-| **13th Age 2E Character Sheet (template v5)** | The blank template. **File > Make a copy** to start a character, then read its *Start here* tab. |
+| **13th Age 2E Character Sheet (template v5.1)** | The blank template. **File > Make a copy** to start a character, then read its *Start here* tab. |
 | **Pregens/** | Ready-to-play characters. *Pelgrane* has the publisher's 2E pregenerated builds at levels 1 and 10 (level 10 with full magic item loadouts), *Freiheit Jedi Monk* has a Jedi-inspired monk at every level from 1 to 10, and *Rows to copy* has ready-made power and item rows for your own character. See the README in that folder. |
-| **Archive/** | Older versions kept for reference: the 1E sheet that inspired this one, templates v1 to v4, and the pregens on templates v2 to v4, in one folder per template version. Use the v5 template for new characters. |
+| **Archive/** | Older versions kept for reference: the 1E sheet that inspired this one, templates v1 to v5, and the pregens on templates v2 to v5, in one folder per template version. Use the v5.1 template for new characters. |
 | **Development/** | How the sheet was made: changelog, requirements, specs, design rules, build scripts and every surviving version of the sheet's script. For anyone who wants to build their own version. See the README in that folder. |
 | **Testing/** | Unfinished drafts, when there are any. Don't build a character on these. |
 
@@ -45,6 +45,7 @@ The tick boxes use a small Apps Script that copies with the sheet. Google may as
 - 13th Age 2E (Pelgrane Press): https://pelgranepress.com/13th-age-second-edition/
 - 13th Age 2E SRD (free rules reference, the nine core classes): https://pelgranepress.com/files/13th_Age/13th_Age_2e_System_Reference_Document_V2_0_Letter.pdf
 - 13 True Ways (monk and other extra classes): https://pelgranepress.com/product/13-true-ways/
+- Converting 13 True Ways classes to 2E (Pelgrane): https://pelgranepress.com/2025/07/31/converting-13-true-ways-classes-to-13th-age-2e/
 - 13th Age 1E SRD (older rules): https://www.13thagesrd.com/
 - Dice roller bot for Discord: https://github.com/freiheit/MvKDiceBot (13th Age rolls and escalation die tracking)
 

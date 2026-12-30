@@ -6,11 +6,24 @@ The template has versions such as v3. `Code.gs` has its own number, such as scri
 
 ## Unreleased
 
-The sheet itself hasn't changed.
+Nothing yet.
+
+## Template v5.1, 2026-12-29
+
+Still script v10, for the template and all 54 pregens. The *13 True Ways* classes were checked against Pelgrane's [conversion advice for 2E](https://pelgranepress.com/2025/07/31/converting-13-true-ways-classes-to-13th-age-2e/).
+
+**Added**
+
+- Start here links to that conversion advice. The link sits in a new row 61, so the rows below it moved down by one. The other tabs match v5 cell by cell.
 
 **Changed**
 
 - Pregens, Archive and Development are sorted into subfolders: pregens by set, Archive by template version, and old scripts and specs in `Development/History`.
+
+**Fixed**
+
+- An attack row of kind Spell with a damage ability no longer adds the epic bonus (+5, +10 or +15 at levels 8 to 10). That bonus is for weapon damage. It showed up on epic characters of *13 True Ways* classes whose spells add an ability modifier.
+- Jedi Monk pregens at levels 8 to 10: *Mind trick* now adds the epic bonus to its damage.
 
 ## Template v5, 2026-12-26
 

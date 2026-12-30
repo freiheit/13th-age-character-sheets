@@ -6,11 +6,11 @@ A Google Sheets character sheet for 13th Age 2nd Edition: formulas, plus one App
 
 | Before you | Read |
 |---|---|
-| change a formula, a named range or the script | `Spec-v5.md` |
+| change a formula, a named range or the script | `Spec-v5.1.md` |
 | change colors, fonts, layout or wording | `Design-system.md`, `design-tokens.json` |
 | fix or report a bug, or look for something to improve | `BUGS.md`, `TODO.md` |
 | add or drop a feature | `Requirements.md`, including "Decided against" |
-| look for one formula, dropdown or conditional format | `Template-v5-dump.txt` (search it, it's long) |
+| look for one formula, dropdown or conditional format | `Template-v5.1-dump.txt` (search it, it's long) |
 | build tabs from a file, or replace tabs in a live sheet | `How-it-was-built.md` |
 
 `Code-v10.gs` is the current script. Everything in `History/` is old: earlier scripts, the first spec and the old build scripts.
@@ -31,7 +31,7 @@ The tests run the script against a stand-in for Google Sheets that recalculates 
 ## Rules
 
 - **Every script change adds or updates its tests** in `simulator/test.js`. For a bug, write the test first and see it fail. All tests must pass before a release.
-- **Work in a copy.** File > Make a copy brings the script along. Released versions stay as they are: small changes make v5.1, new features or any script change make v6.
+- **Work in a copy.** File > Make a copy brings the script along. Released versions stay as they are: small changes make v5.2, new features or any script change make v6.
 - **Look for hand edits** before you write to a sheet someone uses.
 - **Named ranges are the interface** between the sheet and the script. Address cells by name in both. When you move a cell, move its name. A name the script uses also needs a row in `NAME_MAP` (Calculations).
 - **The sheet shows what to roll and the average.** Rolling and the escalation die belong to the table.
@@ -53,10 +53,10 @@ The tests run the script against a stand-in for Google Sheets that recalculates 
 
 ## Done means
 
-1. The checks under "Checking a change" in `Spec-v5.md` pass.
+1. The checks under "Checking a change" in `Spec-v5.1.md` pass.
 2. A `dump_sheet.py` diff of before and after shows only what you meant to change.
 3. A changed script has a new version in its header, in `SCRIPT_VERSION` and in `SCRIPT_NEEDED` on Start here, a new date in its header, and is saved as `Code-vN.gs`. The script it replaces moves to `History/`.
-4. `CHANGELOG.md` has an entry for what changed, a fixed bug is gone from `BUGS.md` and a new one is in it, and `Spec-v5.md` and `README.md` match the new state.
+4. `CHANGELOG.md` has an entry for what changed, a fixed bug is gone from `BUGS.md` and a new one is in it, and `Spec-v5.1.md` and `README.md` match the new state.
 5. If you couldn't click the tick boxes in Google yourself, say so and list what a person should try.
 
 ---
