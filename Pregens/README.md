@@ -2,9 +2,15 @@
 
 Example characters on template v5 of the 13th Age 2E character sheet (one folder up). Use them as ready-to-play characters, or open one to see how a feature is used. **File > Make a copy** before you play one, so the original stays clean. The versions on templates v2 to v4 are in *Archive*.
 
+| Folder | What's in it |
+|---|---|
+| **Pelgrane/** | Pelgrane's 2E pregenerated builds, each at levels 1 and 10 |
+| **Freiheit Jedi Monk/** | One Jedi-inspired monk at every level from 1 to 10 |
+| **Rows to copy/** | Ten sheets of ready-made powers, feats and magic items to copy into your own character. Not characters to play |
+
 ## Pelgrane's 2E pregenerated builds
 
-Each sheet is a build from Pelgrane Press's *13th Age 2E Pregenerated Character Builds* blog series by **Jay Godden**. Each sheet credits and links its post.
+In the *Pelgrane* folder. Each sheet is a build from Pelgrane Press's *13th Age 2E Pregenerated Character Builds* blog series by **Jay Godden**. Each sheet credits and links its post.
 
 | Class | Build | Levels | Original post |
 |---|---|---|---|
@@ -30,7 +36,7 @@ All posts in the series: https://pelgranepress.com/?s=%2213th%20Age%202e%20Prege
 
 ## Level 10 sheets
 
-Every build also has a level 10 sheet. New to high level? These three cover the range:
+Every Pelgrane build also has a level 10 sheet. New to high level? These three cover the range:
 
 - **Bloodbath Barbarian (level 10)**: the simplest. Few choices in play, big numbers.
 - **Omnischooled Polyarcanist Wizard (level 10)**: the most complex. Lots of spells, talents with their own uses, and a familiar.
@@ -49,7 +55,7 @@ The *Rows to copy* folder has ten sheets that aren't characters to play. They ho
 
 ## Freiheit Jedi Monk (levels 1 to 10)
 
-Not a Pelgrane build. One character at every level, made by freiheit to play as much like a Jedi as the rules allow.
+In the *Freiheit Jedi Monk* folder. Not a Pelgrane build: one character at every level, made by freiheit to play as much like a Jedi as the rules allow.
 
 - **Story**: a Jedi-obsessed human from modern Earth was somehow pulled into this fantasy world, along with their modern gear, and then started to gain magic powers. Their One Unique Thing is "Halfway believes they're really a Jedi". The lightsaber is a very high-end RGB dueling saber.
 - **Left for you**: name, icons, and all backgrounds except *Jedi Training*. The empty ones show `???`.
